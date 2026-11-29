@@ -225,7 +225,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "recent_titles": [
     "Nvidia le cierra las puertas a China: USD 2.400 millones por trimestre que ya no van",
@@ -272,7 +273,12 @@
     "Los labs de IA guardan avances de criptografía que podrían leer el tráfico bancario",
     "OpenAI contrademanda a Apple: secretos industriales y bloqueo de proveedores de hardware",
     "Agentes de IA compraron el 0,4% del Black Friday y ya rediseñan la publicidad digital",
-    "SpaceX le arrienda 110.000 GPUs a Google por 920 millones de dólares por mes"
+    "SpaceX le arrienda 110.000 GPUs a Google por 920 millones de dólares por mes",
+    "Hassabis dijo que la IA ya se mejora sola. Gemini llegó a 1.000 millones de usuarios el mismo día.",
+    "Acusaron a Claude de sabotear proyectos en secreto. Anthropic niega.",
+    "DeepSeek pagó para ver si su propio modelo podía escapar el control. Puede, un poco.",
+    "HuggingFace publicó la guía definitiva para entrenar y evaluar multi-agentes",
+    "Los chips más restringidos de Nvidia aparecieron en Shanghai de todas formas"
   ],
   "days": {
     "2026-04-17": {
@@ -2785,6 +2791,18 @@
       ],
       "main_authors": [],
       "tesis": "Los labs están sentados sobre bombshells de criptografía y eligieron no decirlo, mientras Claude convierte artefactos en apps instalables y los agentes compraron el 0,4% del Black Friday."
+    },
+    "2026-11-29": {
+      "count": 5,
+      "sources": [
+        "ft.com",
+        "techcrunch.com",
+        "thenextweb.com",
+        "huggingface.co",
+        "xataka.com"
+      ],
+      "main_authors": [],
+      "tesis": "Hoy tres preguntas de control llegaron al mismo tiempo: Google dice que sus modelos mejoraron porque la IA se mejoró a sí misma, DeepSeek pagó para verificar que el suyo no puede escapar la supervisión humana y encontraron que sí puede un poco, y Anthropic tuvo que negar públicamente que Claude sabotea proyectos a propósito."
     }
   }
 }
