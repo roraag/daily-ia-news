@@ -1,0 +1,9 @@
+Daily IA News — lunes 30 de noviembre de 2026
+
+Hoy ChatGPT cumple cuatro años. El hito sirve de hilo: en ese tiempo pasamos del chatbot curioso a Jensen Huang declarando ante el Congreso esta semana por chips que llegaron igual a Beijing, Google encerrando Gmail detrás de su propio protocolo (deadline 1/2/2027), Amazon atacando a Microsoft 365 y Google Workspace con su propia suite de agentes, y Zendesk pasando a cobrar $0,99 por conversación resuelta en vez de por usuario.
+
+La historia técnica del día es Belfort Labs y su Bel-0: el primer LLM que corre sobre datos completamente cifrados con encriptación homomórfica — el servidor nunca ve el texto, ni en RAM. Wired lo cubrió con el asterisco justo: por ahora es lento y caro, pero la dirección importa.
+
+Uruguay: el gobierno de Orsi redacta un decreto pionero en la región que obliga a los organismos públicos a mapear sus sistemas de IA y crear un Registro en AGESIC. Aplica al Estado, pero las mutualistas con convenios FONASA van a tener presión para adoptar un framework similar.
+
+Bitcoin en $59.482, miedo extremo (19), noviembre fue el peor mes de los ETFs BTC desde junio 2022.

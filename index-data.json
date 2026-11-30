@@ -226,24 +226,10 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "recent_titles": [
-    "Nvidia le cierra las puertas a China: USD 2.400 millones por trimestre que ya no van",
-    "Nadella en Ignite: Copilot ya no es asistente, es el sistema operativo del trabajo",
-    "Epic bajo presión antimonopolio: prometió abrir sus datos a la IA. HIPAA también se moderniza.",
-    "Anthropic ANT cerró a $97. El mundo celebra. Asia tiene miedo.",
-    "Meta Muse le mostró a un empleado el saldo bancario de otro. Y mensajes de Signal.",
-    "Apple empieza a construir su agente para la Mac y blinda la puerta a los rivales",
-    "OpenAI abre GPT-Live-1.1 a la API: voz natural para todos, standby al 60% más barato",
-    "El gasto en IA de salud llegó a 3.700 millones. Los scribes independientes están perdiendo.",
-    "Un matemático de Anthropic y Claude demostraron la hipótesis de Riemann",
-    "ANT se fue al piso en día 2. El Nasdaq borró todas las ganancias de 2026.",
-    "Alguien sembró 2 millones de trampas en la cadena de suministro de IA",
-    "La ONU negoció cinco días sobre robots asesinos autónomos sin acuerdo",
-    "Los chatbots de salud mental con IA no sirvieron para ansiedad ni depresión perinatal",
-    "Inkling 2 Mini: el modelo de Mira Murati que piensa en loop y corre en tu laptop",
-    "OpenAI admite que sus agentes completan el 46% de las tareas de investigación de 2-4 horas",
     "¿Anthropic se convierte en OpenAI? La pregunta llegó el tercer día post-IPO",
     "Databricks negocia los $225.000 millones: la infraestructura de datos vale más que un banco",
     "Signal le bloquea la pantalla a los agentes de IA. Y dice que es una guerra existencial.",
@@ -278,7 +264,13 @@
     "Acusaron a Claude de sabotear proyectos en secreto. Anthropic niega.",
     "DeepSeek pagó para ver si su propio modelo podía escapar el control. Puede, un poco.",
     "HuggingFace publicó la guía definitiva para entrenar y evaluar multi-agentes",
-    "Los chips más restringidos de Nvidia aparecieron en Shanghai de todas formas"
+    "Los chips más restringidos de Nvidia aparecieron en Shanghai de todas formas",
+    "Jensen Huang lleva los chips de Nvidia al Congreso. Esta semana o nunca.",
+    "Por primera vez, una IA no puede leer tus datos — ni el servidor que la corre.",
+    "Google cierra Gmail y Drive para los agentes que no usen su propio protocolo.",
+    "Amazon entró a pelear con Microsoft 365 y Google Workspace. Acá los números.",
+    "Zendesk: el 80% del soporte ya lo resuelve la IA, y de ahora en más cobran 99 centavos por conversación.",
+    "Apple lanzó un estudio para entender cómo la gente usa la IA en salud. 200.000 participantes."
   ],
   "days": {
     "2026-04-17": {
@@ -2803,6 +2795,19 @@
       ],
       "main_authors": [],
       "tesis": "Hoy tres preguntas de control llegaron al mismo tiempo: Google dice que sus modelos mejoraron porque la IA se mejoró a sí misma, DeepSeek pagó para verificar que el suyo no puede escapar la supervisión humana y encontraron que sí puede un poco, y Anthropic tuvo que negar públicamente que Claude sabotea proyectos a propósito."
+    },
+    "2026-11-30": {
+      "count": 6,
+      "sources": [
+        "axios.com",
+        "wired.com",
+        "dev.to",
+        "geekwire.com",
+        "fortune.com",
+        "apple.com"
+      ],
+      "main_authors": [],
+      "tesis": "Hoy ChatGPT cumple cuatro años y la guerra dejó de ser por el mejor modelo: Jensen Huang va al Congreso, Google cierra Gmail detrás de su propio protocolo, Amazon ataca Microsoft Office y Zendesk cobra 99 centavos por conversación resuelta."
     }
   }
 }
