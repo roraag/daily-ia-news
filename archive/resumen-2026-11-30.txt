@@ -1,9 +1,39 @@
-Daily IA News — lunes 30 de noviembre de 2026
+*1. Zendesk: el 80% del soporte ya lo resuelve la IA, y cobran $0,99 por conversación*
+Lo nuevo: Tom Eggemeier (CEO de Zendesk) confirmó que en sus mejores clientes el 80-90% del soporte lo resuelven agentes de IA. El nuevo modelo "Outcome AI Platform" cobra $0,99 por conversación resuelta y $0,15 por tarea operativa. Si hay intervención humana en algún punto, no cuenta como resolución — no se cobra.
+Por qué te lo digo:
+• Una distribuidora de Montevideo con 2 personas respondiendo consultas repetidas por WhatsApp puede reemplazar esa tarea por menos de 1 dólar por conversación — y solo paga si se resuelve sola. Para ASESP, es la señal de que el modelo de atención al socio por canal digital tiene costo de entrada de ficción si se pilotea bien.
+Qué dice X:
+• @AyaanShakif (producto/SaaS): "Sierra vale USD 30.000 millones y no cobra por puesto. Cobra por resultado. Zendesk dejó de cobrar por puesto. Intercom cobra por resolución. Los clientes nunca quisieron puestos. Querían el trabajo hecho. Por fin el pricing lo está admitiendo." https://x.com/AyaanShakif/status/2127064718120464688
+• @Zendesk (oficial — definición clave): "What counts as an AI resolution? At Zendesk, only 100%. If any part of an interaction requires human support, it doesn't count." https://x.com/Zendesk/status/2095195045368377523
+Link: https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/
 
-Hoy ChatGPT cumple cuatro años. El hito sirve de hilo: en ese tiempo pasamos del chatbot curioso a Jensen Huang declarando ante el Congreso esta semana por chips que llegaron igual a Beijing, Google encerrando Gmail detrás de su propio protocolo (deadline 1/2/2027), Amazon atacando a Microsoft 365 y Google Workspace con su propia suite de agentes, y Zendesk pasando a cobrar $0,99 por conversación resuelta en vez de por usuario.
+*2. Google cierra Gmail y Drive para los agentes que no usen su propio protocolo*
+Lo nuevo: El 1 de febrero de 2027, todo agente de IA que quiera leer o escribir en Gmail, Drive o Calendar tiene que pasar por los servidores MCP de Google. Google lanzó 9 servidores MCP con free tier de 5.000 requests/día; desde abril 2027, cobro adicional para quien supere los límites.
+Por qué te lo digo:
+• Si construís o vendés integraciones de agentes con Google Workspace, antes de enero 2027 tenés que migrar de las APIs REST a MCP — el deadline es real y los costos de integración van a subir para clientes con alto volumen de emails.
+Qué dice X:
+• @mikenevermiss (desarrollador): "Si tu agente IA toca Gmail, Drive o Calendar, ahora tiene fecha límite: 1 de febrero de 2027. Google dice que los agentes tienen que pasar por sus servidores oficiales de Workspace MCP o por el CLI, en vez de llamar directo a las APIs REST." https://x.com/mikenevermiss/status/2126966280930431169
+• @theironvale (escéptico, developer): "Google le acaba de poner un peaje a cada agente de IA." https://x.com/theironvale/status/2126800048419635683
+Link: https://dev.to/vishall/google-now-requires-ai-agents-to-use-its-workspace-mcp-servers-what-changes-for-gmail-and-drive-148a
 
-La historia técnica del día es Belfort Labs y su Bel-0: el primer LLM que corre sobre datos completamente cifrados con encriptación homomórfica — el servidor nunca ve el texto, ni en RAM. Wired lo cubrió con el asterisco justo: por ahora es lento y caro, pero la dirección importa.
+*3. Por primera vez, una IA no puede leer tus datos — ni el servidor que la corre*
+Lo nuevo: Belfort Labs (spin-off de la Universidad de Lovaina, Bélgica) lanzó Bel-0: el primer LLM con cifrado homomórfico completo (FHE), disponible como preview de investigación por 3 días desde hoy. El servidor nunca ve la pregunta ni la respuesta. Corre Llama 3.1 8B a 1,7 tokens/segundo — 70 veces más lento que un LLM normal. Meta: competir en costo con on-premises para 2029.
+Por qué te lo digo:
+• El argumento que siempre frenó la IA en salud — "los datos salen del datacenter" — puede estar técnicamente resuelto para 2029-2030. Para ASESP, esto es la tecnología que va a habilitar usar modelos frontier con historias clínicas sin violar el secreto médico ni las obligaciones de URCDP. Hoy no hay nada que hacer salvo anotarlo.
+Qué dice X:
+• @WIRED (fuente primaria): "Bel-0, el primer modelo de lenguaje grande que ofrece el llamado cifrado totalmente homomórfico, es ridículamente lento y tiene capacidades limitadas. Pero también puede marcar un nuevo camino para herramientas de IA totalmente privadas." https://x.com/WIRED/status/2127312998792413388
+• @genoneai (análisis técnico): "Belfort lanzó hoy Bel-0: el primer LLM que corre todo el tiempo sobre datos cifrados; el servidor no ve ni la pregunta ni la respuesta. Es Llama 3.1 8B en ocho B200, a unos 2 tokens por segundo cifrado." https://x.com/genoneai/status/2127281883457445938
+Link: https://www.wired.com/story/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/
 
-Uruguay: el gobierno de Orsi redacta un decreto pionero en la región que obliga a los organismos públicos a mapear sus sistemas de IA y crear un Registro en AGESIC. Aplica al Estado, pero las mutualistas con convenios FONASA van a tener presión para adoptar un framework similar.
+*4. Uruguay prepara el primer decreto de IA para el Estado en la región*
+Lo nuevo: El gobierno uruguayo está redactando un decreto que obliga a los organismos públicos a crear una política interna sobre herramientas de IA autorizadas, informar a ciudadanos cuando decisiones sustantivas se generen con IA, e inscribirse en un nuevo Registro de Sistemas de IA gestionado por AGESIC. El decreto acompaña la Estrategia de Transformación Digital 2040, presentada el 25 de noviembre.
+Por qué te lo digo:
+• Las IAMC tienen convenios con FONASA y datos de pacientes bajo URCDP — aunque el decreto aplica al Estado, la presión para adoptar un framework similar va a llegar. Ahora es el momento de mapear internamente qué sistemas de IA ya están en producción en ASESP, antes de que sea exigencia y no elección.
+Link: https://www.elobservador.com.uy/ciencia-y-tecnologia/gobierno-uruguayo-redacta-un-decreto-pionero-la-region-regular-el-uso-la-ia-la-administracion-publica-n6065118
 
-Bitcoin en $59.482, miedo extremo (19), noviembre fue el peor mes de los ETFs BTC desde junio 2022.
+*Oportunidad del día*
+La señal: Zendesk pasó a cobrar 99 centavos por conversación resuelta — antes cobraba por usuario. En sus mejores clientes, la IA ya resuelve el 80-90% del soporte. Eso significa que implementar atención al cliente automática baja de un salario a unos pocos dólares por cientos de interacciones. El modelo de precios SaaS que todos copiaron durante 20 años acaba de quebrarse.
+La puerta: Empresas de distribución o comercio de Montevideo, 5 a 30 personas, que hoy tienen 1 o 2 personas respondiendo consultas repetidas por WhatsApp, email o chat web (precios, disponibilidad, estado de pedidos, horarios de entrega). El que lo siente: el dueño que cubre el turno de mensajes el fin de semana.
+La frase para abrir: "¿Cuántos mensajes de clientes que preguntan lo mismo te llegan en un día típico?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-11-30.html
