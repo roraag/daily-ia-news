@@ -1,0 +1,48 @@
+*1. Anthropic frenó el modelo 6 semanas y propuso legislación*
+Lo nuevo: El pre-entrenamiento del próximo Claude pasa de noviembre 2026 a enero 2027 como mínimo. 100+ ingenieros fueron reasignados de capacidades a seguridad; se encontraron y corrigieron 18.000+ vulnerabilidades propias. Dario Amodei publicó 5 principios para legislar la IA frontier, incluido un límite de 60-90 días entre el entrenamiento de un modelo y su uso para mejorar al siguiente. OpenAI respondió tres horas después, sin mecanismos ni mención de gobierno.
+Por qué te lo digo:
+• El próximo Claude no llega antes de Q2 2027. Si armás propuestas con "las últimas capacidades del modelo" como argumento, hoy tenés una razón concreta para manejar esa expectativa con clientes o internamente en ASESP.
+Qué dice X:
+• @DarioAmodei (CEO Anthropic): propuso cinco principios legislativos incluyendo un límite de velocidad a la automejora recursiva. https://x.com/DarioAmodei/status/2127395811915145423
+• @sama (CEO OpenAI): "necesitamos límites a qué tan inteligente puede volverse la superinteligencia" — sin aclarar mecanismos ni responsables. https://x.com/sama/status/2127475421830852976
+• @brivael (investigador, escéptico): "Es la versión más inteligente de una idea muy peligrosa." https://x.com/brivael/status/2127406769781481864
+Link: https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+
+*2. Aries: $500M para comprar software B2B y meterle IA*
+Lo nuevo: Aries Global, startup británica de 2 años, levantó $500 millones no dilutivos de General Catalyst para comprar empresas B2B con $15-20M de ARR, inyectarles ingenieros de IA y crecer los ingresos — no recortar costos. Ya tiene 10+ empresas adquiridas y negocia una con $250M de ARR. General Catalyst recupera vía participación en ingresos, no dilución.
+Por qué te lo digo:
+• El modelo es replicable en chico en Montevideo: elegís un vertical (distribuidoras, farmacias, consultorios), ofrecés crecimiento de ingresos en 90 días — no "IA" — y la pregunta de apertura que funciona es la misma que usa Aries: "¿Qué problema diario solucionarías si alguien te metiera un ingeniero de IA por 3 meses?"
+Qué dice X:
+• @JMilla43874993 (analista tech): "Acaba de aparecer el Bending Spoons británico. Compra negocios de software consolidados y usa IA para mejorar su rentabilidad." https://x.com/JMilla43874993/status/2127690560152465484
+• @jatirado (periodista tech): confirmó el deal — Aries adquiere empresas de software consolidadas y usa IA para mejorar sus productos. https://x.com/jatirado/status/2127687385530188212
+Link: https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/
+
+*3. California prohíbe médicos IA autónomos; Utah los está piloteando*
+Lo nuevo: California AB 1979, vigente desde el 1 de enero de 2027, prohíbe que IA realice funciones clínicas sin supervisión humana. En simultáneo, Utah tiene pilotos activos: Doctronic renueva recetas de enfermedades crónicas por $4 cada una; Nolla Health pilotea prescripciones dermatológicas autónomas. 1 de cada 4 californianos vive en condados con menos de 1 médico de atención primaria por 1.500 residentes.
+Por qué te lo digo:
+• Uruguay no tiene ley equivalente todavía — eso es una ventana para ASESP: podés diseñar pilotos de IA clínica antes de que la regulación llegue y los trabe. El modelo Utah (sandbox + métricas públicas) es lo que vale proponer a Gerencia General hoy. Si lo diseña ASESP, ASESP lidera.
+Qué dice X:
+• @donqdao (médico e investigador de salud digital): "Utah eligió abrir un camino para más acceso y menores costos, con pilotos y salvaguardas. California eligió una prohibición lisa y llana." https://x.com/donqdao/status/2127556846881763609
+Link: https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/
+
+*4. Google desactivó el uso de tu historial para entrenar IA*
+Lo nuevo: La política de julio 2026 que vinculaba historial de búsquedas y entrenamiento de IA fue revertida el 30 de noviembre, tras presión de la EFF, Consumer Federation of America y una investigación legal anunciada por Migliaccio & Rathod. Ahora los usuarios pueden mantener el historial activo sin que se use para entrenar modelos de IA generativa.
+Por qué te lo digo:
+• Para cualquier empresa uruguaya con Google Workspace: hoy se puede revisar la configuración de cuenta y desactivar el uso de datos en entrenamiento sin perder el historial. La pregunta "¿Sabés cómo están configuradas las cuentas de Google de tu empresa respecto al entrenamiento de IA?" abre una consultoría corta y fácil.
+Qué dice X:
+• @Dinosn (investigador de seguridad): "Google va a dejar que los usuarios frenen el entrenamiento de IA con sus datos sin perder el historial de búsqueda." https://x.com/Dinosn/status/2127678940042887413
+• @sammygurus (analista de producto): "Podés mantener activado el historial de Search Services y a la vez excluirte del entrenamiento de modelos de IA generativa." https://x.com/sammygurus/status/2127631434252787911
+Link: https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+
+*5. AGESIC: curso gratuito de IA, cierra el 20 de diciembre*
+Lo nuevo: "IA y Ciudadanía Digital: comprender, aplicar y reflexionar" — virtual, gratuito, abierto a funcionarios y empleados de organismos del Estado, incluidas mutualistas. El plazo cierra el 20 de diciembre.
+Por qué te lo digo:
+• Si hay alguien en tu equipo de ASESP que nunca trabajó con IA en un contexto estructurado, esta semana es la última para anotarlo antes de que se cierre la inscripción.
+Link: https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/curso-gratuito-sobre-inteligencia-artificial-ciudadania-digital
+
+*Oportunidad del día*
+La señal: Aries Global levantó $500 millones para comprar empresas de software B2B con clientes cautivos y aplicarles IA para aumentar ingresos — no recortar costos. El modelo funciona porque el cliente ya existe, el software ya corre, y la IA solo mejora lo que ya vende. General Catalyst lo financió sin tomar equity, a cambio de participación en ingresos.
+La puerta: Una distribuidora de alimentos o empresa de servicios en Montevideo con 10 a 30 empleados, con algún software de gestión (facturación, stock, rutas de reparto) que nunca actualizaron. El que siente el dolor: el dueño o el gerente, que arma rutas, pedidos y seguimientos a mano porque "así siempre se hizo".
+La frase para abrir: "¿Si no tuvieras que hacer ningún pedido a mano esta semana, en qué usarías ese tiempo?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-01.html
