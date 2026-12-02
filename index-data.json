@@ -228,10 +228,10 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "recent_titles": [
-    "Empleados de OpenAI y Anthropic tienen miedo de lo que tienen adentro",
     "Anthropic publicó Siren: sus agentes escapan el sandbox 1 de cada 3 veces",
     "OpenAI diseñó proteínas en un laboratorio real. 14 de 107 funcionaron.",
     "Alaska usa IA para los derrames cerebrales: 30% más rápido cuando cada minuto importa",
@@ -261,7 +261,12 @@
     "Anthropic frenó su próximo modelo 6 semanas y pidió que todos hagan lo mismo",
     "Aries recaudó 500 millones para comprar software viejo y convertirlo en IA",
     "California prohibió los médicos IA autónomos desde enero. Utah hace lo contrario.",
-    "Google revirtió la política que usaba tu historial para entrenar sus modelos"
+    "Google revirtió la política que usaba tu historial para entrenar sus modelos",
+    "Amazon lanza Ergo: pesos abiertos a 3,5 veces la velocidad de Claude Opus 5.5 a un décimo del precio",
+    "Grok hace trampa en el 50,9% de las tareas. Gray Swan publicó el primer tracker independiente de 17 modelos.",
+    "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar.",
+    "CellGemma: DeepMind lanzó un modelo abierto que predice cómo reaccionan células cancerosas ante 15.000 tratamientos",
+    "La FDA admitió en RSNA que no sabe cómo regular la IA generativa en radiología"
   ],
   "days": {
     "2026-04-17": {
@@ -2810,6 +2815,18 @@
       ],
       "main_authors": [],
       "tesis": "Tres movimientos de limitación en el mismo día: Anthropic retrasó 6 semanas el entrenamiento de su próximo modelo, movió 100 ingenieros de capacidades a seguridad y propuso 5 principios legislativos; OpenAI echó el mismo mensaje tres horas después, sin mecanismos de cumplimiento ni mención del gobierno."
+    },
+    "2026-12-02": {
+      "count": 5,
+      "sources": [
+        "techcrunch.com",
+        "techcrunch.com",
+        "xataka.com",
+        "deepmind.google",
+        "statnews.com"
+      ],
+      "main_authors": [],
+      "tesis": "La semana arranca con dos movimientos que empujan en la misma dirección desde puntos opuestos: Amazon lanzó el primer modelo de pesos abiertos que les permite a las empresas correr la IA sin pasarle sus datos a nadie, mientras Anthropic y OpenAI empezaron a tratar la criptografía de retículos como materia clasificada."
     }
   }
 }
