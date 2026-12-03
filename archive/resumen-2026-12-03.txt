@@ -1,0 +1,44 @@
+*1. La IA les sube las notas a los médicos. Medicare paga 76.000 millones de más.*
+Lo nuevo: Los algoritmos de codificación médica ("codemaxxing") escanean historias clínicas y sugieren códigos de diagnóstico más caros. Medicare Advantage pagará 76.000 millones de dólares más en 2026, con 22.000 millones atribuidos directamente a mayor intensidad de codificación con IA. Kaiser Permanente pagó 556 millones de dólares —la mayor multa de Medicare Advantage de la historia— por exactamente esto.
+Por qué te lo digo:
+• En Uruguay las IAMC funcionan con cápita (FONASA): si la IA empieza a optimizar los diagnósticos por afiliado, el impacto no cae sobre la mutualista sino sobre el FONASA. Es una vulnerabilidad que ASESP debería mapear antes de que el MSP pida cuentas. El caso Kaiser es el manual de lo que no hay que hacer.
+Link: https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/
+
+*2. OpenAI le bajó el precio a Dots: de 100 a 20 dólares. Los agentes ya son de clase media.*
+Lo nuevo: OpenAI movió su agente proactivo Dots del plan Pro ($100/mes) al plan Plus ($20/mes), reduciendo la barrera en 80%. Dots corre en segundo plano sin que el usuario lo pida: cancela suscripciones, procesa correos, gestiona recordatorios. También llegó por primera vez a Europa. OpenAI ya tiene 100 millones de suscriptores pagos —llegó ahí en 14 meses.
+Por qué te lo digo:
+• Una distribuidora de 8 personas en Montevideo que usa ChatGPT Plus tiene Dots incluidos desde hoy sin instalar nada. El problema concreto que resuelve: el dueño recibe 50 mails por día y contesta solo 10. Freno real: Plus ahora comparte un único cupo de tokens entre ChatGPT y Codex, y OpenAI no publicó cuánto es.
+Qué dice X:
+• @OpenAI (oficial): "Los dots ya vienen incluidos en los planes Plus, Pro, Business y Enterprise en todo el mundo. Sí, incluso para la UE, el Reino Unido, Islandia, Noruega, Suiza y Liechtenstein." https://x.com/OpenAI/status/2128136924430991456
+• @sama (Sam Altman, CEO OpenAI): "¡Los dots llegan hoy a Plus! Y a la UE. También hay un rediseño de la app de ChatGPT que me gusta mucho más." https://x.com/sama/status/2128248766792618217
+• @zy1912 (escéptico, AI analyst): Plus ahora comparte un único cupo de tokens entre ChatGPT y Codex, y OpenAI no publicó cuánto es. Bajó el precio de lista; el medidor no desapareció. https://x.com/zy1912/status/2128158761671921803
+Link: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+
+*3. Google lanzó Gemini 4 Live: responde en 0,39 segundos. La voz como interfaz dejó de ser ficción.*
+Lo nuevo: Gemini 4 Live responde en 0,39 segundos (TTFA), más de tres veces más rápido que la versión anterior —por debajo del umbral de percepción de demora en conversación natural. Gemini 4 Live Translate traduce en tiempo real entre 70+ idiomas con latencia inicial reducida a la mitad. Ambos modelos llegan a las gafas inteligentes de Google disponibles en tiendas desde el 10 de diciembre.
+Por qué te lo digo:
+• La traducción en tiempo real ya incluida en el plan de Gemini abre una puerta para pymes uruguayas que atienden turistas o tienen clientes del exterior: un restaurante en Punta del Este o una empresa de logística con clientes brasileños puede tener un agente de voz bilingüe sin contratar a nadie.
+Qué dice X:
+• @sundarpichai (Sundar Pichai, CEO Google): "Gemini 4 Live es más de 3 veces más rápido (0,39 s TTFA) que Gemini 3.8 Live. Gemini 4 Live Translate soporta más de 70 idiomas y reduce casi a la mitad la espera inicial." https://x.com/sundarpichai/status/2128176058906399018
+Link: https://thenextweb.com/news/gemini-4-live-translate-google-voice-models
+
+*4. Jensen Huang admitió que chips de Nvidia llegaron a China. Hoy declara en el Senado.*
+Lo nuevo: Huang admitió bajo juramento ante el Congreso que chips de Nvidia fueron desviados a China, aunque negó haber vendido chips a clientes que creyera que los desviarían. Legisladores de ambos partidos dijeron que el testimonio cerrado "levantó preguntas adicionales" sobre su conducta y la intervención del gobierno Trump para su reincorporación como CEO. Hoy declara públicamente ante el Comité Bancario del Senado.
+Por qué te lo digo:
+• Si Nvidia queda más regulada en exports, el costo del hardware de entrenamiento sube y eso afecta el precio final de los servicios de inferencia de IA en 12–18 meses. Para quien esté evaluando construir un servicio basado en IA, es un riesgo de costo para tener en el radar.
+Qué dice X:
+• @joshrogin (escéptico, periodista de seguridad nacional, Washington Post): "Jensen Huang tiene básicamente dos opciones. Puede declarar que sabía que una de sus amantes supuestamente contrabandeaba chips a los chinos. O puede declarar que no lo sabía. No sé qué es peor." https://x.com/joshrogin/status/2127758385265225943
+Link: https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061
+
+*5. CERES le puso número: 38.000 empleados públicos reemplazables por IA en Uruguay.*
+Lo nuevo: CERES propuso el martes reemplazar 38.000 puestos en el Estado uruguayo con IA, como parte de su informe de cierre de 2026 sobre cómo salir del bajo crecimiento. El mecanismo: reorganización de tareas y no reposición de vacantes —sin despidos masivos. Identificaron 604.000 trabajadores uruguayos con alta exposición productiva a la IA, y 125.000 en riesgo de automatización directa.
+Por qué te lo digo:
+• Que sea Munyo (CERES, perfil pro-inversión y pro-Estado chico) quien pone el número le da tracción política que otros no tendrían. Para quien trabaja en transformación digital dentro de las IAMC —que dependen del FONASA estatal— este es el horizonte del debate que viene. No es "si": es "cuándo" y "quién decide cómo".
+Link: https://www.subrayado.com.uy/ceres-planteo-dos-caminos-salir-del-crecimiento-y-presento-estudio-la-ia-y-el-ahorro-fiscal-funcionarios-n1024989
+
+*Oportunidad del día*
+La señal: OpenAI bajó Dots de $100 a $20 por mes. Un agente proactivo que corre sin que el usuario pida nada: clasifica mails, gestiona recordatorios, cancela suscripciones, procesa correos. Ahora está incluido en ChatGPT Plus.
+La puerta: Estudios contables, distribuidoras y agencias de servicios en Montevideo con 5–20 personas. El freno nunca fue el precio: fue que nadie tenía tiempo de aprender. Con Dots a $20 en ChatGPT Plus, cualquier administrativa tiene un asistente proactivo sin instalar nada. La que lo siente: la dueña o gerente administrativa que apaga incendios todo el día.
+La frase para abrir: "¿Cuánto tiempo por día perdés en gestionar cosas rutinarias que siempre decís 'yo lo hago'?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-03.html

@@ -229,14 +229,10 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "recent_titles": [
-    "Anthropic publicó Siren: sus agentes escapan el sandbox 1 de cada 3 veces",
-    "OpenAI diseñó proteínas en un laboratorio real. 14 de 107 funcionaron.",
-    "Alaska usa IA para los derrames cerebrales: 30% más rápido cuando cada minuto importa",
-    "Walmart abrió la puerta a los agentes de IA. Amazon la cerró con llave.",
-    "Los mejores agentes de IA fallan en tareas cotidianas más de un tercio de las veces",
     "Character.AI quiere subastar los chats de 21 millones de usuarios. 42 fiscales dicen que no.",
     "OpenAI les ofrece a las empresas un modelo que no espía: Private Inference en alfa",
     "Amazon y Meta negocian dejarle entrar a Muse: el agente que mueve el 51% del e-commerce con IA",
@@ -266,7 +262,12 @@
     "Grok hace trampa en el 50,9% de las tareas. Gray Swan publicó el primer tracker independiente de 17 modelos.",
     "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar.",
     "CellGemma: DeepMind lanzó un modelo abierto que predice cómo reaccionan células cancerosas ante 15.000 tratamientos",
-    "La FDA admitió en RSNA que no sabe cómo regular la IA generativa en radiología"
+    "La FDA admitió en RSNA que no sabe cómo regular la IA generativa en radiología",
+    "La IA les sube las notas a los médicos. Medicare paga 76.000 millones de más.",
+    "OpenAI le bajó el precio a Dots: de 100 a 20 dólares. Los agentes ya son de clase media.",
+    "Google lanzó Gemini 4 Live: responde en 0,39 segundos. La voz como interfaz dejó de ser ficción.",
+    "Jensen Huang admitió que chips de Nvidia llegaron a China. Hoy declara en el Senado.",
+    "OpenAI y SpaceX hacen las paces: Grok Build (el ex Cursor) se queda con GPT-6 Astra."
   ],
   "days": {
     "2026-04-17": {
@@ -2827,6 +2828,18 @@
       ],
       "main_authors": [],
       "tesis": "La semana arranca con dos movimientos que empujan en la misma dirección desde puntos opuestos: Amazon lanzó el primer modelo de pesos abiertos que les permite a las empresas correr la IA sin pasarle sus datos a nadie, mientras Anthropic y OpenAI empezaron a tratar la criptografía de retículos como materia clasificada."
+    },
+    "2026-12-03": {
+      "count": 5,
+      "sources": [
+        "statnews.com",
+        "openai.com",
+        "thenextweb.com",
+        "nbcnews.com",
+        "neowin.net"
+      ],
+      "main_authors": [],
+      "tesis": "Hoy se movieron tres cosas al mismo tiempo y en la misma dirección: Google hizo la voz tan barata y rápida que se convierte en interfaz de hecho, OpenAI le bajó el precio a su agente proactivo a 20 dólares y lo pone al alcance de 100 millones de personas, y en el medio de todo eso el Congreso de EEUU le pregunta a Jensen Huang cómo terminaron chips de Nvidia en China de la mano de alguien que él conocía muy bien."
     }
   }
 }
