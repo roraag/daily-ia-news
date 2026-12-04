@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grok Bot Rodrigo</title>
+<meta name="description" content="Grok Bot Rodrigo es el asistente personal de Rodrigo Ramos Aguirre. Lee en solo lectura su cuenta de YouTube y su cuenta de Spotify para armarle recomendaciones. No es un servicio público.">
+<style>
+  :root {
+    --bg: #fdfcf8;
+    --fg: #1a1a1a;
+    --muted: #666;
+    --border: #e5e5e0;
+    --accent: #2952a3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a1a;
+      --fg: #e8e8e4;
+      --muted: #999;
+      --border: #333;
+      --accent: #7fa8d9;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+  .top {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: baseline;
+    flex-wrap: wrap;
+    margin-bottom: 2.5rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.95rem;
+  }
+  .brand { font-weight: 600; }
+  .top a, main a { color: var(--accent); }
+  .top a { text-decoration: none; font-weight: 600; }
+  .top a:hover, main a:hover { text-decoration: underline; }
+  .kicker {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  h1 {
+    font-family: "IBM Plex Serif", Georgia, serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+  h2 {
+    font-family: "IBM Plex Serif", Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin: 2.2rem 0 0.7rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid var(--border);
+  }
+  p { margin-bottom: 0.9rem; }
+  ul { padding-left: 1.25rem; margin-bottom: 0.9rem; }
+  li { margin-bottom: 0.55rem; }
+  code { font-size: 0.9em; }
+  .privacy-callout {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    padding: 1rem 1.15rem;
+    margin-top: 0.4rem;
+  }
+  .privacy-callout p:last-child { margin-bottom: 0; }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav class="top">
+    <span class="brand">Grok Bot Rodrigo</span>
+    <a href="https://roraag.github.io/daily-ia-news/grok-bot-rodrigo/privacidad.html">Política de privacidad</a>
+  </nav>
+
+  <p class="kicker">Asistente personal</p>
+  <h1>Grok Bot Rodrigo</h1>
+  <p>Grok Bot Rodrigo es un asistente personal de Rodrigo Ramos Aguirre. Lo usa únicamente él. No es un servicio público y no tiene otros usuarios.</p>
+  <p>El asistente lee datos de las cuentas del propio Rodrigo y, con eso, le arma recomendaciones personales.</p>
+
+  <h2>Qué datos lee</h2>
+  <ul>
+    <li>YouTube, en modo solo lectura. Accede a la cuenta de YouTube de Rodrigo: suscripciones, videos que le gustaron y listas de reproducción. El permiso que solicita es <code>youtube.readonly</code>. No publica, no comenta, no edita ni borra nada en esa cuenta.</li>
+    <li>Spotify. Lee datos de la cuenta de Spotify de Rodrigo, también para armarle recomendaciones personales.</li>
+  </ul>
+
+  <h2>Para qué pide esos datos</h2>
+  <p>El único fin es recomendarle a Rodrigo contenido a partir de lo que él ya mira y escucha. Esos datos no se usan para otra persona, no se venden, no se comparten con terceros, no se usan para publicidad y no se usan para entrenar modelos de inteligencia artificial.</p>
+
+  <h2>Privacidad</h2>
+  <div class="privacy-callout">
+    <p>Qué datos se leen, dónde se guardan, cómo se revoca el acceso de Google y cómo se pide la eliminación está en la <a href="https://roraag.github.io/daily-ia-news/grok-bot-rodrigo/privacidad.html">política de privacidad de Grok Bot Rodrigo</a>.</p>
+  </div>
+
+  <h2>Contacto</h2>
+  <p>Rodrigo Ramos Aguirre<br>
+  <a href="mailto:rodrigora92@gmail.com">rodrigora92@gmail.com</a></p>
+
+  <footer>
+    <p><a href="https://roraag.github.io/daily-ia-news/grok-bot-rodrigo/privacidad.html">Política de privacidad</a></p>
+  </footer>
+</main>
+</body>
+</html>
