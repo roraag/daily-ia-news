@@ -1,0 +1,48 @@
+*1. Huang admitió bajo juramento. Warren dice que lo deben procesar.*
+Lo nuevo: Jensen Huang declaró ante el Senado de EE.UU. que computadoras con chips de Nvidia están siendo contrabandeadas a China — primera admisión pública después de meses de negativas. En el centro del escándalo: Alice Huang (ex CEO de Megaspeed, Singapur), investigada por vínculos con espionaje chino. La senadora Elizabeth Warren pidió derivar el caso al DOJ; el Senado citó al secretario de Comercio para el 17 de diciembre.
+Por qué te lo digo:
+• Si evaluás comprar GPUs propias para 2027, esperá a que se resuelva la audiencia del 17 de diciembre: la incertidumbre regulatoria sobre Nvidia afecta a toda la cadena de proveedores de hardware de IA.
+Qué dice X:
+• @DailySignal (medio conservador): "El CEO de Nvidia le dijo al Comité Bancario del Senado que computadoras con chips de Nvidia fueron contrabandeadas a China, pero negó que la empresa haya violado a sabiendas los controles de exportación." https://x.com/DailySignal/status/2128595752196649056
+• @_Investinq (escéptico · análisis político): "Larry Kudlow dice que el testimonio a puertas cerradas de Huang hace más probable una ley más dura: «En todo este tema, no le fue bien»." https://x.com/_Investinq/status/2128325871522222544
+Link: https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony
+
+*2. Amazon, Anthropic, Apple, Google y Microsoft firmaron juntos: migrá tu criptografía antes de que sea tarde.*
+Lo nuevo: Anthropic publicó un paper donde sus modelos encontraron un algoritmo teórico que ataca los estándares de cifrado post-quantum del NIST. La NSA pidió a Anthropic y OpenAI pausar su investigación criptográfica y coordinar con un equipo dedicado de la agencia. Ocho grandes tecnológicas firmaron una declaración conjunta instando a migrar ya. Bitcoin cayó 8,6% en 24 horas.
+Por qué te lo digo:
+• Los sistemas de historia clínica usan cifrado estándar: la señal correcta no es "urgente hoy" sino preguntarle al proveedor de software clínico si tiene un roadmap de migración post-quantum antes de renovar contratos en ASESP.
+Qué dice X:
+• @AnthropicAI (Anthropic oficial): "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move..." https://x.com/AnthropicAI/status/2128328091781226844
+• @IntCyberDigest (escéptico · seguridad internacional): "La NSA pidió a OpenAI y Anthropic pausar su investigación criptográfica. La agencia quería cualquier trabajo adicional restringido a un equipo pequeño que coordine con la NSA." https://x.com/IntCyberDigest/status/2128674147555311770
+Link: https://thenextweb.com/news/tech-giants-post-quantum-encryption-ai
+
+*3. Claude adentro de tu data center: AWS construyó el modo en que tus datos nunca salen de tu edificio.*
+Lo nuevo: AWS AI Factories trae Claude Opus, Sonnet, Haiku y Fable a servidores propios del cliente con Zero Operator Access: ni AWS ni Anthropic ven los datos ni los usan para entrenar modelos. Akbank, Forlex (Brasil) y Petrobras ya están explorando la solución — los tres tienen restricciones regulatorias de residencia de datos que antes los excluían de usar Claude.
+Por qué te lo digo:
+• Este es el argumento que faltaba para llevar Claude a los procesos clínicos en ASESP sin que el directorio se preocupe por dónde van los datos: el contrato de Zero Operator Access es el tipo de garantía contractual que un directorio de IAMC puede leer.
+Qué dice X:
+• @stretchcloud (Prasenjit Sarkar, cloud architect): "El equipo de compliance de un banco tiene una sola pregunta real para cualquier proveedor de IA: ¿a dónde va el prompt después de que apretás enviar? AWS acaba de dar una respuesta muy literal." https://x.com/stretchcloud/status/2128500755720024327
+• @zhaozhao7799 (escéptico · análisis cloud): "No es exclusivo: AWS llevó también los modelos de OpenAI a AI Factories la misma semana, y Google y Microsoft ya ofrecen opciones on-prem. El verdadero ganador del peaje es AWS." https://x.com/zhaozhao7799/status/2128462000187482329
+Link: https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
+
+*4. OpenAI se estancó. $50.000 millones, mismo número que hace dos meses, 20% abajo del objetivo.*
+Lo nuevo: OpenAI cerró noviembre con $50.000 millones de ARR, igual que en septiembre. El objetivo interno para Q4 era $62.000 millones. GPT-6.2 no movió la aguja en enterprise ni en consumo. La empresa trata de cerrar una ronda de $20.000 millones con $750.000 millones comprometidos en infraestructura. El Kospi de Corea cayó 5% y SoftBank 7% con la noticia.
+Por qué te lo digo:
+• El mercado llegó a un techo de precios para herramientas genéricas de IA: las que ganan ahora son las más específicas, no las más baratas. Si vendés servicios de IA para pymes, el momento de posicionarte como especialista ya llegó.
+Qué dice X:
+• @wallstengine (análisis financiero): "OpenAI cerró noviembre con $50.000 millones de ingresos anualizados, más o menos igual que hace dos meses y casi 20% POR DEBAJO de su proyección interna. La publicidad en ChatGPT ya llegó a $3.000 millones de ARR." https://x.com/wallstengine/status/2128671950247690477
+• @Abhishekkar_ (escéptico · mercados): "La empresa detrás de ChatGPT acaba de asustar a los mercados asiáticos. El Kospi de Corea se hundió 5%. SoftBank cayó 7%. Lección: el hype de la IA todavía necesita ingresos de IA." https://x.com/Abhishekkar_/status/2128763588433387565
+Link: https://www.wsj.com/tech/ai/openai-revenue-target-miss
+
+*5. Uruguay redacta el decreto pionero de IA para el Estado. AGESIC lleva el registro.*
+Lo nuevo: El gobierno uruguayo está redactando un decreto que regula el uso de IA en la administración pública. AGESIC estará a cargo de un Registro de Sistemas de IA y un Comité Estratégico de IA y Datos para el Sector Público. Los criterios incluyen protección de datos personales, transparencia, supervisión humana y prevención de riesgos.
+Por qué te lo digo:
+• Si el decreto exige residencia de datos y auditoría de algoritmos para contratos con el Estado, las IMACs con vínculos con ASSE o el MSP van a tener que cumplirlos: conviene leer el texto cuando salga, antes de que sea obligatorio.
+Link: https://www.elobservador.com.uy/ciencia-y-tecnologia/gobierno-uruguayo-redacta-un-decreto-pionero-la-region-regular-el-uso-la-ia-la-administracion-publica-n6065118
+
+*Oportunidad del día*
+La señal: OpenAI se estancó en $50.000 millones de ARR porque las empresas no subieron el gasto en GPT-6.2. Las que ganan terreno son las que resuelven un problema específico con demostración de ROI, no las que usan IA genérica.
+La puerta: Agencias creativas, estudios de contenido y equipos de marketing en Montevideo de 5 a 15 personas que ya producen con IA pero siguen cobrando lo mismo. El que lo siente: el dueño que nota que tarda menos en entregar pero su cliente le negocia precio "porque ahora es más fácil con IA".
+La frase para abrir: "¿Vos bajaste precio cuando empezaste a usar IA, o tus clientes te lo bajaron ellos?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-04.html
