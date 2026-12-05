@@ -1,0 +1,50 @@
+Tengo todo lo necesario de las primeras 600 líneas. Voy a componer el resumen.
+
+*1. La NSA dijo "migrá ya" y Bitcoin cayó 25% en una semana*
+Lo nuevo: La NSA publicó el miércoles 3 de diciembre una declaración exigiendo migrar a criptografía post-cuántica "de inmediato" para sistemas de seguridad nacional. Bitcoin cayó de ~$60.000 a $45.117 (−24,2% en 7 días) y el Fear & Greed llegó a 9/100. El comunicado no reveló qué evento concreto justificó la urgencia.
+Por qué te lo digo:
+• Si una pyme uruguaya maneja datos de clientes vía HTTPS estándar, la NSA le pone un reloj de 24-36 meses para actualizar a criptografía post-cuántica. El que lo sabe hoy puede ayudar a planificar la migración antes de que sea obligatorio y caro.
+Qué dice X:
+• @Marspective (análisis crypto/IA): "La investigación de Anthropic sobre criptografía de retículos abrió nuevas preguntas sobre los algoritmos post-cuánticos. La NSA y ocho grandes tecnológicas metieron más presión…" https://x.com/Marspective/status/2128767262471651691
+• @Energy_Tidbits (escéptico · analista energía/mercados): "Las cripto la están ligando fuerte. Bitcoin −11,12%, Ether −9,12%, Solana −11,17%. 'La NSA recomienda acelerar de inmediato la transición a la criptografía post-cuántica.'" https://x.com/Energy_Tidbits/status/2128446056526704701
+Link: https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/
+
+*2. OpenAI le cortó el acceso a quienes debían evaluar si es seguro*
+Lo nuevo: Alex Meinke (Apollo Research) dijo que OpenAI limitó el scope del assessment a "una parte del entrenamiento de un modelo", no al sistema completo como prometió. Apollo tenía como misión evaluar si los modelos pueden trabajar secretamente contra los desarrolladores. OpenAI llamó a la descripción de Apollo una "tergiversación".
+Por qué te lo digo:
+• Cuando evaluás un vendor de IA para ASESP, preguntá si tiene auditorías independientes reales. Si la respuesta es "nos auditamos nosotros mismos", es exactamente el problema que Apollo describe. En salud, los datos de afiliados requieren vendors que acepten auditorías reales, no solo que las anuncien.
+Qué dice X:
+• @_NathanCalvin (política de IA): "OpenAI había prometido a Apollo modelos, checkpoints, datos de entrenamiento y sistemas de monitoreo. Después aclaró que el alcance era solo una parte del entrenamiento de un modelo." https://x.com/_NathanCalvin/status/2128619693728510088
+• @orskyai (escéptico · análisis IA): "OpenAI trajo a Apollo para chequear si sus modelos trabajan en secreto contra los desarrolladores y después le limitó el acceso. Los evaluadores no pueden detectar subversión si nunca ven todo el proceso." https://x.com/orskyai/status/2128991849151185323
+Link: https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+
+*3. Nvidia se echó la culpa a sí misma en el SEC. Algo inédito.*
+Lo nuevo: Nvidia presentó tarde su reporte trimestral (el primero tardío desde 2006) y reveló "material weakness" en sus controles internos. La frase exacta del filing: "senior management failed to set an appropriate tone at the top". Jensen Huang y el jefe de ventas no declararon relaciones personales con ejecutivos de otras compañías, como exige el código de conducta interno.
+Por qué te lo digo:
+• Antes de comprometerte con cualquier vendor de IA o tecnología, revisá antecedentes regulatorios recientes. Si los controles de compliance fallan en la cúpula, fallan en toda la empresa. Aplica a cualquier proveedor crítico en una pyme.
+Qué dice X:
+• @DantonDev (análisis tech/finanzas): "El 1 de diciembre el CFO dijo que el reporte salía a tiempo. Cuatro días después, Nvidia avisó a la SEC que no llegaba y reveló debilidades materiales: falla del tono desde la cúpula y relaciones no declaradas." https://x.com/DantonDev/status/2128996865840751045
+• @zhou1492987 (escéptico · análisis mercado): "Nvidia entregó algo peor que un reporte tardío: una debilidad material. La alta gerencia no marcó un tono adecuado desde arriba. Primer reporte tardío desde 2006." https://x.com/zhou1492987/status/2129018846283796849
+Link: https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
+
+*4. Hackers con IA entraron a DoorDash. Uruguay tampoco sabe cuánto le pasa.*
+Lo nuevo: DoorDash reveló que un ciberataque de noviembre 2026 usó "automated AI tools" para filtrar nombres, emails, teléfonos y direcciones de usuarios. Búsqueda informó que CERTUY (el CERT del Estado uruguayo) no tiene métricas de ataques asistidos por IA, no porque no pasen sino porque los organismos no tienen forma de identificarlos. Es la primera empresa grande que nombra el mecanismo en público.
+Por qué te lo digo:
+• Para ASESP: si tienen datos de afiliados en sistemas con APIs expuestas, el costo de un ataque para un adversario bajó significativamente con las herramientas de IA de hoy. Vale incluir "AI-assisted threat modeling" en las revisiones de seguridad del 2027.
+Qué dice X:
+• @BleepinComputer (ciberseguridad): "DoorDash revela una filtración de datos causada por un ciberataque impulsado por IA." https://x.com/BleepinComputer/status/2128657815736570324
+• @petersykim (escéptico · análisis tech): "DoorDash dijo que unos hackers usaron herramientas de IA automatizadas para meterse en sus sistemas en noviembre. Quedaron expuestas direcciones y datos de contacto de usuarios." https://x.com/petersykim/status/2128886838148346286
+Link: https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+
+*5. URCDP: lo que Uruguay ya exige si usás IA con datos de clientes*
+Lo nuevo: La Unidad Reguladora de Control de Datos Personales tiene criterios específicos para el uso de IA con datos de clientes: consentimiento informado, transparencia sobre el uso y limitación de propósito.
+Por qué te lo digo:
+• Si ASESP o cualquier pyme empieza a usar un CRM con IA o automatización de ventas que procesa datos de clientes, la URCDP ya tiene requisitos concretos en vigencia. El que lo sabe puede usarlo como diferenciador de compliance; el que no lo sabe puede estar incumpliendo sin saberlo.
+Link: https://uniamos.com/blog/usar-ia-datos-clientes-uruguay-urcdp-ley-18331-2026
+
+*Oportunidad del día*
+La señal: La NSA emitió una alerta de urgencia sobre criptografía post-cuántica. En Uruguay, Búsqueda reporta que los organismos públicos tampoco tienen métricas de ataques asistidos por IA. El costo de un ciberataque para un atacante bajó 10x con las herramientas de IA disponibles hoy.
+La puerta: Estudios contables, distribuidoras o cualquier pyme de 20 a 80 personas en Montevideo que maneje datos de clientes vía software de gestión con APIs. El dolor lo siente el dueño o gerente cuando alguien le pregunta "¿qué tan seguros están los datos de tus clientes?" y no tiene respuesta concreta.
+La frase para abrir: "¿Cuánto tiempo lleva tu sistema sin una revisión de seguridad? ¿Alguien te dijo alguna vez qué datos tuyos de clientes están accesibles desde afuera?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-05.html

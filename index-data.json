@@ -231,9 +231,14 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "recent_titles": [
+    "La NSA dijo 'migrá ya' y Bitcoin se desplomó 25% en una semana",
+    "OpenAI le cortó el acceso a quienes debían evaluar si es seguro",
+    "Nvidia se echó la culpa a sí misma en un filing del SEC",
+    "Hackers con IA entraron a DoorDash. Uruguay tampoco sabe cuánto le pasa.",
     "Claude convierte artefactos en apps instalables de Windows y Mac",
     "Los labs de IA guardan avances de criptografía que podrían leer el tráfico bancario",
     "OpenAI contrademanda a Apple: secretos industriales y bloqueo de proveedores de hardware",
@@ -264,11 +269,7 @@
     "Google lanzó Gemini 4 Live: responde en 0,39 segundos. La voz como interfaz dejó de ser ficción.",
     "Jensen Huang admitió que chips de Nvidia llegaron a China. Hoy declara en el Senado.",
     "OpenAI y SpaceX hacen las paces: Grok Build (el ex Cursor) se queda con GPT-6 Astra.",
-    "Huang admitió bajo juramento. Warren dice que mintió y que lo deben procesar.",
-    "Amazon, Anthropic, Apple, Google y Microsoft firmaron juntos: migrá tu criptografía antes de que sea tarde.",
-    "Claude adentro de tu data center: AWS construyó el modo en que tus datos nunca salen de tu edificio.",
-    "OpenAI se estancó. $50.000 millones, mismo número que hace dos meses, 20% abajo del objetivo.",
-    "Google abrió MedGemma 2: el modelo de salud que corre sin internet en un teléfono."
+    "Huang admitió bajo juramento. Warren dice que mintió y que lo deben procesar."
   ],
   "days": {
     "2026-04-17": {
@@ -2853,6 +2854,16 @@
       ],
       "main_authors": [],
       "tesis": "Hoy hay tres historias que se miran de reojo: Huang admitió bajo juramento que los chips de Nvidia llegaron a China; ocho labs de IA firmaron que la criptografía tiene un problema y que todos deberían migrar ya; y OpenAI cerró noviembre un 20% abajo de su propio objetivo."
+    },
+    "2026-12-05": {
+      "count": 4,
+      "sources": [
+        "arstechnica.com",
+        "techcrunch.com",
+        "theverge.com"
+      ],
+      "main_authors": [],
+      "tesis": "El paper de criptografía de Anthropic, la declaración de la NSA y el crash del 25% en Bitcoin son el mismo movimiento."
     }
   }
 }
