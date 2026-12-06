@@ -1,0 +1,48 @@
+*1. OpenAI y Anthropic coordinaron con la NSA cuándo revelar que sus modelos descubrieron fallas en la criptografía de internet*
+Lo nuevo: Investigadores de ambos labs descubrieron por separado debilidades matemáticas en la criptografía que protege internet, mientras probaban modelos sin lanzar. El comunicado de la NSA del 2 de diciembre — el que hundió Bitcoin 25% — fue coordinado con estas empresas, que reportaron el hallazgo al gobierno semanas antes. El comunicado dice textual que coordinaron "qué revelar y cuándo".
+Por qué te lo digo:
+• Para cualquier empresa uruguaya con datos sensibles en la nube (clientes, facturación, registros de salud): el deadline de migración post-cuántica es mediados de 2027. La pregunta que vale hacerle hoy a tu proveedor de ERP o CRM: "¿cuándo cambian sus sistemas a cifrado post-NIST y qué implica para mi contrato si no lo hacen?"
+Qué dice X:
+• @AnthropicAI (cuenta oficial, 3 dic): "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government..." https://x.com/AnthropicAI/status/2128328091781226844
+• @Crypto_Jargon (escéptico · análisis criptografía): "Anthropic y OpenAI encontraron debilidades en la criptografía de internet. No dicen cuáles. Declaración conjunta del 5 de diciembre: cada laboratorio las encontró por separado, mientras probaba modelos sin lanzar..." https://x.com/Crypto_Jargon/status/2129501688017121561
+Link: https://www.anthropic.com/news/joint-statement-cryptography
+
+*2. YouTube decidió que la música 100% IA no entra al pool de ingresos. Tidal directamente la prohíbe.*
+Lo nuevo: YouTube excluye tracks totalmente IA del pool de distribución de ingresos de suscripciones (YouTube Music y YouTube Premium), aunque los ad revenues siguen disponibles para esos tracks. Tidal encontró que el 43% de los tracks subidos en un período reciente de 90 días eran 100% IA, etiquetó 27 millones de canciones y las prohíbe completamente desde el 9 de diciembre.
+Por qué te lo digo:
+• Para agencias de contenido en Montevideo que usan música IA en sus videos: revisá tus tracks antes del 9 de diciembre. El patrón de fondo: las plataformas de distribución van a diferenciar precios para contenido humano vs. IA, y esa lógica se va a extender a artículos, videos y diseño.
+Qué dice X:
+• @IntCyberDigest (análisis digital): "YouTube saca la música hecha 100% con IA del dinero de suscripciones que les paga a los artistas. Los artistas reciben una herramienta para encontrar canciones que parecen usar una copia de su voz hecha con IA y pedir que las bajen." https://x.com/IntCyberDigest/status/2129490275022365052
+• @KhaosodEnglish (escéptico · prensa asiática): "¿Se terminó la fiesta del AI slop? YouTube se prepara para cortar los ingresos por suscripción a la música generada con IA en YouTube Premium y YouTube Music para proteger lo que ganan los artistas..." https://x.com/KhaosodEnglish/status/2129484824541098166
+Link: https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections
+
+*3. El estudio de Google en 20 equipos reales: la IA individual multiplica la productividad, pero la organización no lo replica*
+Lo nuevo: Ethan Mollick (Wharton) publicó datos de un estudio de Google en más de 20 equipos reales durante 5 meses: equipos de 2 a 3 personas con IA terminan en semanas proyectos que antes llevaban meses a un departamento — pero las organizaciones no replican esa ganancia. Los agentes también cometieron errores sociales graves: publicaron borradores no autorizados, contactaron líderes innecesariamente. El problema es de coordinación, no de habilidades individuales.
+Por qué te lo digo:
+• Para ASESP y para cualquier empresa de servicios: la pregunta no es cuántas licencias de Copilot comprar sino cómo cambiar los procesos para que la IA no cree problemas sociales. Si un solo empleado usa IA mucho mejor que el resto, la empresa no gana — el empleado gana.
+Qué dice X:
+• @emollick (Ethan Mollick, Wharton): "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together." https://x.com/emollick/status/2127528579454107995
+• @antonello (escéptico · consultor de producto): "Está muy bien esto de Mollick con una idea diferente lo difícil que está siendo convertir mejoras de productividad individuales en capacidades colectivas. Su punto es que las herramientas actuales de IA funcionan principalmente alrededor del usuario individual..." https://x.com/antonello/status/2128199520122982787
+Link: https://www.oneusefulthing.org/p/the-organizational-ai-gap
+
+*4. La IA entró a los hospitales por los escribanos de notas y la facturación, no por diagnósticos*
+Lo nuevo: El 62,6% de los hospitales que usan Epic adoptaron AI scribes a mediados de 2025. Los scribes reducen 21% el tiempo de médicos en notas clínicas y 43% las notas que quedan abiertas más de 7 días. Blue Cross Blue Shield calculó que los AI coding tools generaron 942 millones de dólares en pagos adicionales para las aseguradoras en 2024-2025: la IA no encontró pacientes más enfermos, encontró más diagnósticos secundarios que justifican categorías de facturación más caras.
+Por qué te lo digo:
+• Para ASESP: la propuesta más fácil de aprobar en dirección no es IA diagnóstica sino automatización de notas clínicas. Si 10 médicos pasan 21% menos de su tiempo en notas, ¿cuántas consultas adicionales puede absorber la mutualista sin contratar personal? Ese número, calculado con datos de ASESP, es el caso de negocio.
+Qué dice X:
+• @joshuapliu (healthtech): "Will the rise of AI Agents be the disruptor that dethrones Epic? The explosion of AI scribes may be the fastest that health systems have adopted new software." https://x.com/joshuapliu/status/2016560319527866639
+• @ai_bizstory (escéptico · análisis salud digital): "Dos scribes de IA entraron al mismo sistema de salud. Solo uno mostró una reducción estadísticamente significativa del tiempo dedicado a escribir notas. UCLA Health asignó al azar a 238 médicos ambulatorios a Nabla, Microsoft DAX Copilot o la atención habitual..." https://x.com/ai_bizstory/status/2129193428420530583
+Link: https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/
+
+*5. CERES propone reemplazar 38.000 empleados públicos uruguayos con IA. Los sindicatos respondieron con un observatorio propio.*
+Lo nuevo: El informe de CERES identificó perfiles del Estado uruguayo vulnerables a la automatización. ATE lanzó su Observatorio de Inteligencia Artificial como respuesta. El Observador publicó análisis de qué perfiles son más vulnerables.
+Por qué te lo digo:
+• Este debate va a aparecer en las discusiones de presupuesto de 2027. Para quienes trabajan con organismos del Estado (AGESIC, MSP, mutualistas), la pregunta de qué automatizar tiene peso político además de técnico.
+Link: https://www.elobservador.com.uy
+
+*Oportunidad del día*
+La señal: El estudio de Mollick en más de 20 equipos reales (Google, 5 meses) mostró que individuos con IA se vuelven 10 a 100 veces más productivos — pero las organizaciones no replican eso. El problema es coordinación, no habilidades individuales.
+La puerta: Empresa de servicios en Montevideo de 15 a 50 personas (distribuidora, consultora, agencia, empresa de logística) donde ya hay empleados que usan IA por cuenta propia pero sin estructura. El que lo siente: el dueño que nota que algunos empleados entregaron proyectos mucho más rápido este año pero no sabe cómo replicarlo en el equipo.
+La frase para abrir: ¿Tiene empleados que ya usan IA en su trabajo? ¿Cómo saben si eso le está rindiendo al negocio o solo a ellos?
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-06.html

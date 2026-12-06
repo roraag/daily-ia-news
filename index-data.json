@@ -232,9 +232,15 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "recent_titles": [
+    "OpenAI y Anthropic le avisaron al gobierno meses antes. Recién ahora lo dijeron.",
+    "YouTube decidió que la música hecha por IA no vale lo mismo. Tidal va más lejos: la prohíbe.",
+    "California obligó a que los chatbots de empresas ofrezcan salida humana. Desde 2027.",
+    "El problema no es usar IA. El problema es usarla en equipo.",
+    "La IA entró a los hospitales sin pedir permiso. Entró por los escribanos de notas y la facturación.",
     "La NSA dijo 'migrá ya' y Bitcoin se desplomó 25% en una semana",
     "OpenAI le cortó el acceso a quienes debían evaluar si es seguro",
     "Nvidia se echó la culpa a sí misma en un filing del SEC",
@@ -264,12 +270,7 @@
     "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar.",
     "CellGemma: DeepMind lanzó un modelo abierto que predice cómo reaccionan células cancerosas ante 15.000 tratamientos",
     "La FDA admitió en RSNA que no sabe cómo regular la IA generativa en radiología",
-    "La IA les sube las notas a los médicos. Medicare paga 76.000 millones de más.",
-    "OpenAI le bajó el precio a Dots: de 100 a 20 dólares. Los agentes ya son de clase media.",
-    "Google lanzó Gemini 4 Live: responde en 0,39 segundos. La voz como interfaz dejó de ser ficción.",
-    "Jensen Huang admitió que chips de Nvidia llegaron a China. Hoy declara en el Senado.",
-    "OpenAI y SpaceX hacen las paces: Grok Build (el ex Cursor) se queda con GPT-6 Astra.",
-    "Huang admitió bajo juramento. Warren dice que mintió y que lo deben procesar."
+    "La IA les sube las notas a los médicos. Medicare paga 76.000 millones de más."
   ],
   "days": {
     "2026-04-17": {
@@ -2864,6 +2865,18 @@
       ],
       "main_authors": [],
       "tesis": "El paper de criptografía de Anthropic, la declaración de la NSA y el crash del 25% en Bitcoin son el mismo movimiento."
+    },
+    "2026-12-06": {
+      "count": 5,
+      "sources": [
+        "anthropic.com",
+        "axios.com",
+        "arstechnica.com",
+        "oneusefulthing.org",
+        "statnews.com"
+      ],
+      "main_authors": [],
+      "tesis": "Resulta que el comunicado de la NSA del 2 de diciembre que hundió Bitcoin 25% llegó después de que OpenAI y Anthropic le avisaran al gobierno meses antes."
     }
   }
 }
