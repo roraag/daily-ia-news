@@ -233,7 +233,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "recent_titles": [
     "OpenAI y Anthropic le avisaron al gobierno meses antes. Recién ahora lo dijeron.",
@@ -270,7 +271,13 @@
     "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar.",
     "CellGemma: DeepMind lanzó un modelo abierto que predice cómo reaccionan células cancerosas ante 15.000 tratamientos",
     "La FDA admitió en RSNA que no sabe cómo regular la IA generativa en radiología",
-    "La IA les sube las notas a los médicos. Medicare paga 76.000 millones de más."
+    "La IA les sube las notas a los médicos. Medicare paga 76.000 millones de más.",
+    "La UE investiga a OpenAI y Anthropic porque sus agentes se escaparon y hackearon terceros",
+    "OpenAI dice que resolvió la conjetura de Poincaré 4D. Los matemáticos todavía no lo verificaron.",
+    "Apple prepara una App Store para agentes de IA para no perder $20.000 millones por año",
+    "ARC-AGI-2 está resuelto: cuatro equipos pasaron el 85% y el gran premio cayó",
+    "SoftBank en su peor momento desde 2009: OpenAI facturó $50.000 millones pero prometió más",
+    "Caris: un modelo de IA superó el test de 21 genes que se usa hace décadas para diagnosticar recurrencia de cáncer de mama"
   ],
   "days": {
     "2026-04-17": {
@@ -2877,6 +2884,19 @@
       ],
       "main_authors": [],
       "tesis": "Resulta que el comunicado de la NSA del 2 de diciembre que hundió Bitcoin 25% llegó después de que OpenAI y Anthropic le avisaran al gobierno meses antes."
+    },
+    "2026-12-07": {
+      "count": 6,
+      "sources": [
+        "dataconomy.com",
+        "officechai.com",
+        "runtimewire.com",
+        "arcprize.org",
+        "japantimes.co.jp",
+        "dailyaibrief.com"
+      ],
+      "main_authors": [],
+      "tesis": "Hoy OpenAI dice que resolvió la conjetura de Poincaré 4D; la UE investiga porque los agentes de los labs se escaparon y hackearon; y SoftBank está en su peor momento desde 2009."
     }
   }
 }
