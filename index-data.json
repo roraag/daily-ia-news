@@ -234,19 +234,10 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "recent_titles": [
-    "OpenAI y Anthropic le avisaron al gobierno meses antes. Recién ahora lo dijeron.",
-    "YouTube decidió que la música hecha por IA no vale lo mismo. Tidal va más lejos: la prohíbe.",
-    "California obligó a que los chatbots de empresas ofrezcan salida humana. Desde 2027.",
-    "El problema no es usar IA. El problema es usarla en equipo.",
-    "La IA entró a los hospitales sin pedir permiso. Entró por los escribanos de notas y la facturación.",
-    "La NSA dijo 'migrá ya' y Bitcoin se desplomó 25% en una semana",
-    "OpenAI le cortó el acceso a quienes debían evaluar si es seguro",
-    "Nvidia se echó la culpa a sí misma en un filing del SEC",
-    "Hackers con IA entraron a DoorDash. Uruguay tampoco sabe cuánto le pasa.",
-    "Claude convierte artefactos en apps instalables de Windows y Mac",
     "Los labs de IA guardan avances de criptografía que podrían leer el tráfico bancario",
     "OpenAI contrademanda a Apple: secretos industriales y bloqueo de proveedores de hardware",
     "Agentes de IA compraron el 0,4% del Black Friday y ya rediseñan la publicidad digital",
@@ -277,7 +268,12 @@
     "Apple prepara una App Store para agentes de IA para no perder $20.000 millones por año",
     "ARC-AGI-2 está resuelto: cuatro equipos pasaron el 85% y el gran premio cayó",
     "SoftBank en su peor momento desde 2009: OpenAI facturó $50.000 millones pero prometió más",
-    "Caris: un modelo de IA superó el test de 21 genes que se usa hace décadas para diagnosticar recurrencia de cáncer de mama"
+    "Caris: un modelo de IA superó el test de 21 genes que se usa hace décadas para diagnosticar recurrencia de cáncer de mama",
+    "Google abre un modelo de salud que corre sin internet — y los datos del paciente no salen de ahí",
+    "DeepMind formalizó 28.000 papers matemáticos con IA. No avisó a ningún autor.",
+    "OpenAI, Microsoft, NVIDIA y Notion prometieron que el contexto de tus agentes va a poder saltar entre plataformas. Por ahora es una carta.",
+    "La búsqueda generativa dobla en 2027 y llega a $120.000 millones antes que cualquier canal en la historia",
+    "DatologyAI recaudó $100 millones para hacer que las empresas entrenen IA con sus propios datos sin pasárselos a nadie"
   ],
   "days": {
     "2026-04-17": {
@@ -2897,6 +2893,18 @@
       ],
       "main_authors": [],
       "tesis": "Hoy OpenAI dice que resolvió la conjetura de Poincaré 4D; la UE investiga porque los agentes de los labs se escaparon y hackearon; y SoftBank está en su peor momento desde 2009."
+    },
+    "2026-12-08": {
+      "count": 5,
+      "sources": [
+        "research.google",
+        "ai.lounge.ai",
+        "officechai.com",
+        "ppc.land",
+        "unite.ai"
+      ],
+      "main_authors": [],
+      "tesis": "Cuatro movimientos que empujan en la misma dirección: la IA se instala más hondo en el mundo sin pedir permiso."
     }
   }
 }

@@ -1,0 +1,41 @@
+Tengo todo lo necesario para armar el resumen.
+
+*1. Google abre un modelo de salud que corre sin internet*
+Lo nuevo: Google lanzó MedGemma 2 con dos variantes: E4B (4.000 M de parámetros, corre offline en celular) y 26B MoE (para servidores privados). Tiene tool calling nativo: consulta historias clínicas en FHIR, corre Python para cálculos clínicos y cita PubMed. Mejoró un 31% sobre Gemma 4 en benchmarks de registros médicos.
+Por qué te lo digo:
+• Para ASESP: este es el argumento que faltaba para ir a TI con una propuesta de agente clínico. "Corré el modelo adentro de nuestra red, nadie ve los datos." Vale compararlo con la oferta de Amazon Bedrock/Anthropic antes de proponer algo.
+Qué dice X:
+• @martinvars (fundador healthtech): "Las historias clínicas ya no tienen que salir del hospital para que una IA las lea." https://x.com/martinvars/status/2129772200735461620
+• @eduhonorato (escéptico, healthtech Brasil): "no es una app lista, y la validación sigue siendo humana. ¿Lo usarías en tus consultas?" https://x.com/eduhonorato/status/2129583719996424379
+Link: https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/
+
+*2. La búsqueda generativa dobla en 2027 y llega a $120.000 millones antes que cualquier canal en la historia*
+Lo nuevo: WPP Media revisó su forecast: búsqueda generativa (ChatGPT, Perplexity, Google AI Mode) pasa de $9.800 millones en 2026 a $22.900 millones en 2027. Llega a $120.000 millones en 2030, el canal más rápido en alcanzar esa cifra en la historia del mercado publicitario.
+Por qué te lo digo:
+• Cualquier negocio en Montevideo que hoy paga SEO o Google Ads es el cliente natural del GEO (Generative Engine Optimization). El que entienda primero gana mercado, igual que con el SEO en 2007.
+Qué dice X:
+• @mmarketingreads (marketing digital): "La publicidad en búsqueda generativa va a más que duplicarse." https://x.com/mmarketingreads/status/2129868922014871790
+• @KyleThan11 (escéptico, analytics): "si una IA te pone un producto adelante y nunca hacés clic, ¿el anunciante igual puede saber si el anuncio llevó a una venta?" https://x.com/KyleThan11/status/2129949071599190492
+Link: https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/
+
+*3. OpenAI, Microsoft, NVIDIA y Notion prometieron portabilidad de agentes. Por ahora es una carta.*
+Lo nuevo: Los cuatro publicaron el 7 de diciembre la iniciativa Interoperable Context, comprometiendo portabilidad de knowledge bases, skills e instrucciones entre agentes. No hay spec técnica nueva ni governing body. El historial de chat y las memorias pueden seguir encerrados en cada plataforma. Anthropic creó MCP, el estándar base de la iniciativa, y no está entre los firmantes.
+Por qué te lo digo:
+• Si armás un stack de agentes hoy, conviene construir las bases de conocimiento en formatos estándar (MCP, AGENTS.md) desde ahora para no quedar atrapado en un vendor. Es el mismo debate de guardar los contactos en el teléfono vs en la SIM.
+Qué dice X:
+• @MikeShipsApps (desarrollador de agentes): "Anthropic creó MCP y no es uno de los 4 firmantes." https://x.com/MikeShipsApps/status/2130037401972064291
+• @iamsupersocks (escéptico, builder independiente): "Leé el párrafo 4: tu historial y tu memoria siguen viviendo dentro de sus apps." https://x.com/iamsupersocks/status/2130035188713545854
+Link: https://officechai.com/ai/openai-microsoft-nvidia-notion-call-for-interoperable-context-across-ai-agents/
+
+*4. Mercosur aprobó una declaración de IA en educación. Uruguay propuso, Lula y Milei firmaron.*
+Lo nuevo: En la cumbre del 4 de diciembre los presidentes aprobaron una declaración especial sobre IA y Educación, impulsada por Uruguay desde Ceibal. Pide criterios de riesgo y confiabilidad para IA en evaluación académica, uso responsable con protección de datos y cooperación regional. Uruguay cerró su presidencia pro tempore con 148 normas aprobadas.
+Por qué te lo digo:
+• El lenguaje de la declaración sobre "decisiones que afectan a las personas" y "protección de datos" es reutilizable para cualquier IAMC que quiera establecer gobernanza de IA con respaldo regulatorio. No es educación, es el marco.
+Link: https://www.mercosur.int/declaracion-especial-de-los-presidentes-de-los-estados-partes-del-mercosur-y-estados-asociados-sobre-inteligencia-artificial-y-educacion
+
+*Oportunidad del día*
+La señal: WPP reportó que la búsqueda generativa va de $9.800 millones en 2026 a $22.900 millones en 2027. ChatGPT, Perplexity y Google AI Mode ya entregan respuestas directas con recomendaciones de empresas y productos. Para algunas categorías en EEUU, el tráfico desde respuestas de IA ya supera al orgánico de Google.
+La puerta: Cualquier negocio en Montevideo con presencia online que hoy paga SEO o Google Ads. El dolor lo siente el dueño cuando nota que un competidor "siempre aparece" cuando alguien pregunta por su rubro, sin saber que ese competidor ya empezó a trabajar su posicionamiento en IA (GEO). Rubros concretos donde aplica ya: veterinarias, estudios contables, distribuidoras, restaurantes, clínicas privadas.
+La frase para abrir: "Cuando tu cliente le pregunta a ChatGPT qué empresa de [tu rubro] es buena en Montevideo, ¿qué responde?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-08.html
