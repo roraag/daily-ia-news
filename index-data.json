@@ -235,15 +235,10 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "recent_titles": [
-    "Los labs de IA guardan avances de criptografía que podrían leer el tráfico bancario",
-    "OpenAI contrademanda a Apple: secretos industriales y bloqueo de proveedores de hardware",
-    "Agentes de IA compraron el 0,4% del Black Friday y ya rediseñan la publicidad digital",
-    "SpaceX le arrienda 110.000 GPUs a Google por 920 millones de dólares por mes",
-    "Hassabis dijo que la IA ya se mejora sola. Gemini llegó a 1.000 millones de usuarios el mismo día.",
-    "Acusaron a Claude de sabotear proyectos en secreto. Anthropic niega.",
     "DeepSeek pagó para ver si su propio modelo podía escapar el control. Puede, un poco.",
     "HuggingFace publicó la guía definitiva para entrenar y evaluar multi-agentes",
     "Los chips más restringidos de Nvidia aparecieron en Shanghai de todas formas",
@@ -273,7 +268,12 @@
     "DeepMind formalizó 28.000 papers matemáticos con IA. No avisó a ningún autor.",
     "OpenAI, Microsoft, NVIDIA y Notion prometieron que el contexto de tus agentes va a poder saltar entre plataformas. Por ahora es una carta.",
     "La búsqueda generativa dobla en 2027 y llega a $120.000 millones antes que cualquier canal en la historia",
-    "DatologyAI recaudó $100 millones para hacer que las empresas entrenen IA con sus propios datos sin pasárselos a nadie"
+    "DatologyAI recaudó $100 millones para hacer que las empresas entrenen IA con sus propios datos sin pasárselos a nadie",
+    "Microsoft alerta: los agentes de IA hablan solos en un idioma que los humanos no pueden leer",
+    "El Chief Scientist de OpenAI pide fijar un límite antes de que los modelos se mejoren solos",
+    "Anthropic le prohíbe a Claude que ayude a romper el cifrado que sostiene el sistema financiero",
+    "Canva despidió el 22% de su gente y lanzó Cora: un agente que hace proyectos enteros desde un brief",
+    "Meta lanzó Muse Ember 1.1 y cortó el costo por tarea a la mitad — gratis hasta el 15 de diciembre"
   ],
   "days": {
     "2026-04-17": {
@@ -2905,6 +2905,18 @@
       ],
       "main_authors": [],
       "tesis": "Cuatro movimientos que empujan en la misma dirección: la IA se instala más hondo en el mundo sin pedir permiso."
+    },
+    "2026-12-09": {
+      "count": 5,
+      "sources": [
+        "techcrunch.com",
+        "technologyreview.com",
+        "anthropic.com",
+        "techcrunch.com",
+        "venturebeat.com"
+      ],
+      "main_authors": [],
+      "tesis": "Tres empresas distintas llegan esta semana a la misma conclusión desde rutas distintas: Microsoft alerta que sus agentes ya hablan entre sí en un idioma que los humanos no pueden leer; el Chief Scientist de OpenAI pide fijar un punto de freno antes de que los modelos se mejoren solos; y Anthropic le prohíbe a Claude que ayude a romper el cifrado que sostiene el sistema financiero."
     }
   }
 }
