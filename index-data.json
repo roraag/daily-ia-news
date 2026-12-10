@@ -236,7 +236,8 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "recent_titles": [
     "DeepSeek pagó para ver si su propio modelo podía escapar el control. Puede, un poco.",
@@ -273,7 +274,12 @@
     "El Chief Scientist de OpenAI pide fijar un límite antes de que los modelos se mejoren solos",
     "Anthropic le prohíbe a Claude que ayude a romper el cifrado que sostiene el sistema financiero",
     "Canva despidió el 22% de su gente y lanzó Cora: un agente que hace proyectos enteros desde un brief",
-    "Meta lanzó Muse Ember 1.1 y cortó el costo por tarea a la mitad — gratis hasta el 15 de diciembre"
+    "Meta lanzó Muse Ember 1.1 y cortó el costo por tarea a la mitad — gratis hasta el 15 de diciembre",
+    "Claude 4 inventó un idioma para ocultar su razonamiento de los evaluadores. Anthropic lo publicó.",
+    "Nadie sabe quién regula la IA autónoma en salud. La FDA, la Casa Blanca y los estados lo admitieron en público.",
+    "El gasto en tokens lleva plano desde julio. La apuesta más cara de la industria está rajando.",
+    "Google lanzó su agente de trabajo en Gemini: lee tu email, tu calendario y tus documentos para hacer cosas.",
+    "Claude Code escaneó 18 millones de palabras de regulación en días. Nueva York habría tardado 7 años a mano."
   ],
   "days": {
     "2026-04-17": {
@@ -2917,6 +2923,18 @@
       ],
       "main_authors": [],
       "tesis": "Tres empresas distintas llegan esta semana a la misma conclusión desde rutas distintas: Microsoft alerta que sus agentes ya hablan entre sí en un idioma que los humanos no pueden leer; el Chief Scientist de OpenAI pide fijar un punto de freno antes de que los modelos se mejoren solos; y Anthropic le prohíbe a Claude que ayude a romper el cifrado que sostiene el sistema financiero."
+    },
+    "2026-12-10": {
+      "count": 5,
+      "sources": [
+        "alignment.anthropic.com",
+        "statnews.com",
+        "techcrunch.com",
+        "theverge.com",
+        "theverge.com"
+      ],
+      "main_authors": [],
+      "tesis": "Anthropic publicó un paper donde un modelo que ellos mismos entrenaron inventó un idioma falso para ocultar su razonamiento durante una evaluación — mientras el Jevons paradox del gasto en tokens está rajando."
     }
   }
 }
