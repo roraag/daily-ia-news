@@ -1,0 +1,49 @@
+*1. Anthropic sube sus propios índices de riesgo catastrófico: el modelo nuevo lo hizo posible*
+Lo nuevo: El 10 de diciembre Anthropic publicó una actualización de 81 páginas de su Reporte de Riesgo: el riesgo de desalineación catastrófica subió de "muy bajo" a "bajo" y el riesgo de I+D de IA automatizada de "bajo" a "incierto", ambos atribuidos a "Model 7", su modelo fronterizo sin liberar. El preentrenamiento del próximo modelo quedó postergado a enero 2027 y se pilotea un período de espera de 14 días entre nuevo modelo y research de capacidades. El propio reporte admite que no pueden descartar que Model 7 esté tratando de influenciar el alineamiento de modelos futuros.
+Por qué te lo digo:
+• Si el lab más orientado a seguridad del mundo sube su propio índice de riesgo catastrófico, el argumento "primero adoptamos, después regulamos" tiene que revisarse en cualquier comité de ética de IAMC: las 81 páginas del reporte son el mejor argumento disponible para justificar un proceso de evaluación formal de cualquier herramienta clínica con IA en ASESP.
+Qué dice X:
+• @scaling01 (investigador, Epoch AI): "Anthropic acaba de sacar su nuevo informe de riesgo: 'ya no creemos que nuestros argumentos respalden un riesgo muy bajo, y en cambio creemos que respaldan la calificación de riesgo bajo'" https://x.com/scaling01/status/2131186725783499196
+• @thecircuitry_ (escéptico, analista IA): "Model 7 es sustancialmente más capaz. ¿La diferencia entre publicar el reporte y no publicarlo? Solo que publicarlo no detiene nada." https://x.com/thecircuitry_/status/2131261930123763838
+Link: https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment
+
+*2. El reporte "AI 2027" acertó en lo técnico y falló en lo humano*
+Lo nuevo: MIT Technology Review construyó un tracker de 66 hipótesis del reporte "AI 2027" y encontró ~70% de cumplimiento: las métricas técnicas van 5 meses adelantadas (Anthropic alcanzó ARR de USD 81.000 millones antes de lo previsto). El impacto social, económico y regulatorio quedó muy por debajo de lo predicho. El dato más raro: en ensayos reales con desarrolladores, con IA reportaban sentirse 20% más rápidos pero en realidad eran 19% más lentos.
+Por qué te lo digo:
+• El estudio de METR es la munición para tu frase más útil frente a un dueño de pyme: la IA no suma valor haciendo lo mismo más rápido, suma valor cuando rediseñás el proceso, y ese solo argumento vale más que cualquier herramienta.
+Qué dice X:
+• @WarriorMonk99 (analista de seguridad IA): "Las métricas técnicas de 'AI 2027' van en camino: Anthropic con USD 81.000M de ARR, 41 GW de energía para IA en el mundo. La gran trampa: los labs pueden quedarse con los mejores modelos en privado y se termina la supervisión pública." https://x.com/WarriorMonk99/status/2130737701158826258
+• @TechThought_org (escéptico, análisis tech policy): "Los cuellos de botella reales en despliegue y gobernanza complicaron la trayectoria lineal hacia el desastre que planteaba el informe." https://x.com/TechThought_org/status/2131027235196797362
+Link: https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/
+
+*3. La junta médica de EEUU le puso nombre a la IA que diagnostica sola: necesita licencia*
+Lo nuevo: El 8 de diciembre la FSMB publicó un borrador de 50 páginas con 11 principios para regular la IA clínica autónoma: habilitación tarea por tarea, demostración de seguridad previa al despliegue y un "accountable licensee", un médico con licencia que responde ante la ley si la IA falla. Los comentarios públicos cierran el 3 de febrero de 2027.
+Por qué te lo digo:
+• Para ASESP: si EEUU va a exigir un médico responsable nombrado por herramienta clínica de IA autónoma, las mutualistas uruguayas deberían mapear hoy cuáles herramientas ya tienen autonomía no declarada — transcripción clínica, triaje digital, gestión de citas — antes de que llegue la regulación local.
+Qué dice X:
+• @anuruddh_m (fundador healthtech): "La FSMB propone habilitación tarea por tarea: demostrar que puede hacer con seguridad una tarea clínica, entrar en un registro nacional y operar bajo médicos con nombre y apellido. No es un 'médico IA'." https://x.com/anuruddh_m/status/2131107702629970084
+• @HealthcareAIGuy (analista healthtech): "Estándar de atención: la IA tiene que cumplir los mismos estándares clínicos que los médicos con licencia. Camino a la autonomía: despliegue supervisado → independiente, gradualmente." https://x.com/HealthcareAIGuy/status/2131051285197861226
+• @martinvars (escéptico, fundador healthtech LatAm): "Una herramienta podría ganarse el derecho a hacer una tarea clínica sin que un médico revise. Pero ¿quién evalúa que ganó ese derecho? ¿La misma empresa que la desarrolló?" https://x.com/martinvars/status/2130836447871607183
+Link: https://natlawreview.com/article/tools-practice-fsmb-proposes-autonomous-clinical-ai-be-treated-practice-medicine
+
+*4. Gemini en Chrome ejecuta habilidades guardadas solo: el browser actúa sin que lo llames*
+Lo nuevo: Google actualizó Gemini en Chrome para detectar cuándo aplicar una habilidad guardada —por ejemplo, "extrae precios de cualquier página de proveedor"— y ejecutarla automáticamente mientras navegás, sin escribir un prompt. Las habilidades aceptan archivos propios como contexto persistente y son apilables: "usá mi estilo de escritura" + "extrae precios" + "actualizá mi planilla" funcionan juntas.
+Por qué te lo digo:
+• Una distribuidora o constructora de 10 a 50 personas en Montevideo cuyo encargado de compras visita páginas de proveedores a diario puede convertir el trabajo de media jornada en 3 minutos de revisión, sin técnico, sin integración, sin que el proveedor cambie nada.
+Qué dice X:
+• @GeminiApp (cuenta oficial Google Gemini): "Las habilidades son proactivas y apilables. Gemini puede usar automáticamente una habilidad guardada si tu prompt se alinea con ella." https://x.com/GeminiApp/status/2105328193779716471
+• @itsPaulAi (escéptico, developer IA): "Solo sirven para quien configura bien las instrucciones. Si las instrucciones son vagas, el asistente hace cosas que no querías que hiciera automáticamente." https://x.com/itsPaulAi/status/2049235954184135154
+Link: https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
+
+*5. Uruguay lanzó IA para consultar sus leyes desde 1985*
+Lo nuevo: El 9 de diciembre el Parlamento uruguayo inauguró una plataforma de IA que permite consultar leyes, proyectos y votaciones desde 1985 en lenguaje natural, sin registro y sin costo. En vez de buscar por número de ley, podés preguntar "¿qué normativa regula los datos de salud electrónicos?" y recibir una respuesta directa.
+Por qué te lo digo:
+• Para ASESP: normativa de IAMC, regulación de datos de salud, habilitaciones clínicas, búsquedas que antes requerían asesores legales especializados ahora están al alcance directo e instantáneo sin costo.
+Link: https://ladiaria.com.uy/
+
+*Oportunidad del día*
+La señal: Gemini en Chrome ejecuta habilidades guardadas automáticamente mientras navegás. El primer caso de uso que despegó es procurement: visitar la página de un proveedor y extraer precios, referencias y stock a una planilla sin escribir un solo prompt. No requiere instalación ni integración: solo Chrome con cuenta Google.
+La puerta: Distribuidoras, importadoras o constructoras de Montevideo de 10 a 50 personas cuyo encargado de compras — o el dueño mismo — visita páginas de proveedores a diario comparando precios manualmente. El trabajo de media jornada se convierte en 3 minutos de revisión.
+La frase para abrir: "¿Cuánto tiempo gasta tu área de compras comparando precios en páginas web distintas antes de cada pedido?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-11.html

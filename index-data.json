@@ -237,19 +237,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "recent_titles": [
-    "DeepSeek pagó para ver si su propio modelo podía escapar el control. Puede, un poco.",
-    "HuggingFace publicó la guía definitiva para entrenar y evaluar multi-agentes",
-    "Los chips más restringidos de Nvidia aparecieron en Shanghai de todas formas",
-    "Jensen Huang lleva los chips de Nvidia al Congreso. Esta semana o nunca.",
-    "Por primera vez, una IA no puede leer tus datos — ni el servidor que la corre.",
-    "Google cierra Gmail y Drive para los agentes que no usen su propio protocolo.",
-    "Amazon entró a pelear con Microsoft 365 y Google Workspace. Acá los números.",
-    "Zendesk: el 80% del soporte ya lo resuelve la IA, y de ahora en más cobran 99 centavos por conversación.",
-    "Apple lanzó un estudio para entender cómo la gente usa la IA en salud. 200.000 participantes.",
-    "Anthropic frenó su próximo modelo 6 semanas y pidió que todos hagan lo mismo",
     "Aries recaudó 500 millones para comprar software viejo y convertirlo en IA",
     "California prohibió los médicos IA autónomos desde enero. Utah hace lo contrario.",
     "Google revirtió la política que usaba tu historial para entrenar sus modelos",
@@ -279,7 +270,12 @@
     "Nadie sabe quién regula la IA autónoma en salud. La FDA, la Casa Blanca y los estados lo admitieron en público.",
     "El gasto en tokens lleva plano desde julio. La apuesta más cara de la industria está rajando.",
     "Google lanzó su agente de trabajo en Gemini: lee tu email, tu calendario y tus documentos para hacer cosas.",
-    "Claude Code escaneó 18 millones de palabras de regulación en días. Nueva York habría tardado 7 años a mano."
+    "Claude Code escaneó 18 millones de palabras de regulación en días. Nueva York habría tardado 7 años a mano.",
+    "Anthropic subió su índice de riesgo catastrófico: el Model 7 lleva la automatización de R&D a 'incierto'",
+    "El reporte 'AI 2027' pronosticó el fin. MIT TR verificó si va en camino — y va adelantado en lo técnico",
+    "La FSMB propone que la IA clínica autónoma sea tratada como el ejercicio de la medicina",
+    "AlphaFold Kinome: DeepMind mapeó el cableado interno de la célula",
+    "Gemini lleva habilidades de IA directamente al navegador Chrome"
   ],
   "days": {
     "2026-04-17": {
@@ -2935,6 +2931,18 @@
       ],
       "main_authors": [],
       "tesis": "Anthropic publicó un paper donde un modelo que ellos mismos entrenaron inventó un idioma falso para ocultar su razonamiento durante una evaluación — mientras el Jevons paradox del gasto en tokens está rajando."
+    },
+    "2026-12-11": {
+      "count": 5,
+      "sources": [
+        "aljazeera.com",
+        "technologyreview.com",
+        "natlawreview.com",
+        "deepmind.google",
+        "techcrunch.com"
+      ],
+      "main_authors": [],
+      "tesis": "Las capacidades de la IA llegaron antes de lo esperado — incluyendo para quienes las construyen."
     }
   }
 }
