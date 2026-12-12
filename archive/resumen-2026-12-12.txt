@@ -1,0 +1,46 @@
+*1. GPT-6.3 Astra: OpenAI lanzó un modelo que trabaja solo hasta 24 horas*
+Lo nuevo: GPT-6.3 Astra disponible desde el 11 de diciembre con modo persistente: trabaja de forma autónoma hasta 24 horas en una misma tarea. Mismo precio que el modelo anterior ($8/M tokens entrada, $40/M salida), 25% más rápido. Supera a Gemini 4 Neon y Claude Fable 5.2 en 7 de 9 benchmarks según OpenAI.
+Por qué te lo digo:
+• Una empresa de servicios de Montevideo con 5-15 personas en administración puede dejar proyecciones o análisis de precio antes de cerrar y tener la respuesta al día siguiente, sin costo adicional. El que siente ese dolor es el dueño o jefe comercial que hoy espera días por ese análisis.
+Qué dice X:
+• @OpenAI (oficial): "GPT-6.3 Astra can build things end to end that no model could before." https://x.com/OpenAI/status/2131466959531442389
+• @sama (CEO OpenAI): "Please forgive us for the last model. We are so back." https://x.com/sama/status/2131470192236515461
+• @lingo24 (escéptico · análisis técnico): "La alucinación medida por AA subió a 64%, más que 6.2 Astra. En contextos largos de más de 272K tokens se cobra el doble." https://x.com/lingo24/status/2131676948816384381
+Link: https://openai.com/index/introducing-gpt-6-3-astra
+
+*2. Horizon: Opus 5.5 construyó 38 modelos de IA en 7 semanas trabajando 14 minutos al día*
+Lo nuevo: Investigadores de EPFL y ELLIS le dieron a Claude Opus 5.5 una cuenta en Hugging Face, un presupuesto de GPU y un solo objetivo: "ganá adopción real". Sin dirección cotidiana, el agente armó 38 modelos open descargados 250.000 veces en 200 repositorios de GitHub. Tiempo activo promedio: ~14 minutos por día.
+Por qué te lo digo:
+• Lo que hizo Horizon es el modelo exacto de un consultor de IA para pymes: crear herramientas especializadas y ponerlas en un mercado para que otros las usen. La pregunta para un dueño de empresa de servicios: ¿cuánto de lo que hacés por tus clientes podría hacerlo un agente que corre mientras dormís?
+Link: https://importai.substack.com/p/import-ai-484-semi-autonomous-ai
+
+*3. Jensen Huang admitió ante el Congreso que sus chips llegaron a China*
+Lo nuevo: El CEO de Nvidia compareció el 10 de diciembre ante el Comité de Inteligencia de la Cámara y admitió que chips llegaron a China vía Megaspeed, con una amante china como nexo. Dijo "no recuerdo" unas 140 veces en la audiencia anterior. Fuentes del Departamento de Comercio dicen que la influencia de Huang con Trump frenó al menos 40 investigaciones sobre contrabando. La acción de NVIDIA perdió todo el "Huang bump" de las últimas tres semanas.
+Por qué te lo digo:
+• Si el caso escala, en 6-12 meses las APIs de modelos de punta pueden tener restricciones geográficas para empresas fuera de EEUU. Vale la pena tener en la cabeza qué modelo alternativo (open source, europeo) usarías si la API preferida se pone difícil — aplica igual para una pyme que para ASESP.
+Qué dice X:
+• @lil_disruptor (escéptico · periodista): "Fuentes de Comercio le dijeron a CBS que la influencia de Huang con Trump frenó investigaciones sobre contrabando. Al disolverse una fuerza especial, quedaron colgados al menos 40 casos." https://x.com/lil_disruptor/status/2131671746654679052
+• @EliteYoshiii (análisis): "Después de la tercera audiencia en 10 días, el Rep. Pat Fallon dijo: 'No creo que deba ser CEO'. Huang dijo 'no recuerdo' casi 140 veces." https://x.com/EliteYoshiii/status/2131642708100096241
+Link: https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing
+
+*4. La IA en fertilidad pasó el test y falló frente al embriólogo. Se llama biocreep.*
+Lo nuevo: Herramientas de IA para selección de embriones se adoptaron masivamente en clínicas de FIV sin evidencia concluyente de mejora real. Una herramienta funcionó bien en datos históricos pero tuvo peor desempeño que un embriólogo en ensayos clínicos. El RCT más grande (Nature Medicine, ~1.000 pacientes): 46,5% con IA vs. 48,2% con embriólogo. Biocreep: cada estudio de no-inferioridad compara contra el estudio anterior, no contra el gold standard original — el estándar se degrada de forma invisible.
+Por qué te lo digo:
+• El próximo proveedor que llegue a ASESP con "nuestro modelo obtuvo 95% de precisión" — preguntá contra qué se comparó. Si la respuesta es "contra otro modelo" y no "contra el médico en tu propia clínica con tus propios pacientes", el número no dice lo que parece.
+Qué dice X:
+• @PedroMFCoelho (escéptico · investigador): "Una herramienta de IA para rankear embriones parecía 'sospechosamente buena' con datos históricos. Después, un ensayo con 1.066 personas mostró que no era mejor que los embriólogos. La precisión retrospectiva es una demo. El ensayo clínico es el producto." https://x.com/PedroMFCoelho/status/2131342434311499861
+• @Ajoesunday (análisis clínico): "El RCT más grande hasta ahora (Nature Medicine, ~1.000 pacientes): tasas de embarazo similares con IA y embriólogos expertos (46,5% vs 48,2%). Sirve más como apoyo a la decisión que como reemplazo." https://x.com/Ajoesunday/status/2130994714413240776
+Link: https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/
+
+*5. AGESIC prepara asistente de IA para desempleados*
+Lo nuevo: AGESIC trabaja en un asistente de IA para personas desempleadas junto al Ministerio de Trabajo, sin fecha definida. También: QR en el carné obstétrico para agilizar el acceso a prestaciones del MIDES para embarazadas en situación vulnerable.
+Por qué te lo digo:
+• Si AGESIC construye asistentes para situaciones críticas (desempleo, embarazo vulnerable), la demanda de servicios similares en el sector privado va a seguir creciendo. Mutualistas como ASESP, que atienden personas en situaciones de salud crítica, están en la misma dirección lógica.
+Link: https://ladiaria.com.uy/futuro/articulo/2026/12/agesic-busca-agilizar-el-acceso-de-embarazadas-a-prestaciones-sociales-y-prepara-un-asistente-con-ia-para-personas-desempleadas/
+
+*Oportunidad del día*
+La señal: GPT-6.3 Astra introduce modo persistente: trabaja en una sola tarea hasta 24 horas sin supervisión. Mismo precio que el modelo anterior; 25% más rápido.
+La puerta: Una distribuidora o empresa de servicios de Montevideo con 5-15 empleados en administración que hoy dedica tardes enteras a armar proyecciones de ventas, análisis de precio o planificación de inventario. El dueño o jefe de administración lo hace con Excel; el análisis siempre queda pendiente para el final y sale incompleto.
+La frase para abrir: "¿Cuántas horas a la semana dedicás a armar proyecciones o informes que siempre quedan para el final porque no hay tiempo?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-12.html

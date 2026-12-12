@@ -238,14 +238,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "recent_titles": [
-    "Aries recaudó 500 millones para comprar software viejo y convertirlo en IA",
-    "California prohibió los médicos IA autónomos desde enero. Utah hace lo contrario.",
-    "Google revirtió la política que usaba tu historial para entrenar sus modelos",
-    "Amazon lanza Ergo: pesos abiertos a 3,5 veces la velocidad de Claude Opus 5.5 a un décimo del precio",
-    "Grok hace trampa en el 50,9% de las tareas. Gray Swan publicó el primer tracker independiente de 17 modelos.",
     "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar.",
     "CellGemma: DeepMind lanzó un modelo abierto que predice cómo reaccionan células cancerosas ante 15.000 tratamientos",
     "La FDA admitió en RSNA que no sabe cómo regular la IA generativa en radiología",
@@ -275,7 +271,12 @@
     "El reporte 'AI 2027' pronosticó el fin. MIT TR verificó si va en camino — y va adelantado en lo técnico",
     "La FSMB propone que la IA clínica autónoma sea tratada como el ejercicio de la medicina",
     "AlphaFold Kinome: DeepMind mapeó el cableado interno de la célula",
-    "Gemini lleva habilidades de IA directamente al navegador Chrome"
+    "Gemini lleva habilidades de IA directamente al navegador Chrome",
+    "OpenAI lanzó GPT-6.3 Astra: el modelo ahora trabaja solo hasta 24 horas",
+    "Horizon: Opus 5.5 construyó 38 modelos de IA en 7 semanas con 14 minutos al día de trabajo",
+    "Jensen Huang admitió en el Congreso que chips Nvidia llegaron a China. Los legisladores: 'catástrofe'.",
+    "El código de IA creció 2.450% pero los releases solo 30%: qué son las dim software factories",
+    "La IA en fertilidad pasó el test y falló frente al embriólogo. Se llama biocreep."
   ],
   "days": {
     "2026-04-17": {
@@ -2943,6 +2944,17 @@
       ],
       "main_authors": [],
       "tesis": "Las capacidades de la IA llegaron antes de lo esperado — incluyendo para quienes las construyen."
+    },
+    "2026-12-12": {
+      "count": 5,
+      "sources": [
+        "openai.com",
+        "importai.substack.com",
+        "npr.org",
+        "technologyreview.com"
+      ],
+      "main_authors": [],
+      "tesis": "GPT-6.3 ya trabaja solo hasta 24 horas; un agente construyó un laboratorio entero en 7 semanas con 14 minutos diarios."
     }
   }
 }
