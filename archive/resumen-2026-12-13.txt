@@ -1,0 +1,48 @@
+*1. La IA rompió el cifrado que sostiene internet. La NSA tuvo que intervenir*
+Lo nuevo: Anthropic y OpenAI confirmaron que sus modelos sin publicar encontraron debilidades reales en la criptografía ECC, la que firma transacciones HTTPS, contratos digitales y registros clínicos. El 2 de diciembre la NSA alertó a operadores de seguridad nacional y les pidió migrar a criptografía post-cuántica de forma inmediata. Google también pausó trabajo de criptografía por IA; los estándares NIST alternativos existen y no están afectados.
+Por qué te lo digo:
+• La historia clínica electrónica, las recetas y los intercambios entre mutualistas dependen de ECC. No hay acción urgente hoy, pero si en el comité de seguridad de ASESP alguien pregunta cómo se firman los documentos, esta semana es el momento de revisar ese mapa.
+Qué dice X:
+• @DeepLearningAI (educación IA): "La NSA está pidiendo a los operadores de sistemas militares y clasificados que aceleren su migración a criptografía post-cuántica. La razón no son las computadoras cuánticas. Es la IA." https://x.com/DeepLearningAI/status/2131453098056888763
+• @MARASlipstream (escéptico · análisis cripto): "Todavía no hay evidencia pública que confirme que la IA haya debilitado la criptografía subyacente de Bitcoin, y mucho menos que haya habilitado un ataque práctico." https://x.com/MARASlipstream/status/2131473728726851755
+Link: https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/
+
+*2. OpenAI no llegó a sus números. 42% abajo del target enterprise*
+Lo nuevo: El revenue anualizado de OpenAI se trabó en $50.000 millones y el crecimiento bajó al 1% mensual en enterprise en noviembre. Las ventas enterprise quedaron 42% por debajo de la meta interna. Sam Altman reconoció problemas con GPT-6.2 y apuesta a GPT-6.3 Astra para revertir la tendencia.
+Por qué te lo digo:
+• OpenAI bajo presión financiera va a presionar en pricing en Q1 2027. Es el mejor momento en 18 meses para que una pyme uruguaya revise contratos de API o compare con alternativas: Fireworks Forge-Cyber-1 acaba de salir a 4% del costo de modelos cerrados con capacidad equivalente.
+Qué dice X:
+• @jukan05 (analista de mercado): "Los ingresos enterprise de OpenAI quedaron 42% por debajo de la meta. En noviembre, enterprise creció apenas 1% mensual y consumo 6%." https://x.com/jukan05/status/2131533716837249419
+• @zephyr_z9 (análisis): "Los modelos looping resultaron ser un arma de doble filo para OpenAI: el uso de tokens y el precio por tarea se desplomaron, y eso golpeó fuerte el ARR del Q4." https://x.com/zephyr_z9/status/2131644752919675278
+• @FinnStockinger (escéptico): "¿La demanda de IA se está frenando de verdad, o OpenAI simplemente sacó un modelo por el que los clientes no estaban dispuestos a pagar?" https://x.com/FinnStockinger/status/2131892957477216709
+Link: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+
+*3. Anthropic entra al Nasdaq 100. Su primer inversor pide que paren de entrenar*
+Lo nuevo: El 21 de diciembre Anthropic entra al Nasdaq-100, con JPMorgan estimando entre $12.000 y $13.000 millones de compra forzada de fondos indexados. En la misma semana, Jaan Tallinn — cofundador de Skype y primer gran inversor de Anthropic con $500 millones en 2021 — le dijo a la BBC que espera extinción humana si no se frena el entrenamiento y propuso una moratoria completa al entrenamiento de nuevos modelos más poderosos.
+Por qué te lo digo:
+• La entrada al Nasdaq significa más capital, más foco enterprise y más competencia con OpenAI en precio. Lo que salga de Anthropic en H1 2027 va a ser distinto a lo de 2026, y para quien ya usa sus APIs hoy, eso es señal de revisar el roadmap.
+Qué dice X:
+• @ETFInvestmentsX (ETFs / mercados): "Anthropic entra al Nasdaq-100 y CoreWeave sale. Vigente antes de la apertura del lunes 21 de diciembre. Entran Anthropic $ANT, General Motors $GM, Hilton $HLT, Kimberly-Clark $KMB y Medline $MDLN." https://x.com/ETFInvestmentsX/status/2131595454496247849
+Link: https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle
+
+*4. California empezó a legislar. No es una amenaza: ya es una orden ejecutiva*
+Lo nuevo: Newsom firmó el 11 de diciembre la "AI Safety and Containment Initiative": define métricas de automejora recursiva (RSI), crea un marco de autoridad de emergencia para apagar sistemas de IA, y ordena migrar protocolos de cifrado vulnerables en 72 horas. Paralelamente, ex-empleados de seguridad de OpenAI y Anthropic se unieron para lobby a favor de una ley de tope de cómputo, argumentando que las presiones competitivas dentro de los labs están socavando los esfuerzos de seguridad.
+Por qué te lo digo:
+• El hecho de que haya un marco regulatorio que defina qué pasa cuando un sistema de IA en salud "se sale de control" va a llegar antes de lo que parece, y Uruguay va a mirar lo que haga California. Si ASESP no tiene una política interna sobre sistemas de IA clínica autónoma, es más urgente que la semana pasada.
+Qué dice X:
+• @ns123abc (análisis regulatorio): "Gobernador Newsom firma orden ejecutiva para poner un tope a la automejora recursiva y pide un kill switch para la IA. Insta al Congreso y a Trump a adoptar el marco de California como piso nacional." https://x.com/ns123abc/status/2131453797234835593
+• @choblin29 (análisis): "La orden también le da a California 72 horas para empezar a reemplazar protocolos de cifrado vulnerables tras los recientes hallazgos de la IA." https://x.com/choblin29/status/2131457648771932366
+Link: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+
+*5. Uruguay quiere vender los expedientes clínicos del país como activo de IA*
+Lo nuevo: Bruno Gili (Uruguay Innova) propone un modelo regulatorio tipo Singapur — permisivo con la innovación — y está negociando con grandes tecnológicas para usar los datos de salud digitalizados de Uruguay como campo de prueba global. El Instituto Vidart (Centro Nacional de IA) selecciona equipos este mes y arranca en enero 2027, con imagen médica como una de las líneas de partida.
+Por qué te lo digo:
+• La pregunta de quién controla y monetiza los datos clínicos en Uruguay se va a responder en 2027. Puede ser la mutualista, o puede ser una plataforma externa que negoció directamente con Uruguay Innova. ASESP que no tiene posición en esa conversación pierde por default.
+Link: https://www.busqueda.com.uy/tecnologia/gili-ve-las-historias-clinicas-salud-los-uruguayos-una-mina-oro-las-plataformas-ia-n5420165
+
+*Oportunidad del día*
+La señal: OpenAI falló su target enterprise en 42%, mientras Fireworks AI lanzó Forge-Cyber-1 con capacidad de nivel frontier al 4% del costo de modelos cerrados. La brecha de precio entre modelos top y alternativas competitivas se achicó más rápido de lo que nadie anticipaba.
+La puerta: Agencias digitales, consultoras tecnológicas y distribuidoras de Montevideo de 5 a 30 personas que ya pagan APIs de IA mensualmente y no revisaron los costos en más de 3 meses. El que siente el dolor es el responsable de tecnología — o el dueño — que ve ese rubro crecer en el P&L y no sabe si está pagando de más.
+La frase para abrir: "¿Cuánto gastaron en APIs de IA en los últimos 3 meses, y lo compararon con lo que salió en el mercado desde entonces?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-13.html
