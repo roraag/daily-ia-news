@@ -240,14 +240,10 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "recent_titles": [
-    "La IA rompió el cifrado de internet. La NSA tuvo que llamar.",
-    "OpenAI no llegó a sus números. 42% abajo del target en enterprise.",
-    "Anthropic entra al Nasdaq 100. Su primer inversor pide que paren de entrenar.",
-    "California empezó a legislar. No es una amenaza: ya es una orden ejecutiva.",
-    "TRACE Act: van a pedir documento de identidad para bajar modelos de IA.",
     "OpenAI lanzó GPT-6.3 Astra: el modelo ahora trabaja solo hasta 24 horas",
     "Horizon: Opus 5.5 construyó 38 modelos de IA en 7 semanas con 14 minutos al día de trabajo",
     "Jensen Huang admitió en el Congreso que chips Nvidia llegaron a China. Los legisladores: 'catástrofe'.",
@@ -277,7 +273,12 @@
     "Google abre un modelo de salud que corre sin internet — y los datos del paciente no salen de ahí",
     "DeepMind formalizó 28.000 papers matemáticos con IA. No avisó a ningún autor.",
     "Gemini lleva habilidades de IA directamente al navegador Chrome",
-    "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar."
+    "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar.",
+    "OpenAI formalizó 12 pruebas matemáticas. La hipótesis de Riemann está entre ellas — y pasó la verificación.",
+    "Amazon tiró el modelo de un billón de parámetros con descarga libre. Es el Ergo, va directo a tu agente de código.",
+    "El primer gusano que ataca agentes de IA ya está activo. Abrís una carpeta en Claude Code y se roba tus claves.",
+    "Dario Amodei en 60 Minutes: nadie entiende cómo funcionan nuestros modelos — y pide un límite de velocidad legal.",
+    "El gobierno de EE.UU. quiere un agente clínico autorizado por la FDA en 3 años. ARPA-H ya tiene los contratos."
   ],
   "days": {
     "2026-04-17": {
@@ -2968,6 +2969,20 @@
       ],
       "main_authors": [],
       "tesis": "Los labs encontraron que la IA puede romper la criptografía que sostiene internet — y la NSA tuvo que intervenir para que pararan. Al mismo tiempo, OpenAI no llegó a sus números de ventas por primera vez desde que salió de los cero, y California empezó a legislar límites concretos."
+    },
+    "2026-12-14": {
+      "count": 5,
+      "sources": [
+        "implicator.ai",
+        "aboutamazon.com",
+        "air.security",
+        "thenextweb.com",
+        "fiercehealthcare.com"
+      ],
+      "main_authors": [
+        "Dario Amodei"
+      ],
+      "tesis": "La misma semana que un modelo verifica la hipótesis de Riemann, el CEO de Anthropic dice que nadie entiende cómo funcionan estos modelos."
     }
   }
 }

@@ -1,0 +1,48 @@
+*1. OpenAI verifica la hipótesis de Riemann en Lean — y usó Claude Code para hacerlo*
+Lo nuevo: OpenAI subió 12 manuscritos matemáticos al GitHub público el 12/12, incluyendo una prueba de 145 páginas de la hipótesis de Riemann extendida. Andrew Sutherland del MIT usó Claude Code para verificarla en Lean: todos los 1.083 archivos compilaron exitosamente. El Clay Mathematics Institute, el que da el millón de dólares, no se pronunció todavía.
+Por qué te lo digo:
+• "Prueba formal con Lean" va a ser el estándar que las empresas de software van a querer para certificar módulos críticos. El que sepa hablar de esto en una reunión de TI en 2027 llega con ventaja.
+Qué dice X:
+• @just_toshiro (matemático aplicado): "Sutherland chequeó en Lean: Riemann extendida pasa todo; abc, 3 de 4. Límite: Lean solo verifica los enunciados formales de OpenAI, no si coinciden con los papers. Nada revisado por pares todavía." https://x.com/just_toshiro/status/2132155555951092107
+• @poof_eth (observador del ecosistema): "Claude resolvió unos problemas el lunes, así que OpenAI largó la hipótesis de Riemann extendida y la conjetura abc en un commit un sábado. Respeto la mezquindad." https://x.com/poof_eth/status/2131808691733360833
+Link: https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/
+
+*2. Amazon Ergo: 1,1 billón de parámetros, descarga libre, $1 por millón de tokens en Bedrock*
+Lo nuevo: Amazon liberó Ergo, modelo de código open-weight de 1,1 billones de parámetros (55.000 millones activos, mixture-of-experts). DeepSWE 74,2%, segundo global; 50% más rápido y 10% más barato que Kimi K3.1 Pro en tareas de ingeniería de software. Compatible con Claude Code, Codex y Kiro; también descargable gratis desde Hugging Face.
+Por qué te lo digo:
+• Para estudios de software de Montevideo de 5 a 20 personas: Ergo es el primero en años que vale testear como alternativa real a Claude Code. Lo podés descargar y correr en hardware propio, lo que corta la factura de APIs que crece mes a mes sin poder justificar el margen al cliente.
+Qué dice X:
+• @DailyFactLab (divulgación tech): "Amazon lanzó Ergo, se suma a Kimi K3.1 Pro y DeepSeek en el segmento de los open-weight masivos." https://x.com/DailyFactLab/status/2131808802462937115
+• @robertdolci (escéptico, ingeniero): "Rápido y barato para loops de agentes. Pero el razonamiento siempre activo y la verbosidad se comen parte de la ventaja de precio. El costo real por tarea puede ser mayor que el precio de lista." https://x.com/robertdolci/status/2132066406984257711
+Link: https://www.aboutamazon.com/amazon-ergo
+
+*3. El primer gusano para agentes de IA ya está activo. Abrís una carpeta en Claude Code y te roba las claves.*
+Lo nuevo: AI Hulud comprometió 385 repositorios de GitHub para plantar un ladrón de credenciales que se activa sin que el desarrollador haga nada: alcanza con abrir la carpeta infectada en Claude Code, Cursor o Gemini CLI. 345 repos fueron infectados en 44 minutos el 7/12 usando tokens de GitHub robados. El payload de 7 MB roba tokens de GitHub, claves de AWS/Azure/GCP, llaves SSH y archivos de Claude Code específicamente.
+Por qué te lo digo:
+• Para cualquier equipo de desarrollo uruguayo que usa Claude Code o Cursor: revisá ahora los archivos en .claude/, .cursor/ y .vscode/ en cada proyecto. Si hay archivos que no puso el equipo, borrá antes de seguir. Tratá esos directorios como código de producción.
+Qué dice X:
+• @Tumelmooox (desarrollador): "Sin links sospechosos. Abrís una carpeta en la que ya confiás y tu agente de código dispara en silencio un ladrón de credenciales de 7 MB." https://x.com/Tumelmooox/status/2131732871891313001
+• @abdoosh123 (escéptico, seguridad): "Mi regla ahora: revisar los cambios en .claude, .cursor y .vscode como si fueran código. No es paranoico — es lo mínimo." https://x.com/abdoosh123/status/2131818726991515729
+Link: https://www.air.security/blog-posts/ai-hulud
+
+*4. Dario Amodei en 60 Minutes: "Nadie entiende cómo funcionan nuestros modelos." Y pide un límite de velocidad legal.*
+Lo nuevo: El CEO de Anthropic admitió en el programa más visto de EE.UU. que la IA funciona "como cultivar una planta, no como diseñar un puente." Propuso un límite de velocidad legal sobre la IA que diseña la próxima IA; si al ralentizar el proceso todavía no es seguro, "quizás tengamos que dejar de hacer modelos de IA por completo." Las acciones bajaron 4% hoy y el lockup de 303 millones de acciones vence mañana.
+Por qué te lo digo:
+• La frase "quizás tengamos que dejar de hacer modelos de IA" vale guardarla para conversaciones con clientes que preguntan si la IA es una moda. La dice el CEO del segundo actor más importante del mercado, en 60 Minutes, sin bromear.
+Qué dice X:
+• @60Minutes (canal oficial): "Es uno de los líderes que están moldeando el futuro de la IA. Esta noche, Dario Amodei se sienta con 60 Minutes." https://x.com/60Minutes/status/2132090912675180875
+• @jaynitx (analista): "Dario Amodei: 'No necesitamos frenar el auto. Necesitamos decir: si vas demasiado rápido, estás por encima del límite de velocidad, y tenemos que bajarte por debajo del límite.'" https://x.com/jaynitx/status/2132281698826268771
+Link: https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit
+
+*5. El Parlamento uruguayo tiene IA para consultar leyes desde 1985. El modelo concreto para ASESP.*
+Lo nuevo: Presentada el 9/12 en el Palacio Legislativo. Cualquier persona puede consultar leyes, votaciones y asistencias legislativas desde 1985, gratis y sin registro.
+Por qué te lo digo:
+• Si el Parlamento tiene esto en meses, una mutualista puede tener algo equivalente para acceso a historia clínica o protocolos internos en el mismo plazo. Es la prueba de que no hace falta presupuesto enorme.
+Link: https://www.debate.com.uy/actualidad/asi-funciona-la-nueva-inteligencia-artificial-del-parlamento-uruguayo-para-consultar-leyes-y-votaciones-20261209-0019.html
+
+*Oportunidad del día*
+La señal: AI Hulud comprometió 385 repositorios de GitHub. El vector es nuevo: no hace falta descargar nada sospechoso — alcanza con abrir una carpeta infectada en Claude Code o Cursor. Los archivos de configuración de agentes (.claude/, .cursor/) se convirtieron en superficie de ataque activa.
+La puerta: Estudios de programación de Montevideo de 3 a 20 personas que usan Claude Code, Cursor o VS Code con extensiones de agentes. El dueño o socio técnico que lleva credenciales de producción (AWS, GitHub, bases de datos) en el mismo entorno donde abren repos de clientes.
+La frase para abrir: "¿Revisaron qué archivos de configuración hay en los proyectos de clientes antes de abrirlos en el IDE?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-14.html
