@@ -1,0 +1,49 @@
+Tengo todo lo que necesito del HTML. Acá está el resumen:
+
+*1. Hoy se libera el primer gran lockup de Anthropic: 303 millones de acciones*
+Lo nuevo: 303M acciones liberadas a las 6 AM ET. Al precio de cierre de ayer ($123), el tranche vale entre $35.000M y $37.000M. 9 casas de análisis (Goldman Sachs y Morgan Stanley) iniciaron cobertura con Buy el lunes, MS puso precio objetivo de $175. La acción bajó 3,5% en after-hours a $117,35.
+Por qué te lo digo:
+• Si usás o planeás usar Claude API para clientes, seguí el precio a lo largo de hoy: presión vendedora fuerte puede acelerar movidas comerciales de Anthropic — precios, planes de empresa, productos nuevos.
+Qué dice X:
+• @neilsethinew (analista de mercado): "Anthropic (ANT) tocó un máximo intradiario récord de $131,18 después de que sus underwriters iniciaran cobertura con Buy, y después se desinfló para cerrar con +1,3% en $123,21, antes del primer vencimiento del lockup del martes..." https://x.com/neilsethinew/status/2132640439039672645
+Link: https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model
+
+*2. Perplexity cerró a $35.000 millones con Nvidia: revenue 4,5x y ya viven de los agentes*
+Lo nuevo: Valuación de $35.000M, 75% más que en septiembre 2025. Revenue creció 4,5x interanual, burn bajó 47%. El número que vale más que todos: el 74% de los tokens ya son de tareas de agentes, no de búsqueda ni chat. Enterprise es el 48% del revenue, con 52 de las Fortune 100 como clientes.
+Por qué te lo digo:
+• El mercado de "pago por tarea ejecutada con IA" ya superó al de "pago por consulta de IA." Perplexity apunta a Fortune 100, no a pymes uruguayas — ese hueco lo llena alguien que sabe cómo funciona una distribuidora o empresa de servicios en Montevideo.
+Qué dice X:
+• @OrekiJay (análisis financiero): "Los ingresos de Perplexity se disparan y la valuación llega a $35.000 millones: el CEO Aravind Srinivas anunció que los ingresos crecieron 4,5X interanual mientras el burn bajó 47%..." https://x.com/OrekiJay/status/2132517248174875014
+• @sarbjeetjohal (escéptico, analista tech): "Curiosamente, Perplexity no reveló el monto exacto que levantó en esta última ronda." https://x.com/sarbjeetjohal/status/2132581710793695581
+Link: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+
+*3. OpenAI Skydive: controla tu Mac en tiempo real, 17 a 26x más rápido que antes*
+Lo nuevo: ChatGPT transmite el escritorio en vivo (no screenshots) y opera la Mac en tiempo real. Reduce tareas de benchmark de 11 minutos a 2 minutos. Disponible hoy para ChatGPT Pro ($200/mes). Sam Altman lo llama el "momento iPhone" de OpenAI.
+Por qué te lo digo:
+• Una empresa uruguaya de servicios de 10-50 personas puede probarlo en el escritorio del admin que hace tareas mecánicas. Si libera más de 10 horas semanales de trabajo, el ROI da positivo frente a los $200/mes (~$8.800 pesos).
+Qué dice X:
+• @fourweekmba (análisis de negocio): "OpenAI dice que Skydive reduce tareas de escritorio de benchmark de unos 11 minutos a unos 2. Mira la pantalla de tu Mac, hace clics, escribe y se mueve entre apps mientras vos hablás." https://x.com/fourweekmba/status/2132574604841435513
+• @oguzsai (usuario real, prueba en vivo): "Le pedí a Skydive que abriera un lienzo en blanco en mi computadora. Lo que pasó después lo ves en el video. Después dejé que Skydive hiciera el video también." https://x.com/oguzsai/status/2132606925095252092
+Link: https://openai.com/index/meet-skydive/
+
+*4. La IA sanitaria tiene dos velocidades: los que pueden monitorearla y los que no*
+Lo nuevo: Parkland Health (Dallas) detectó anomalías en sus algoritmos predictivos post-actualización de modelos y encontró un software validado solo para adultos aplicado a pacientes pediátricos — ambos casos detectados por monitoreo activo. Brett Moran, funcionario de Parkland: "la mayoría de hospitales que no son grandes, académicos y acomodados no tienen el personal" para hacer eso.
+Por qué te lo digo:
+• El protocolo de Parkland — suspensión temporal más revisión manual cuando el modelo cambia — es implementable en ASESP hoy. Ser la primera IAMC con ese protocolo documentado es diferencial frente a otras mutualistas y es liderazgo en salud digital concreto.
+Qué dice X:
+• @statnews (STAT News): "La IA podría ser una gran ayuda para los hospitales de safety-net. Pero con menos recursos, ¿pueden implementarla de forma segura?" https://x.com/statnews/status/2132425267880587339
+• @HealthAINav (escéptico, Healthcare AI Navigator): "Un hospital de Dallas detectó dos problemas de seguridad de IA gracias al monitoreo activo... Una actualización de un modelo de IA cambió los resultados de un algoritmo predictivo. Una revisión manual confirmó el problema y el hospital suspendió temporalmente la herramienta." https://x.com/HealthAINav/status/2132513194044514515
+Link: https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/
+
+*5. Uruguay: el 40% ya cree lo que el chat de IA le dice — y el país es #33 global en uso per cápita*
+Lo nuevo: Vector lanzó el primer laboratorio hispanohablante de IA y democracia. Su encuesta muestra que el 40% de los uruguayos siente que la IA les da la respuesta correcta, y el 73% desconfía de las recomendaciones de la IA sobre el voto. Uruguay ocupa el puesto #33 global en utilización de IA per cápita; el presidente Orsi propuso posicionarlo como hub regional de IA en septiembre.
+Por qué te lo digo:
+• Una mutualista que interactúa con afiliados por chat o agente opera en ese contexto de confianza elevada. Si ASESP tiene o planea un chat de salud para afiliados, este es el marco de expectativas que trae el usuario — y el riesgo de que se crea todo lo que el agente responde.
+Link: https://ladiaria.com.uy/futuro/articulo/2026/12/40-de-los-uruguayos-siente-que-la-ia-les-da-la-razon-un-laboratorio-estudiara-sus-efectos-en-la-democracia/
+
+*Oportunidad del día*
+La señal: OpenAI Skydive opera una Mac a 17-26x la velocidad anterior, reduciendo tareas de escritorio de 11 minutos a 2. ChatGPT puede escuchar tu voz, ver tu pantalla y ejecutar en tiempo real. Hoy, con suscripción Pro ($200/mes).
+La puerta: Empresas de servicios uruguayas de 10-50 personas donde un empleado administrativo o comercial pasa 3 o más horas al día moviendo datos entre sistemas — actualizando CRM desde emails, armando reportes en Excel, gestionando pedidos en planillas. El dueño lo sabe pero nunca tuvo argumento concreto para cambiar el flujo.
+La frase para abrir: "¿Cuántas horas a la semana gasta tu admin en mover información de un sistema a otro sin agregar ningún valor?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-15.html

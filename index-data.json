@@ -241,14 +241,10 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "recent_titles": [
-    "OpenAI lanzó GPT-6.3 Astra: el modelo ahora trabaja solo hasta 24 horas",
-    "Horizon: Opus 5.5 construyó 38 modelos de IA en 7 semanas con 14 minutos al día de trabajo",
-    "Jensen Huang admitió en el Congreso que chips Nvidia llegaron a China. Los legisladores: 'catástrofe'.",
-    "El código de IA creció 2.450% pero los releases solo 30%: qué son las dim software factories",
-    "La IA en fertilidad pasó el test y falló frente al embriólogo. Se llama biocreep.",
     "El gasto en tokens lleva plano desde julio. La apuesta más cara de la industria está rajando.",
     "Google lanzó su agente de trabajo en Gemini: lee tu email, tu calendario y tus documentos para hacer cosas.",
     "Claude Code escaneó 18 millones de palabras de regulación en días. Nueva York habría tardado 7 años a mano.",
@@ -278,7 +274,12 @@
     "Amazon tiró el modelo de un billón de parámetros con descarga libre. Es el Ergo, va directo a tu agente de código.",
     "El primer gusano que ataca agentes de IA ya está activo. Abrís una carpeta en Claude Code y se roba tus claves.",
     "Dario Amodei en 60 Minutes: nadie entiende cómo funcionan nuestros modelos — y pide un límite de velocidad legal.",
-    "El gobierno de EE.UU. quiere un agente clínico autorizado por la FDA en 3 años. ARPA-H ya tiene los contratos."
+    "El gobierno de EE.UU. quiere un agente clínico autorizado por la FDA en 3 años. ARPA-H ya tiene los contratos.",
+    "Hoy se liberan 303 millones de acciones de Anthropic. Ahora veamos quién vende.",
+    "Perplexity cerró a $35.000 millones con Nvidia adentro: revenue 4,5x y ya viven de los agentes",
+    "OpenAI llama a Skydive su 'momento iPhone': controla tu Mac 17x más rápido que antes",
+    "Meta cortó espinas de millones de libros para entrenar Muse. Los autores se enteraron por la justicia.",
+    "La IA sanitaria tiene dos velocidades: los que pueden monitorearla y los que no"
   ],
   "days": {
     "2026-04-17": {
@@ -2983,6 +2984,18 @@
         "Dario Amodei"
       ],
       "tesis": "La misma semana que un modelo verifica la hipótesis de Riemann, el CEO de Anthropic dice que nadie entiende cómo funcionan estos modelos."
+    },
+    "2026-12-15": {
+      "count": 5,
+      "sources": [
+        "bloomberg.com",
+        "techcrunch.com",
+        "openai.com",
+        "slashdot.org",
+        "statnews.com"
+      ],
+      "main_authors": [],
+      "tesis": "Hoy es el día que el mercado esperaba desde la IPO de Anthropic: 303 millones de acciones liberadas."
     }
   }
 }
