@@ -242,13 +242,10 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "recent_titles": [
-    "El gasto en tokens lleva plano desde julio. La apuesta más cara de la industria está rajando.",
-    "Google lanzó su agente de trabajo en Gemini: lee tu email, tu calendario y tus documentos para hacer cosas.",
-    "Claude Code escaneó 18 millones de palabras de regulación en días. Nueva York habría tardado 7 años a mano.",
-    "Anthropic subió su índice de riesgo catastrófico: el Model 7 lleva la automatización de R&D a 'incierto'",
     "El reporte 'AI 2027' pronosticó el fin. MIT TR verificó si va en camino — y va adelantado en lo técnico",
     "La FSMB propone que la IA clínica autónoma sea tratada como el ejercicio de la medicina",
     "AlphaFold Kinome: DeepMind mapeó el cableado interno de la célula",
@@ -279,7 +276,11 @@
     "Perplexity cerró a $35.000 millones con Nvidia adentro: revenue 4,5x y ya viven de los agentes",
     "OpenAI llama a Skydive su 'momento iPhone': controla tu Mac 17x más rápido que antes",
     "Meta cortó espinas de millones de libros para entrenar Muse. Los autores se enteraron por la justicia.",
-    "La IA sanitaria tiene dos velocidades: los que pueden monitorearla y los que no"
+    "La IA sanitaria tiene dos velocidades: los que pueden monitorearla y los que no",
+    "El Anthropic Economic Index lo confirma: +20% de productividad donde llegó la IA",
+    "Google y Nvidia lanzaron el mismo día el modelo que toma decisiones, no genera texto",
+    "Médicos cobran hasta $3.000 para entrenar clones de IA que Big Pharma interroga en lugar de ellos",
+    "Allstate lo admitió: fue un ciberataque con IA. El primero que reconoció una empresa grande."
   ],
   "days": {
     "2026-04-17": {
@@ -2996,6 +2997,17 @@
       ],
       "main_authors": [],
       "tesis": "Hoy es el día que el mercado esperaba desde la IPO de Anthropic: 303 millones de acciones liberadas."
+    },
+    "2026-12-16": {
+      "count": 4,
+      "sources": [
+        "anthropic.com",
+        "techcrunch.com",
+        "technologyreview.com",
+        "bloomberg.com"
+      ],
+      "main_authors": [],
+      "tesis": "El Anthropic Economic Index llega con el primer número grande verificable: +20% de productividad donde llegó la IA, mientras Allstate admite el primer ciberataque con IA confirmado."
     }
   }
 }

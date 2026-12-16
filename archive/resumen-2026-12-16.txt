@@ -1,0 +1,38 @@
+*1. El Anthropic Economic Index lo confirma: +20% de productividad donde llegó la IA*
+Lo nuevo: Las industrias altamente expuestas a IA (software, seguros, finanzas, publicación) crecieron 20% en productividad laboral desde noviembre 2022, contra 3% en las menos expuestas. Desde 2025, con la masificación de agentes, el diferencial se aceleró a +6 puntos porcentuales por año. Desempleo y salarios reales, sin cambio en ambos grupos.
+Por qué te lo digo:
+• El número concreto que faltaba para abrir la conversación con una pyme: una distribuidora de Montevideo con 15 personas en administración usando IA tiene potencialmente el output de una con 18. Antes era anecdótico; ahora tiene metodología verificable.
+Qué dice X:
+• @AnthropicAI (oficial): "En EE.UU., la IA parece estar subiendo la productividad. Los trabajadores de industrias expuestas son 20% más productivos desde 2022. Las menos expuestas crecieron solo 3%." https://x.com/AnthropicAI/status/2132984863087059173
+• @MartinSzerment (escéptico, análisis práctico de IA): "El informe no encuentra efecto en desempleo ni en salarios. Si entregás 20% más y tu sueldo sigue igual, el excedente se lo queda la empresa." https://x.com/MartinSzerment/status/2133071736757252497
+• @yeemio (análisis): "Solo el 49% de los asalariados espera que la IA les mejore el sueldo, contra 78% de los dueños de negocio. Ser el doble de rápido en la planilla de otro mayormente te da el doble de pendientes." https://x.com/yeemio/status/2133080111679422661
+Link: https://www.anthropic.com/research/economic-index-december-2026-report
+
+*2. Google y Nvidia lanzaron el mismo día el modelo que toma decisiones, no genera texto*
+Lo nuevo: Google lanzó Gemini Decision 2: evalúa hasta 1.000 preguntas estructuradas en un solo prefill, devuelve probabilidades calibradas, latencia 120-170 ms, $0,10 por millón de inputs, sin tokens de output. Nvidia lanzó Nemotron 3.5 Decision: open-weight, 8 billones de parámetros, ya lo usan CrowdStrike, DocuSign, SAP y ServiceNow. La categoría pasó en un día de nicho a más de cinco jugadores.
+Por qué te lo digo:
+• Es la categoría de modelo con más chances de terminar en manos de una pyme uruguaya en los próximos 12 meses: un motor que responde "¿aprobar esta devolución? ¿escalar este ticket?" con 120 ms de latencia y $0,10 por millón de preguntas es viable en una distribuidora o en una mutual chica con proceso de clasificación manual de alto volumen.
+Link: https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/
+
+*3. Pharma paga $2 millones por año para interrogar clones de IA de oncólogos en vez de llamarlos*
+Lo nuevo: La startup Brox tiene más de 1.000 médicos reclutados, les paga ~$3.000 para entrenar el clon (entrevistas humanas más sesiones con agentes IA) y cobra $2 millones al año a farmacéuticas por acceso al panel. El clon coincide con el médico el 87% de las veces, según la propia empresa. El mercado tiene exits: Simile valuada en $2.000 millones; Listen Labs adquirida por Salesforce por ~$2.000 millones.
+Por qué te lo digo:
+• Para ASESP: los datos de historia clínica electrónica de las mutualistas son el activo que nadie está pensando en monetizar. El modelo de negocio que ya existe en oncología en EEUU funciona con datos de prescripción y derivación, exactamente lo que tiene una mutual. No digo que sea viable hoy; digo que alguien lo va a pensar antes o después.
+Qué dice X:
+• @Berci (Berci Meskó, MD, salud digital): "Está apareciendo un lado bastante bizarro y algo oscuro de la revolución de la IA médica: a los médicos les pagan hasta $500 la hora por entrenar clones de IA de sí mismos." https://x.com/Berci/status/2132711731646390428
+• @anthonyhanna_ (escéptico, análisis): "87% contra 48% es un dato reportado por la empresa; no se informa el tamaño de la prueba." https://x.com/anthonyhanna_/status/2132599261573382650
+• @odonnell_jm (autor MIT Technology Review): "¿Los clones responden como los médicos reales o solo generan basura? Es la pregunta que el mercado todavía no respondió." https://x.com/odonnell_jm/status/2132539537679134893
+Link: https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/
+
+*4. Uruguay cierra el año con decreto pionero de IA para el Estado y Centro Nacional de IA*
+Lo nuevo: AGESIC redactó un marco normativo que regula el uso de modelos de lenguaje en organismos del Estado; se espera firma antes de fin de año o principios de 2027. AGESIC y el MTSS preparan además un asistente IA para personas desempleadas que concentraría información dispersa entre organismos. Uruguay Innova anunció la creación de un Centro Nacional de IA con financiamiento del BID, dirigido por AGESIC, Secretaría de Ciencia y el MIEM.
+Por qué te lo digo:
+• Si trabajás con organismos públicos uruguayos o proveés servicios de IA al Estado, este decreto es el marco que va a definir qué podés ofrecer y en qué condiciones. Vale leerlo cuando salga antes que tus competidores.
+Link: https://www.elobservador.com.uy/ciencia-y-tecnologia/gobierno-uruguayo-redacta-un-decreto-pionero-la-region-regular-el-uso-la-ia-la-administracion-publica-n6065118
+
+*Oportunidad del día*
+La señal: El Anthropic Economic Index muestra que las industrias más expuestas a IA crecen 20% más productivas que las demás. La brecha se aceleró en 2025, cuando los agentes se masificaron. El dato está publicado hoy con metodología verificable.
+La puerta: Estudios contables de Montevideo que llevan la administración de 15 a 25 empresas medianas. El que ya usa IA para revisar balances, liquidaciones y declaraciones está terminando 20% más trabajo en el mismo tiempo. El que no, ya está perdiendo esa carrera sin enterarse. El que lo siente: el socio principal del estudio, que necesita crecer cartera sin contratar.
+La frase para abrir: "¿A cuántos clientes les seguís haciendo el balance a mano?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-16.html
