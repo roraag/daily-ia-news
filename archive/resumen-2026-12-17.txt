@@ -1,0 +1,50 @@
+Tengo todo lo necesario. Acá va el resumen:
+
+*1. Los labs bajaron sus estándares de seguridad, dicen exinvestigadores bajo juramento*
+Lo nuevo: Tomek Korbak (ex-equipo RSI de OpenAI) y Mrinank Sharma (ex-jefe de seguridad de Anthropic) declararon ante la corte que los equipos de lanzamiento aprobaban sus propios casos de seguridad sin revisión independiente. Anthropic relajó sus estándares 8 días antes de lanzar Claude Opus 4 con el argumento "no funciona si los competidores siguen corriendo". Cuatro fiscales estatales demandan y piden monitores externos aprobados por la corte.
+Por qué te lo digo:
+• Si vendés "solución de IA auditada" a una empresa uruguaya, hoy el próximo directorio te va a preguntar quién valida que tu auditoría vale algo. El que tenga un proceso de evaluación documentado va a cobrar diferente al que no.
+Qué dice X:
+• @eliebakouch (análisis): "Anthropic abandonó su compromiso de 'seguridad primero' porque 'no funciona si los competidores siguen corriendo'." https://x.com/eliebakouch/status/2133274059878138294
+• @Hesamation (escéptico): "La ironía: piden restringir modelos open weight en nombre de la seguridad, mientras el ex jefe de safeguards de Anthropic comparte que Opus 4 salió con vulnerabilidades y las preocupaciones se respondían con emojis en Slack." https://x.com/Hesamation/status/2133289485358289111
+• @zaibatsu (escéptico): "Cuatro estados pidieron frenar la IA de alto riesgo hasta que monitores certifiquen que es segura. ¿Qué evidencia le permitiría a un monitor firmar ese certificado?" https://x.com/zaibatsu/status/2133287564127641927
+Link: https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+
+*2. DeepSeek sacó computer use abierto y barato. MIT License. $0,15 por millón de tokens.*
+Lo nuevo: V4.1-Flash-1214 lee pantallas, opera aplicaciones en segundo plano y completa tareas sin supervisión. 83,3% en OSWorld V2.1, mejora del ~56% sobre la versión anterior. MIT License y pesos abiertos: podés bajarlo, modificarlo y deployarlo en tu propio servidor sin pagar royalties ni mandar datos afuera.
+Por qué te lo digo:
+• Una distribuidora con un ERP legacy sin API puede tener hoy un agente que opera el sistema directamente desde la pantalla, deployado en servidores propios, sin que un dato salga de la red. Para estudios jurídicos o contadurías que rechazaron automatizar por privacidad, el bloqueador ya no es el costo del modelo.
+Qué dice X:
+• @deepseek_ai (oficial): "More autonomy. Less effort. Now live across Web, App & API, with stronger agentic capabilities and faster task completion." https://x.com/deepseek_ai/status/2132452693746864478
+• @perplexitydevs (adopción): "DeepSeek-V4.1-Flash-1214 ya está disponible en la Perplexity Orchestrator API, pensado para tareas de agentes de largo aliento y computer use, con contexto de 262K." https://x.com/perplexitydevs/status/2132903920574054809
+• @TechBuzzChina (escéptico): "Nombra el Ascend 950DT de Huawei en un run de entrenamiento conjunto. No divulgaron cómo se dividió el trabajo entre los dos chips. Todavía no es una historia completa." https://x.com/TechBuzzChina/status/2132616657562407179
+Link: https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control
+
+*3. Google paga 1.000 millones porque le metió Gemini a menores sin pedir permiso*
+Lo nuevo: La FTC cerró el acuerdo COPPA más grande de la historia. Google desplegó Gemini en cuentas de menores de 13 sin consentimiento parental y forzó a las escuelas a aceptar IA sin opción de desactivarla. Debe borrar todos los datos recolectados vía Gemini de menores; las escuelas ahora tienen opt-out obligatorio.
+Por qué te lo digo:
+• Para una empresa uruguaya que usa IA con usuarios que pueden ser menores (fintech, app educativa, plataforma de contenidos), el acuerdo fija el precio de no pedir permiso: 1.000 millones. La URCDP acaba de emitir dos resoluciones sobre exactamente esto. El argumento concreto: "antes de desplegar IA con tus clientes, revisemos qué datos se recogen y si hay categorías protegidas".
+Qué dice X:
+• @aitoolboxnews (resumen): "Google va a pagar $1.000 millones para cerrar cargos de la FTC por activar Gemini por defecto en Search para menores de 13 sin consentimiento. Tiene que borrar los datos juntados vía Gemini." https://x.com/aitoolboxnews/status/2133286728052175297
+Link: https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html
+
+*4. Epic redactó la ley de IA en salud que va a regular a Epic*
+Lo nuevo: David Hoffert, director de política IA de Epic, argumentó ante el parlamento de Wisconsin que el sandbox de IA clínica debería operar fuera del control del colegio médico para "evitar retrasos burocráticos". Lo aprobaron. Epic tiene datos clínicos de 300 millones de pacientes y el modelo se está replicando en otros estados antes de que llegue regulación federal.
+Por qué te lo digo:
+• Ángulo ASESP: este modelo es el que va a llegar a Uruguay cuando los proveedores de EHR (Neodata, etc.) empujen al MSP o a las mutualistas. Las IAMC que construyan su propio framework de gobernanza de IA hoy van a poder resistir ese argumento comercial y moverse más rápido cuando llegue la regulación real.
+Qué dice X:
+• @brittanytrang (Brittany Trang, STAT): "Un director de políticas de Epic está moldeando la legislación de IA de Wisconsin, alejando los futuros programas sandbox de la supervisión del colegio médico." https://x.com/brittanytrang/status/2133173508448694700
+• @statnews (cobertura editorial): "Epic está moldeando la legislación de IA en salud de Wisconsin, empujando un sandbox con poca regulación que funcione independiente del colegio médico del estado." https://x.com/statnews/status/2133223116130197994
+Link: https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/
+
+*5. Uruguay: URCDP emitió dos resoluciones sobre IA y datos personales*
+Lo nuevo: La Unidad Reguladora y de Control de Datos Personales emitió el 15 de diciembre dos resoluciones sobre exposición de información personal en internet y su tratamiento por sistemas automatizados, incluida la IA. No son recomendaciones: son resoluciones regulatorias vigentes.
+Por qué te lo digo:
+• Si vendés servicios con IA que usan datos de personas en Uruguay, estas resoluciones son el marco que tu propuesta tiene que mencionar. Para ASESP: el argumento de venta concreto es "antes de desplegar IA con tus clientes, revisemos el cumplimiento de las resoluciones del URCDP de diciembre".
+
+*Oportunidad del día*
+La señal: DeepSeek V4.1-Flash-1214 bajó el costo del "computer use" (control autónomo de escritorio) a $0,15 por millón de tokens con licencia MIT abierta. La licencia MIT significa que podés bajarlo, modificarlo y deployarlo en tu propio servidor sin pagar royalties ni mandar datos afuera.
+La puerta: Estudios jurídicos, contadurías y consultoras de Montevideo de 5 a 20 personas que rechazaron automatizar tareas porque sus datos son sensibles y no pueden pasarlos por servidores de empresas extranjeras. El bloqueador no era el costo: era la privacidad. Con un modelo deployado en infraestructura propia, ese bloqueador desaparece.
+La frase para abrir: "¿Qué automatizarías en tu empresa si pudieras hacerlo sin que un solo dato salga de tu propia infraestructura?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-17.html
