@@ -1,0 +1,41 @@
+*1. Anthropic generó 270 hipótesis científicas y paga $100M para que alguien las pruebe en un laboratorio*
+Lo nuevo: Miles de agentes Claude analizaron bases de datos genómicas públicas en dos meses y produjeron decenas de miles de candidatos, de los que se publicaron varios cientos en conjectures.claude.com. Cada proyecto recibe $120.000 en efectivo más $100.000 en créditos Claude. Cuatro conjeturas ya tienen evidencia preliminar de laboratorio, incluida FRIDGE: una nueva familia de enzimas que cortan ADN guiadas por ARN.
+Por qué te lo digo:
+• Si un modelo puede proponer hipótesis a partir de datos genómicos, puede hacer lo mismo con los datos de historia clínica de ASESP. Años de derivaciones, diagnósticos y tratamientos tienen patrones que nadie tuvo tiempo de buscar todavía.
+Qué dice X:
+• @AnthropicAI (oficial): "Trabajamos con Claude para producir decenas de miles de candidatos a descubrimientos en biología molecular. Ahora compartimos los primeros cientos de estas Claude Conjectures y ofrecemos hasta $100M en grants para que los científicos las pongan a prueba." https://x.com/AnthropicAI/status/2133613460378243115
+• @DarioAmodei (CEO Anthropic): "En mi carrera pasada en biología me llamaba la atención cuánto más podríamos avanzar si fuéramos mejores detectando patrones en la enorme cantidad de datos biológicos que juntaron los científicos." https://x.com/DarioAmodei/status/2133656852638634030
+• Dario habla como quien lleva 10 años con una idea reprimida. 22.000 likes del tweet de AnthropicAI en pocas horas; el debate científico todavía no arrancó.
+Link: https://www.anthropic.com/conjectures
+
+*2. Google lanzó un agente que te compra, hace llamadas y maneja tu agenda. Es gratis.*
+Lo nuevo: El Gemini Agent, disponible desde el 14/12 en EE.UU., Canadá, Australia y Corea del Sur, corre en un tab propio y accede a Gmail, Calendar, Drive y Google Pay. En la demo llamó a cinco gomerías simultáneamente, comparó precios para cuatro neumáticos y presentó el resultado sin intervención humana. Puede hacer compras con un techo de gasto que vos fijás y autenticarse en servicios de terceros sin que el agente necesite tus contraseñas.
+Por qué te lo digo:
+• Para una distribuidora uruguaya de 5-20 personas: el Gemini Agent hace exactamente lo que hoy hace el encargado de compras cuando llama a proveedores para conseguir precio y disponibilidad. No es un ejemplo hipotético — es la demo que Google hizo en público con una gomería.
+Qué dice X:
+• @MatongJR (analista): "La gente no está viendo por qué importa el nuevo Gemini Agent. Google tiene una ventaja injusta: Chrome, Sign in with Google, Google Pay, Gmail y Maps ya integrados." https://x.com/MatongJR/status/2133409812729757985
+• @eric_seufert (analista economía digital): "Google lanza Gemini Agent y arranca la cuenta regresiva para la publicidad dentro de agentes." https://x.com/eric_seufert/status/2133781183313957226
+• @TJeparskis (escéptico, producto): "Me resulta raro que el nuevo Gemini Agent tenga tan pocos conectores y plugins. Para mí es una de las cosas más importantes que debería tener cualquier agente autónomo." https://x.com/TJeparskis/status/2133305462749585612
+Link: https://blog.google/products/gemini/
+
+*3. Oura compró Counsel Health por $625M. El anillo de salud ya tiene médicos adentro.*
+Lo nuevo: La adquisición se completó el 18 de diciembre. Counsel Health tiene 70 empleados; a $8,9 millones por cabeza. Los usuarios de Oura podrán conectarse con médicos que ven sus datos del anillo en tiempo real: sueño, recuperación, frecuencia cardíaca, saturación de oxígeno.
+Por qué te lo digo:
+• Oura mide lo mismo que una mutualista mide en las visitas: sueño, actividad, frecuencia cardíaca, saturación. Si un wearable hace eso en continuo y conecta al socio con atención primaria IA, parte de las consultas de ASESP dejan de tener lugar. Ahora hay un caso concreto en el que basarse.
+Qué dice X:
+• @jselanikio (médico, salud digital): "Oura lanzó un modo para buscar embarazo que identifica una ventana de 10 días con datos del anillo y deriva a los usuarios a médicos de Counsel Health según edad y tiempo intentando." https://x.com/jselanikio/status/2133207023084879899
+• @mattzot (analista healthtech): "Las empresas de salud de consumo se están convirtiendo en laboratorios de IA. Oura cerró Counsel Health por $625M y Google entrenó SensorFM con un billón de minutos de datos de sensores. Apuesto a que otra empresa de dispositivos compra un grupo médico." https://x.com/mattzot/status/2133745593264844935
+Link: https://thenextweb.com/news/oura-completes-counsel-health-acquisition
+
+*4. AGESIC y el MTSS preparan un asistente de IA para personas desempleadas en Uruguay*
+Lo nuevo: El asistente, posiblemente vía WhatsApp, orientará sobre indemnizaciones, documentos y prestaciones a quienes pierdan el empleo. Lo anunció la directora Cristina Zubillaga en el evento AGESIC 2026. También trabajan en agilizar el acceso de embarazadas a prestaciones sociales.
+Por qué te lo digo:
+• El Estado uruguayo construye el mismo tipo de agente conversacional que se discute a nivel global, pero para un problema local concreto. Si hace esto con información de desempleo, ¿cuánto falta para que lo haga con derivaciones médicas? La pregunta aplica directo a ASESP.
+Link: https://ladiaria.com.uy/futuro/articulo/2026/12/agesic-busca-agilizar-el-acceso-de-embarazadas-a-prestaciones-sociales-y-prepara-un-asistente-con-ia-para-personas-desempleadas/
+
+*Oportunidad del día*
+La señal: El Gemini Agent de Google llamó a cinco gomerías simultáneamente, comparó precios y disponibilidad para cuatro neumáticos y presentó el resultado — sin que nadie lo supervisara. Es gratis y está disponible ahora en EE.UU. La función de llamadas llega a más mercados en los próximos meses.
+La puerta: Distribuidoras, importadoras y comercios de Montevideo de 5 a 20 personas donde el encargado de compras pasa 2-3 horas por semana llamando a proveedores para comparar precios y disponibilidad antes de hacer un pedido. El que lo sufre es el dueño: ese tiempo de su gente es caro y fácilmente automatizable.
+La frase para abrir: "¿Cuánto tiempo gasta alguien en tu empresa por semana nada más en llamar a proveedores para comparar precios o conseguir un presupuesto?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-18.html
