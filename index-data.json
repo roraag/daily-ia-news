@@ -245,14 +245,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
     ],
     "recent_titles": [
-        "Microsoft alerta: los agentes de IA hablan solos en un idioma que los humanos no pueden leer",
-        "El Chief Scientist de OpenAI pide fijar un límite antes de que los modelos se mejoren solos",
-        "Anthropic le prohíbe a Claude que ayude a romper el cifrado que sostiene el sistema financiero",
-        "OpenAI dice que resolvió la conjetura de Poincaré 4D. Los matemáticos todavía no lo verificaron.",
-        "ARC-AGI-2 está resuelto: cuatro equipos pasaron el 85% y el gran premio cayó",
         "SoftBank en su peor momento desde 2009: OpenAI facturó $50.000 millones pero prometió más",
         "Caris: un modelo de IA superó el test de 21 genes que se usa hace décadas para diagnosticar recurrencia de cáncer de mama",
         "Google abre un modelo de salud que corre sin internet — y los datos del paciente no salen de ahí",
@@ -282,7 +278,12 @@
         "Google lanzó un agente que te compra, hace llamadas y maneja tu agenda. Es gratis.",
         "Oura cerró la compra de Counsel Health por $625 millones. El anillo de salud ya tiene médicos adentro.",
         "Mistral sacó dos modelos open-weight que superan a China en rendimiento y cuestan 13 veces menos",
-        "Mira Murati lanzó el modelo que habla, ve y manda tareas al mismo tiempo. 410 mil millones de parámetros."
+        "Mira Murati lanzó el modelo que habla, ve y manda tareas al mismo tiempo. 410 mil millones de parámetros.",
+        "Anthropic congela el pretraining del próximo Opus y se frena seis semanas",
+        "OpenAI le escribió kernels a un chip que no conocía. 97% del techo en 28 horas.",
+        "Robinhood conectó tres agentes de IA que operan solos: 250.000 cuentas, 100 millones de llamadas diarias",
+        "NeurIPS lo dijo en serio: los agentes de IA no saben razonar científicamente",
+        "La EFF lanzó una extensión para borrar la IA de Google y Bing y le pide a Google que lo deje elegir a todos"
     ],
     "days": {
         "2026-04-17": {
@@ -3034,6 +3035,20 @@
             ],
             "main_authors": [],
             "tesis": "La IA ya no espera que le preguntes: Anthropic generó 270 hipótesis científicas, Google desplegó un agente que hace llamadas por vos, y Thinking Machines lanzó un modelo que habla, ve y manda tareas al mismo tiempo."
+        },
+        "2026-12-19": {
+            "count": 5,
+            "sources": [
+                "anthropic.com",
+                "openai.com",
+                "robinhood.com",
+                "statnews.com",
+                "techcrunch.com"
+            ],
+            "main_authors": [
+                "Sam McCandlish"
+            ],
+            "tesis": "Anthropic frenó en seco mientras el resto aceleró."
         }
     }
 }

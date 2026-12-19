@@ -1,0 +1,51 @@
+*1. Anthropic le pone un freno al próximo Opus: no más ayuda para construir LLMs*
+Lo nuevo: Sam McCandlish, el Responsible Scaling Officer de Anthropic, anunció que el próximo Opus bloqueará toda ayuda con pretraining de LLMs: datos, tokenizers, arquitecturas y scaling a cualquier escala. Anthropic también demora su próxima corrida de pretraining al menos 6 semanas. La excepción documentada: los modelos internos de Anthropic no tienen estos límites.
+Por qué te lo digo:
+• Si en ASESP están evaluando proveedores de IA para proyectos con modelos propios, Anthropic es cada vez más "asistente con límites conocidos" y menos "herramienta de construcción". Vale preguntarle al proveedor qué modelo usa y si estos bloqueos les afectan.
+Qué dice X:
+• @Sam_McCandlish (RSO, Anthropic): "Starting with our next Opus model, we'll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically." https://x.com/Sam_McCandlish/status/2134118897267728668
+• @ns123abc (analista tech): "Anthropic va a bloquear a todos menos a sí misma de usar Claude para investigación de pretraining e indica que China podría alcanzarlos." https://x.com/ns123abc/status/2134162875920904273
+• @ziwenxu_ (escéptico, builder de IA): "Los falsos positivos van a impactar trabajo no relacionado y la asimetría con el uso interno es el punto más polémico para la comunidad." https://x.com/ziwenxu_/status/2134139042908287474
+Link: https://www.anthropic.com/news/expanding-safeguards-ai-research
+
+*2. La IA ya optimiza chips que nunca vio. OpenAI + Etched lo demostró en un día.*
+Lo nuevo: Los modelos de OpenAI escribieron y optimizaron el código de inferencia del chip Sohu de Etched —fuera de sus datos de entrenamiento— y llegaron al 97% del rendimiento máximo en 28 horas. Lo que antes le tomaba semanas a un equipo de ingenieros de semiconductores, ahora tarda menos de un día con feedback iterativo de rendimiento real.
+Por qué te lo digo:
+• Más oferta de hardware especializado en 2027 significa más competencia y precios más bajos en inferencia. Para quien vende servicios de IA en Uruguay, el margen va a seguir comprimiéndose; para el cliente que los compra, es buena noticia.
+Qué dice X:
+• @OpenAI (oficial, 4.570 likes): "Nuestros modelos construyeron un kernel MLA para Kimi-K3 desde cero y lo optimizaron al 97% del techo en 28 horas, sobre arquitectura de chip custom fuera de nuestros datos de entrenamiento." https://x.com/OpenAI/status/2134053666172940345
+• @patrick_oshag (inversor tech): "No soy experto en kernels, pero esto parece una locura. Los modelos de OpenAI aumentaron drásticamente el rendimiento del chip de Etched en un día." https://x.com/patrick_oshag/status/2134058819374186964
+• @austinlyons (analista, semiconductores): "Baja la barrera de software que históricamente blindó a Nvidia. Las startups de chips nuevas ahora tienen una ventana que antes no existía." https://x.com/austinlyons/status/2134054371667100041
+Link: https://openai.com/index/faster-inference-with-etched/
+
+*3. Robinhood deja que Grok opere sin pedirte permiso. 250.000 cuentas van primero.*
+Lo nuevo: Robinhood conectó ChatGPT, Muse y Grok Bot a su trading vía MCP. 250.000 clientes abrieron cuentas de Agentic Trading desde mayo; los agentes hacen más de 100 millones de llamadas a la API de trading por día. Grok Bot tiene un switch que apaga la aprobación por operación; el capital del agente vive en una cuenta separada del portafolio principal del usuario.
+Por qué te lo digo:
+• El patrón —agente propone, humano aprueba, con cuenta aislada— es replicable hoy en cualquier empresa con operaciones de aprobación recurrentes. Una distribuidora de Montevideo puede conectar un agente a su ERP para órdenes de reposición; el jefe de compras aprueba con un clic.
+Qué dice X:
+• @ShivVerma (ejecutivo Robinhood): "Desde mayo, más de 250 mil clientes abrieron cuentas de Agentic Trading. Hoy hacemos más fácil conectar Muse, ChatGPT o Grok Bot a Robinhood para investigación, análisis y trading." https://x.com/ShivVerma/status/2133994567867175268
+• @seeleyb (escéptico, arquitectura): "Lo más inteligente del diseño no es la IA: es la cuenta aislada donde opera el agente. La mayoría no quiere un trader autónomo con las llaves de todo su portafolio." https://x.com/seeleyb/status/2134061447370162223
+• @kamivelasco (ingeniera tech): "Robinhood ya deja que Grokbot compre y venda por vos sin pedirte permiso. ChatGPT y Muse todavía piden confirmación por operación." https://x.com/kamivelasco/status/2134023588047200518
+Link: https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/
+
+*4. NeurIPS lo dijo en serio: los agentes de IA suenan a científicos, pero no razonan como uno*
+Lo nuevo: Natasha Latysheva (Google DeepMind) mostró en NeurIPS 2026 en Sydney cómo los agentes confunden correlación con causalidad en biología. En demostración en vivo, Claude propuso un vínculo entre el gen OR6A2 y el Alzheimer que hizo reír —no de forma celebratoria— a los investigadores presentes. El diagnóstico técnico: en matemáticas y código el RL puede mejorar porque los verificadores son rápidos; en biología experimental, el verificador es la naturaleza y tarda meses.
+Por qué te lo digo:
+• Para ASESP y cualquier IAMC evaluando IA en diagnóstico clínico o investigación: la validación humana no es burocracia, es el único freno real antes de que eso llegue a un médico. Qué preguntarle al proveedor: "¿qué proceso de validación clínica tiene esto antes de llegar al paciente?"
+Qué dice X:
+• @Gregory_Kyro (científico IA, Lila Sciences): "El progreso reciente en matemática y código viene de escalar RL contra verificadores rápidos. Llevar ese paradigma a las ciencias naturales exige escalar la verificación contra la naturaleza misma." https://x.com/Gregory_Kyro/status/2133970531086958743
+• @allmeasures (escéptico, cofundador Leash Bio): "Sin datos experimentales para contrastar hipótesis en tiempo real, los agentes no pueden aprender ciencia. La solución es diseñar paisajes experimentales que les permitan verificar sus predicciones." https://x.com/allmeasures/status/2134047533479645496
+Link: https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/
+
+*5. Instituto Vidart elige equipos para el Centro Nacional de IA*
+Lo nuevo: En diciembre de 2026 se eligen los equipos responsables de las nuevas líneas de investigación del Centro Nacional de Inteligencia Artificial del Instituto Vidart. El proceso está activo; todavía no hay comunicado oficial con nombres.
+Por qué te lo digo:
+• Si ASESP quiere acercarse a investigación aplicada en salud digital, el Vidart es hoy la puerta local más directa. Vale seguir quiénes quedan a cargo de las líneas de salud.
+Link: https://www.montevideo.com.uy/Noticias/Instituto-Vidart-Uruguay-lanza-su-nuevo-Centro-Nacional-de-Inteligencia-Artificial-uc974522
+
+*Oportunidad del día*
+La señal: Robinhood integró agentes de IA con un patrón probado en producción: agente propone una acción (comprar, vender), humano aprueba o no, todo vía MCP. 250.000 cuentas, 100 millones de llamadas al día. El patrón funciona.
+La puerta: Distribuidoras o importadoras de Montevideo de 10 a 50 personas donde el dueño o el jefe de compras aprueba manualmente cada orden de reposición. El cuello de botella: las órdenes esperan al responsable. Rubro: alimentos, ferretería, materiales de construcción, insumos de oficina —cualquier empresa con proveedores recurrentes y ciclos de reposición predecibles.
+La frase para abrir: "¿Cuántas órdenes de compra tenés que revisar vos personalmente antes de que salgan, y cuántas de esas las aprobarías sin leer?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-19.html
