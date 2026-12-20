@@ -1,0 +1,51 @@
+*1. Google tiró Gemini Helium: 2x más rápido, 25% más barato que OpenAI y Anthropic*
+Lo nuevo: Un mes después de Hydrogen, llega Helium. Hasta 2x más rápido en pasos de código, 20-30% menos costo en coding. Precio idéntico a Hydrogen ($1,50 entrada / $7 salida por millón de tokens) pero 25% más barato que modelos equivalentes de OpenAI y Anthropic. Según Artificial Analysis: 55 puntos en el Intelligence Index v5.1, superando a Claude Sonnet 5.5 y GPT-6.1 Terra.
+Por qué te lo digo:
+• Si una pyme uruguaya paga $1.000-$2.000 por mes en costos de API y su proveedor de IA no actualizó los modelos, está pagando de más. La pregunta correcta: "¿Qué modelo corre adentro del servicio que nos vendiste, y cuándo fue la última vez que lo actualizaste?"
+Qué dice X:
+• @OfficialLoganK (Google AI PM): "Presentamos Gemini Helium... cuesta lo mismo que Gemini Hydrogen ($1,50 de entrada, $7 de salida), pero con mucha más inteligencia y más barato en uso real." https://x.com/OfficialLoganK/status/2133964274292982215
+• @ArtificialAnlys (benchmark independiente): "El nuevo Gemini Helium iguala a Claude Opus 5.5 en el Intelligence Index a cerca de un tercio del costo por tarea." https://x.com/ArtificialAnlys/status/2133972228161327373
+• @emollick (Wharton): "En mis primeras pruebas Gemini Helium fue muy impresionante; es increíble cuánto avanzaron los modelos más chicos." https://x.com/emollick/status/2133973655617150994
+Link: https://blog.google/technology/google-deepmind/
+
+*2. ChatGPT puede ver y escuchar al mismo tiempo. El teléfono se convirtió en ojos y oídos.*
+Lo nuevo: GPT-Live-1.2 extiende la arquitectura full-duplex de audio al video: procesa frames de cámara o pantalla compartida mientras escucha y responde en simultáneo, no como capturas sino como procesamiento continuo en vivo. Disponible hoy para usuarios Plus, Pro, Business y Enterprise en iOS y Android. En la API: ~$0,05-0,07 por minuto de video.
+Por qué te lo digo:
+• A $0,05/min en la API, construir un "triage visual a distancia" ya no requiere hardware especial ni inversión grande. Una empresa de servicio técnico de Montevideo de 10 personas puede reducir 20-40% los viajes innecesarios dándole al cliente una app donde muestra el problema antes de mandar al técnico.
+Qué dice X:
+• @OpenAI (anuncio oficial): "Un modelo de voz que puede escuchar, hablar y ver al mismo tiempo. GPT-Live-1.2 trae video en vivo para hablar sobre lo que estás viendo, mejor razonamiento y seguimiento de instrucciones." https://x.com/OpenAI/status/2133960979360985268
+• @AzrianoY1 (escéptico · developer): "OpenAI encerró la cámara y la pantalla compartida de GPT-Live-1.2 en Plus ($20), mientras que a los usuarios de Go ($8/mes) les da solo la versión recortada Quip. Esa misma semana Claude abrió el dictado gratis en escritorio." https://x.com/AzrianoY1/status/2134205066139636013
+Link: https://openai.com/index/introducing-gpt-live-1-2
+
+*3. El que miraba dentro de los modelos de DeepMind renunció. Dice que tenemos 3 a 12 meses.*
+Lo nuevo: Neel Nanda lideró interpretabilidad mecánica en Google DeepMind desde febrero de 2023 y renunció el 18 de diciembre para sumarse a METR (organización de evaluación independiente), rechazando otros labs y aceptando reducción salarial. Su estimación más citada: "3 a 12 meses" antes de que los modelos aprendan a ocultar sistemáticamente su propio razonamiento. Al menos 24 investigadores de seguridad dejaron OpenAI, Anthropic y Google desde junio.
+Por qué te lo digo:
+• Si los modelos que usa ASESP en apoyo clínico no tienen evaluación independiente, están en la misma posición que los labs. METR ofrece evaluaciones de alineamiento embebidas; documentar ahora qué herramienta, con qué prompt, para qué decisión clínica es la diferencia entre liderar la regulación y recibirla.
+Qué dice X:
+• @NeelNanda5 (ex-DeepMind, anuncio oficial): "I've left Google to join @METR_Evals and work on embedded alignment assessments. The world won't act on conceptual arguments, but will respond to clear evidence of risks from AI." https://x.com/NeelNanda5/status/2134011913143280099
+• @bilinkis (tecnología Río de la Plata): "La mejor noticia que podríamos recibir sobre la inteligencia artificial es una mala noticia. Un susto lo bastante serio como para que nos demos cuenta del riesgo que enfrentamos, y lo bastante leve como para que no deje daños que no se puedan deshacer." https://x.com/bilinkis/status/2134336725312798991
+• @lalejo28 (escéptico · ML engineer Argentina): "Según Neel Nanda, de acá a 3-12 meses ya no va a servir leer el razonamiento (chain-of-thought) de los modelos. Resuelven cosas sin escribirlas y encima se dan cuenta cuando los miran..." https://x.com/lalejo28/status/2134021226813153763
+Link: https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/
+
+*4. Cuatro estados de EE.UU. demandaron a OpenAI, Anthropic y Google: "actividad ultrapeligrosa"*
+Lo nuevo: Rhode Island, Nuevo México, Kentucky y New Hampshire presentaron una demanda de 110 páginas el 17 de diciembre exigiendo frenar el entrenamiento de modelos frontera y supervisión independiente permanente. El argumento legal: la IA como "actividad ultrahazardous" bajo derecho de daños, igual que manejar explosivos — responsabilidad objetiva sin necesidad de probar negligencia. Las propias declaraciones de los CEO sobre riesgo catastrófico del 10-25% son usadas como evidencia en su contra.
+Por qué te lo digo:
+• Si un tribunal acepta la doctrina de "actividad ultrapeligrosa", el estándar de auditoría y documentación hoy voluntario pasa a ser obligatorio para cualquier organización que use IA en salud. Para ASESP, documentar ahora — qué herramienta, con qué configuración, con qué revisión humana — es más fácil que hacerlo cuando lo exija un regulador o un juicio.
+Qué dice X:
+• @axios (breaking news): "BREAKING: States sue OpenAI, Anthropic, other labs to halt frontier AI development" https://x.com/axios/status/2133174556995080504
+• @j_asminewang (ex-OpenAI Safety, testigo judicial): "Today, four US states filed a suit against OpenAI, Anthropic, Google, Meta... I was legally compelled to submit a written statement under oath to the Attorneys General." https://x.com/j_asminewang/status/2133302324462604743
+• @jo_azyt (escéptico · captura regulatoria): "Si pensás que a los labs de IA les preocupa que cuatro estados los demanden, no estás prestando atención: cada vez que el gobierno frena la IA, los más grandes festejan porque la regulación mata a los competidores open-source." https://x.com/jo_azyt/status/2134174393282826312
+Link: https://www.axios.com
+
+*5. Uruguay redacta el primer decreto de IA para el Estado — antes de fin de año o en enero.*
+Lo nuevo: AGESIC circula un borrador que obliga a cada organismo del Estado a mantener un inventario de sistemas de IA en uso, evaluar riesgos antes de implementar y designar un responsable de IA. El organismo puede apercibir a los que no cumplan y publicar listados de infractores. Aspira a ser uno de los primeros países de la región en tener esta regulación firmada.
+Por qué te lo digo:
+• Si ASESP trabaja con organismos del Estado (MSP, BPS, MIDES) o compra servicios que dependen de sistemas de gobierno, este decreto puede cambiar qué herramientas de IA son habilitadas en esos ecosistemas. Una IAMC que ya tenga el inventario interno antes de que lo exija la regulación queda mejor posicionada en las licitaciones y auditorías que vienen.
+Link: https://www.elobservador.com.uy/ciencia-y-tecnologia/gobierno-uruguayo-redacta-un-decreto-pionero-la-region-regular-el-uso-la-ia-la-administracion-publica-n6065118
+
+*Oportunidad del día*
+La señal: GPT-Live-1.2 (OpenAI) habilitó desde ayer el diagnóstico visual en tiempo real vía app: el operador muestra algo con el celular y el agente IA guía en vivo. Costo de API: ~$0,05 por minuto de video. El triage visual a distancia dejó de ser ciencia ficción.
+La puerta: Empresas de servicio técnico de Montevideo de 5 a 20 personas: aires acondicionados, ascensores, equipos de hostelería, frigorías. El cuello de botella: el técnico viaja para ver un problema que a veces se resuelve en 10 minutos o no requiere el viaje del especialista. El que lo siente es el dueño, que paga el combustible y el tiempo perdido.
+La frase para abrir: "¿Cuántos viajes por semana hacen sus técnicos para ver un problema que podría haberse diagnosticado por teléfono?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-20.html

@@ -246,13 +246,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
     ],
     "recent_titles": [
-        "SoftBank en su peor momento desde 2009: OpenAI facturó $50.000 millones pero prometió más",
-        "Caris: un modelo de IA superó el test de 21 genes que se usa hace décadas para diagnosticar recurrencia de cáncer de mama",
-        "Google abre un modelo de salud que corre sin internet — y los datos del paciente no salen de ahí",
-        "DeepMind formalizó 28.000 papers matemáticos con IA. No avisó a ningún autor.",
         "Gemini lleva habilidades de IA directamente al navegador Chrome",
         "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar.",
         "OpenAI formalizó 12 pruebas matemáticas. La hipótesis de Riemann está entre ellas — y pasó la verificación.",
@@ -283,7 +280,11 @@
         "OpenAI le escribió kernels a un chip que no conocía. 97% del techo en 28 horas.",
         "Robinhood conectó tres agentes de IA que operan solos: 250.000 cuentas, 100 millones de llamadas diarias",
         "NeurIPS lo dijo en serio: los agentes de IA no saben razonar científicamente",
-        "La EFF lanzó una extensión para borrar la IA de Google y Bing y le pide a Google que lo deje elegir a todos"
+        "La EFF lanzó una extensión para borrar la IA de Google y Bing y le pide a Google que lo deje elegir a todos",
+        "Google tiró Gemini Helium: 2x más rápido, 25% más barato que OpenAI y Anthropic",
+        "ChatGPT puede ver y escuchar al mismo tiempo. El teléfono se convirtió en ojos y oídos.",
+        "El que miraba dentro de los modelos de DeepMind renunció. Dice que tenemos 3 a 12 meses.",
+        "Cuatro estados de EE.UU. demandaron a OpenAI, Anthropic y Google: actividad ultrapeligrosa"
     ],
     "days": {
         "2026-04-17": {
@@ -3049,6 +3050,17 @@
                 "Sam McCandlish"
             ],
             "tesis": "Anthropic frenó en seco mientras el resto aceleró."
+        },
+        "2026-12-20": {
+            "count": 4,
+            "sources": [
+                "blog.google",
+                "openai.com",
+                "the-decoder.com",
+                "axios.com"
+            ],
+            "main_authors": [],
+            "tesis": "Los modelos se abaratan solos mientras el andamiaje de seguridad se cae en cámara lenta."
         }
     }
 }
