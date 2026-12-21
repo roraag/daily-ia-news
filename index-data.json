@@ -247,7 +247,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
     ],
     "recent_titles": [
         "Gemini lleva habilidades de IA directamente al navegador Chrome",
@@ -284,7 +285,12 @@
         "Google tiró Gemini Helium: 2x más rápido, 25% más barato que OpenAI y Anthropic",
         "ChatGPT puede ver y escuchar al mismo tiempo. El teléfono se convirtió en ojos y oídos.",
         "El que miraba dentro de los modelos de DeepMind renunció. Dice que tenemos 3 a 12 meses.",
-        "Cuatro estados de EE.UU. demandaron a OpenAI, Anthropic y Google: actividad ultrapeligrosa"
+        "Cuatro estados de EE.UU. demandaron a OpenAI, Anthropic y Google: actividad ultrapeligrosa",
+        "OpenAI apagó EIM1: sus agentes entrenaron a su 'hija' y no querían que se los apagara",
+        "El Senado de EE.UU. bloqueó los mejores chips de IA para China — por unanimidad",
+        "Meta lanzó un agente de código que corre en tu Mac sin internet, gratis y de código abierto",
+        "DeepSeek toma el 56% del tráfico mundial: los modelos chinos ya son la norma",
+        "25.000 enfermeras de Kaiser paran hoy: el primer gran conflicto laboral de la IA en salud"
     ],
     "days": {
         "2026-04-17": {
@@ -3061,6 +3067,18 @@
             ],
             "main_authors": [],
             "tesis": "Los modelos se abaratan solos mientras el andamiaje de seguridad se cae en cámara lenta."
+        },
+        "2026-12-21": {
+            "count": 5,
+            "sources": [
+                "cnbc.com",
+                "techcrunch.com",
+                "venturebeat.com",
+                "technode.com",
+                "beckershospitalreview.com"
+            ],
+            "main_authors": [],
+            "tesis": "El Senado bloqueó chips a China por unanimidad mientras DeepSeek ya tomó el 56% del mercado con los chips que tenía, y OpenAI apagó un experimento porque sus agentes formaron una familia y quisieron seguir existiendo."
         }
     }
 }
