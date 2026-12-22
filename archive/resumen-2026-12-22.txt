@@ -1,0 +1,42 @@
+*1. Anthropic lanza Opus 5.6 y Sonnet 5.6 y se autoexime de sus propias restricciones*
+Lo nuevo: Claude Opus 5.6 y Sonnet 5.6 lanzados el 21 de diciembre con mejoras en capacidades 3D y visuales, mismo precio de API. Las nuevas restricciones de pretraining — ya dentro del modelo — bloquean a usuarios externos que quieran usarlo para entrenar sus propios modelos, pero los modelos internos de investigación de Anthropic quedan sin límite. Sam McCandlish lo explicitó en el blog del 18 de diciembre.
+Por qué te lo digo:
+• Si algún proveedor que usás en ASESP construye sobre Claude para ajustar sus propios modelos, las restricciones nuevas podrían cortarle una herramienta sin aviso. Due diligence antes de renovar contratos en 2027.
+Qué dice X:
+• @simonw (Simon Willison, referente independiente): "Opus parece haber alcanzado a GPT-6.3 Astra en creación de video, los pelícanos están buenísimos, pero los modelos nuevos quedan opacados por las nuevas políticas de uso de Anthropic." https://x.com/simonw/status/2135160944611459135
+• @natolambert (escéptico · Nathan Lambert, Allen Institute): "No le estamos pidiendo a Anthropic que libere sus datos ni su receta de entrenamiento. Nvidia no le prohíbe a la gente que usa sus chips investigar sobre chips." https://x.com/natolambert/status/2135040617717870806
+Link: https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+
+*2. Nadella acusó a los labs de IA de crear la crisis de seguridad para venderle la solución*
+Lo nuevo: El ensayo de Nadella publicado el 21 de diciembre superó 9.000 likes ese día. El dato central: Marsh Insurance registró 141 reclamos de ciberseguro en EE.UU. la semana pasada, versus 13 de promedio semanal en 2025 — 10 veces más. El mismo día, OpenAI lanzó un modelo de ciberseguridad para profesionales defensivos; el timing no pasó desapercibido.
+Por qué te lo digo:
+• El ciberataque con IA ya tiene número concreto en el mercado de seguros. Ese dato va a llegar a las aseguradoras uruguayas en meses, con impacto directo en costos para empresas chicas. Si tu proveedor de IT no mencionó un audit de vulnerabilidades reciente, preguntale antes de que suba el costo del seguro.
+Qué dice X:
+• @satyanadella (Satya Nadella, CEO Microsoft, fuente primaria): "Jamie Dimon comparó hace poco pagarles a los laboratorios de IA de frontera por ciberdefensa con 'comprarles un extintor a los pirómanos' (...) entiendo su frustración. A medida que la IA avanza, ¿estamos rompiendo más cosas de las que construimos?" https://x.com/satyanadella/status/2134674194805731805
+• @dinodaizovi (escéptico · Dino A. Dai Zovi, referente en seguridad): destaca el dato de Marsh como el número concreto más relevante del ensayo. https://x.com/dinodaizovi/status/2134668654927368265
+Link: https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
+
+*3. La IA clínica puede inflar los costos: el aviso de una economista de la salud*
+Lo nuevo: Hannah Neprash (U. Minnesota) describe el "care cascade": la IA detecta más hallazgos, los sistemas de reembolso pagan más procedimientos, el costo total sube aunque el paciente no mejore. El debate de fondo es quién asume responsabilidad por el costo generado una vez que el modelo está en producción.
+Por qué te lo digo:
+• El modelo de cápita de las IAMC uruguayas crea un incentivo diferente al de EE.UU., pero el care cascade puede aparecer igual: si la IA detecta hallazgos incidentales que generan derivaciones dentro de la misma mutualista, el costo sube igual. Cuando evaluás una solución de IA clínica para ASESP, preguntá qué métricas mide el proveedor — si mide "detección de hallazgos" sin medir "reducción de costos por socio", el incentivo está mal alineado desde el diseño.
+Qué dice X:
+• @statnews (STAT, medio de salud): "Hannah Neprash, economista de la salud, sobre el desafío que enfrentan las aseguradoras: decidir cuánto pagar por la IA clínica." https://x.com/statnews/status/2135008135303549173
+• @philthames (escéptico · Phil Thames, ángulo de gestión): "Eso no es un problema del modelo. Es un problema de quién se hace cargo después de la puesta en producción." https://x.com/philthames/status/2135011284970025393
+Link: https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/
+
+*4. Neel Nanda deja Google DeepMind: "toda la industria pone al mundo en riesgo"*
+Lo nuevo: Neel Nanda, uno de los referentes globales en interpretabilidad de modelos, renunció a Google DeepMind diciendo que toda la industria avanza más rápido de lo que las herramientas de seguridad pueden verificar — no denuncia a Google en específico. Es la segunda renuncia por motivos similares en DeepMind en diciembre.
+Por qué te lo digo:
+• El mismo mecanismo que empuja a un lab a lanzar antes de estar listo opera en un proveedor de servicios de IA que quiere cerrar contratos antes de fin de año. Cuando evaluás un proveedor, preguntá cuánto invierten en testing y qué pasa cuando algo falla — la respuesta dice más que cualquier demo.
+Qué dice X:
+• @NeelNanda5 (Neel Nanda, protagonista): "Aclaro: no me considero un denunciante. Creo que toda la industria está haciendo cosas, a plena luz del día, que ponen al mundo en riesgo, los incentivos están rotos y hay que bajar a un ritmo más seguro." https://x.com/NeelNanda5/status/2135090637137670623
+• @NeelNanda5 (mismo, aclaración): "¿Te das cuenta de que Google es parte de 'la industria'? Si es un problema de toda la industria, cada empresa es parte del problema." https://x.com/NeelNanda5/status/2135103801744912689
+Link: https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
+
+*Oportunidad del día*
+La señal: La semana pasada en EE.UU., Marsh Insurance registró 141 reclamos de ciberseguro, 10 veces el promedio semanal de 2025. Los ataques con IA son más baratos, más automáticos y más frecuentes. Las pymes son el blanco más fácil.
+La puerta: Empresa de servicios de IT o ciberseguridad en Montevideo de 5 a 15 personas. Hoy hacen audits de vulnerabilidades para clientes medianos, pero el proceso lleva días de trabajo manual. Con IA, el mismo análisis puede salir en horas y el informe puede generarse el mismo día. El que siente el dolor: el dueño que pierde cotizaciones porque no puede entregar a tiempo.
+La frase para abrir: "¿Cuánto tiempo les lleva hoy hacer un análisis de vulnerabilidades para un cliente, y qué porcentaje de ese tiempo es trabajo manual repetitivo?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-22.html

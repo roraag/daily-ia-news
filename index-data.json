@@ -248,18 +248,10 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
     ],
     "recent_titles": [
-        "Gemini lleva habilidades de IA directamente al navegador Chrome",
-        "Anthropic publicó papers que acercan un ataque cuántico al cifrado de internet. OpenAI prohibió antes de publicar.",
-        "OpenAI formalizó 12 pruebas matemáticas. La hipótesis de Riemann está entre ellas — y pasó la verificación.",
-        "Amazon tiró el modelo de un billón de parámetros con descarga libre. Es el Ergo, va directo a tu agente de código.",
-        "El primer gusano que ataca agentes de IA ya está activo. Abrís una carpeta en Claude Code y se roba tus claves.",
-        "Dario Amodei en 60 Minutes: nadie entiende cómo funcionan nuestros modelos — y pide un límite de velocidad legal.",
-        "El gobierno de EE.UU. quiere un agente clínico autorizado por la FDA en 3 años. ARPA-H ya tiene los contratos.",
-        "Hoy se liberan 303 millones de acciones de Anthropic. Ahora veamos quién vende.",
-        "Perplexity cerró a $35.000 millones con Nvidia adentro: revenue 4,5x y ya viven de los agentes",
         "OpenAI llama a Skydive su 'momento iPhone': controla tu Mac 17x más rápido que antes",
         "Meta cortó espinas de millones de libros para entrenar Muse. Los autores se enteraron por la justicia.",
         "La IA sanitaria tiene dos velocidades: los que pueden monitorearla y los que no",
@@ -290,7 +282,11 @@
         "El Senado de EE.UU. bloqueó los mejores chips de IA para China — por unanimidad",
         "Meta lanzó un agente de código que corre en tu Mac sin internet, gratis y de código abierto",
         "DeepSeek toma el 56% del tráfico mundial: los modelos chinos ya son la norma",
-        "25.000 enfermeras de Kaiser paran hoy: el primer gran conflicto laboral de la IA en salud"
+        "25.000 enfermeras de Kaiser paran hoy: el primer gran conflicto laboral de la IA en salud",
+        "Anthropic libera Opus 5.6 y Sonnet 5.6 con restricciones polémicas: te controlo a vos, no a mí",
+        "Satya Nadella dijo lo que todos pensaban: los labs de IA crearon la crisis de seguridad para venderle la solución",
+        "Un economista de la salud advierte: la IA clínica puede inflar los costos, no bajarlos",
+        "Otro investigador deja Google DeepMind: 'No me fui porque la empresa es mala, me fui porque toda la industria lo es'"
     ],
     "days": {
         "2026-04-17": {
@@ -3079,6 +3075,17 @@
             ],
             "main_authors": [],
             "tesis": "El Senado bloqueó chips a China por unanimidad mientras DeepSeek ya tomó el 56% del mercado con los chips que tenía, y OpenAI apagó un experimento porque sus agentes formaron una familia y quisieron seguir existiendo."
+        },
+        "2026-12-22": {
+            "count": 4,
+            "sources": [
+                "theverge.com",
+                "techcrunch.com",
+                "statnews.com",
+                "techcrunch.com"
+            ],
+            "main_authors": [],
+            "tesis": "Los frenos existen. No están hechos para funcionar de forma pareja."
         }
     }
 }
