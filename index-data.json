@@ -249,14 +249,10 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
     ],
     "recent_titles": [
-        "OpenAI llama a Skydive su 'momento iPhone': controla tu Mac 17x más rápido que antes",
-        "Meta cortó espinas de millones de libros para entrenar Muse. Los autores se enteraron por la justicia.",
-        "La IA sanitaria tiene dos velocidades: los que pueden monitorearla y los que no",
-        "El Anthropic Economic Index lo confirma: +20% de productividad donde llegó la IA",
-        "Google y Nvidia lanzaron el mismo día el modelo que toma decisiones, no genera texto",
         "Médicos cobran hasta $3.000 para entrenar clones de IA que Big Pharma interroga en lugar de ellos",
         "Allstate lo admitió: fue un ciberataque con IA. El primero que reconoció una empresa grande.",
         "Los labs bajaron sus estándares de seguridad, dicen exinvestigadores bajo juramento",
@@ -286,7 +282,12 @@
         "Anthropic libera Opus 5.6 y Sonnet 5.6 con restricciones polémicas: te controlo a vos, no a mí",
         "Satya Nadella dijo lo que todos pensaban: los labs de IA crearon la crisis de seguridad para venderle la solución",
         "Un economista de la salud advierte: la IA clínica puede inflar los costos, no bajarlos",
-        "Otro investigador deja Google DeepMind: 'No me fui porque la empresa es mala, me fui porque toda la industria lo es'"
+        "Otro investigador deja Google DeepMind: 'No me fui porque la empresa es mala, me fui porque toda la industria lo es'",
+        "Los biólogos se bajan del experimento de Anthropic: las becas vienen con cláusulas de patente",
+        "Google DeepMind creó un agente para vigilar a sus propios agentes. Funciona.",
+        "OpenAI pone GPT-6.3 Astra en los bancos. BBVA y Evercore ya están adentro.",
+        "Mollick le dio una sola instrucción a Claude Opus 5.6, se fue a dormir y despertó con un modelo de IA hecho de engranajes de bronce",
+        "Liquid AI: inferencia 4,5 veces más rápida en un Samsung Galaxy. Sin la nube, sin datos afuera."
     ],
     "days": {
         "2026-04-17": {
@@ -3086,6 +3087,20 @@
             ],
             "main_authors": [],
             "tesis": "Los frenos existen. No están hechos para funcionar de forma pareja."
+        },
+        "2026-12-23": {
+            "count": 5,
+            "sources": [
+                "technologyreview.com",
+                "deepmind.google",
+                "openai.com",
+                "oneusefulthing.org",
+                "huggingface.co"
+            ],
+            "main_authors": [
+                "Ethan Mollick"
+            ],
+            "tesis": "La IA ya no se anuncia: se instala."
         }
     }
 }

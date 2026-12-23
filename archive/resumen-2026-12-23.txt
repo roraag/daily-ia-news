@@ -1,0 +1,38 @@
+*1. Los biólogos le dicen no a Anthropic: las becas vienen con cláusulas de patente*
+Lo nuevo: Claude analizó datos genómicos durante 2 meses y filtró 270 conjeturas biológicas sobre tiburones, enfermedades autoinmunes y evolución celular. Ocho de esas 270 ya tienen solicitudes de patente de Anthropic adjuntas, y los términos de las becas de 120.000 dólares exigen renunciar a reclamos de IP si Anthropic avanza en áreas similares. Investigadores de Seúl, Berkeley y Johns Hopkins anunciaron que abandonan la plataforma.
+Por qué te lo digo:
+• Para ASESP: antes de usar cualquier herramienta de IA para generar hipótesis clínicas o protocolos diagnósticos, la pregunta que tiene que estar resuelta es quién se queda con el IP de lo que salga. Anthropic acaba de mostrar cómo se ve eso en la práctica.
+Qué dice X:
+• @haoxuan_tang7 (escéptico, bioquímica Harvard): "Las conjeturas generadas por IA pueden ser madrigueras tentadoras: atractivas en el papel, pero difíciles de sostener frente a límites biológicos fundamentales." https://x.com/haoxuan_tang7/status/2135411056491016422
+• @MariosGeorgakis (escéptico, médico investigador LMU): "Las hipótesis que propuso Anthropic son interesantes, pero ni cerca de transformadoras, sobre todo cuando se trata de entender las enfermedades." https://x.com/MariosGeorgakis/status/2135127626738016765
+Link: https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
+
+*2. OpenAI mete GPT-6.3 Astra en los bancos. BBVA y Evercore ya adentro.*
+Lo nuevo: ChatGPT para Servicios Financieros integra razonamiento financiero, screeners de empresas y más de 10.000 plugins con LSEG, S&P Global y Moody's. En benchmark propio, GPT-6.3 Astra sacó 50,9% contra Claude Fable 5.2 (46,8%) a un 70% menos de costo por tarea. BBVA, Evercore, Millennium y Cantor Fitzgerald ya usan la plataforma.
+Por qué te lo digo:
+• Cualquier contador, gestor o empresa exportadora uruguaya que hace análisis de proveedores puede delegar la parte más tediosa del trabajo —reunir datos, hacer screening, comparar— a un stack similar al que BBVA está usando. No hace falta ser un banco.
+Qué dice X:
+• @gdb (Greg Brockman, OpenAI): "estuvimos invirtiendo para que GPT-6.3 Astra sea excelente en aplicaciones de servicios financieros, incluidos razonamiento, investigación y criterio financiero" https://x.com/gdb/status/2135517108444488034
+• @Mkandeger2 (escéptico, análisis técnico): "OpenAI metió GPT-6.3 Astra en ChatGPT for Financial Services. Es una prueba propia, así que tomala con pinzas." https://x.com/Mkandeger2/status/2135542149508632770
+Link: https://openai.com/index/chatgpt-financial-services-updates
+
+*3. Mollick le dio una instrucción a Claude Opus 5.6, se fue a dormir y despertó con un modelo hecho de engranajes de bronce*
+Lo nuevo: Opus 5.6 construyó de noche, sin supervisión, un modelo de lenguaje físico con engranajes virtuales de bronce capaz de responder si un té está caliente, tomando decisiones de diseño propias que nadie le pidió. El 52% del trabajo entregado estuvo listo para usar sin revisión humana. En el mismo experimento, el agente resolvió en 17 minutos un debate académico que a un investigador le habría llevado 62 horas.
+Por qué te lo digo:
+• Si antes necesitabas un freelancer para trabajo entre viernes y lunes, ahora tenés un agente que lo hace overnight. Las pymes con picos de trabajo antes del fin de semana son las que más rápido sacan ventaja: el entregable del agente el lunes no es perfecto, pero lleva 30 minutos completarlo, no 8 horas.
+Qué dice X:
+• @emollick (Ethan Mollick, Wharton): "Pude probar Opus 5.6 antes del lanzamiento y el despegue en la capacidad de la IA ya es obvio. Solo en este post: videojuegos novedosos, una película, 30 años de investigación humana hechos en un prompt y un modelo de lenguaje de latón y engranajes." https://x.com/emollick/status/2135097816351699390
+Link: https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep
+
+*4. Google inauguró su segundo data center latinoamericano en Uruguay*
+Lo nuevo: Google encendió en Uruguay su segundo centro de datos en América Latina, elegido por estabilidad regulatoria, conectividad y clima favorable para refrigeración. No hay cifra de inversión pública todavía; centros de esta escala suelen representar entre 500 millones y 2.000 millones de dólares.
+Por qué te lo digo:
+• Para ASESP y para cualquier proveedor de servicios digitales en Uruguay: latencia más baja para Google Cloud (Gemini, APIs) y posibilidad real de argumentar hosting de datos dentro del país para cumplir normativas locales sobre datos de salud.
+Link: https://inteligenciaargentina.ar/
+
+*Oportunidad del día*
+La señal: GPT-6.3 Astra está integrado con más de 10.000 fuentes de datos financieros — LSEG, Grata Intelligence, S&P Global, Moody's. Bancos de primer nivel (BBVA, Evercore) ya lo usan para analizar empresas en minutos. El analista financiero que tarda un día en armar un reporte de due diligence ya tiene un competidor con mucho más tiempo disponible.
+La puerta: Empresas importadoras y exportadoras de Montevideo de 10 a 50 personas que hacen due diligence de nuevos proveedores o clientes extranjeros antes de cerrar contratos. El que lo sufre es el gerente comercial o el dueño que aprueba nuevos socios de negocio: hoy ese proceso les lleva días de búsqueda dispersa y quedan con dudas.
+La frase para abrir: "¿Cuánto tiempo lleva en la empresa analizar a un proveedor o cliente extranjero nuevo antes de decidir si trabajar con él, y qué tan confiados quedan con el resultado?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-23.html
