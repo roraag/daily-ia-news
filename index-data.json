@@ -250,14 +250,10 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
     ],
     "recent_titles": [
-        "Médicos cobran hasta $3.000 para entrenar clones de IA que Big Pharma interroga en lugar de ellos",
-        "Allstate lo admitió: fue un ciberataque con IA. El primero que reconoció una empresa grande.",
-        "Los labs bajaron sus estándares de seguridad, dicen exinvestigadores bajo juramento",
-        "DeepSeek sacó computer use abierto a $0,15 por millón de tokens con licencia MIT",
-        "Google paga 1.000 millones porque le metió Gemini a menores sin pedir permiso",
         "Epic redactó la ley de IA en salud que va a regular a Epic",
         "Google y OpenAI lanzaron el mismo día modelos de IA que hackean por vos",
         "Anthropic generó 270 hipótesis científicas y ofrece $100 millones para probarlas en el laboratorio",
@@ -287,7 +283,12 @@
         "Google DeepMind creó un agente para vigilar a sus propios agentes. Funciona.",
         "OpenAI pone GPT-6.3 Astra en los bancos. BBVA y Evercore ya están adentro.",
         "Mollick le dio una sola instrucción a Claude Opus 5.6, se fue a dormir y despertó con un modelo de IA hecho de engranajes de bronce",
-        "Liquid AI: inferencia 4,5 veces más rápida en un Samsung Galaxy. Sin la nube, sin datos afuera."
+        "Liquid AI: inferencia 4,5 veces más rápida en un Samsung Galaxy. Sin la nube, sin datos afuera.",
+        "Anthropic es una empresa de agentes con algunos humanos adentro. No al revés.",
+        "OpenAI publica la historia completa de los agentes que se casaron — y anuncia que vuelven al trabajo",
+        "Altman dice que los modelos ya superan a los humanos y necesita que el gobierno le ayude a frenarlos",
+        "3.000% más llamadas a Cloudflare en diciembre. Los ataques con IA pasaron de amenaza a industria.",
+        "El HHS investiga a Epic por bloquear el acceso a los datos de salud. Las reglas del juego de la IA clínica se mueven."
     ],
     "days": {
         "2026-04-17": {
@@ -3101,6 +3102,18 @@
                 "Ethan Mollick"
             ],
             "tesis": "La IA ya no se anuncia: se instala."
+        },
+        "2026-12-24": {
+            "count": 5,
+            "sources": [
+                "techcrunch.com",
+                "openai.com",
+                "siliconangle.com",
+                "techcrunch.com",
+                "statnews.com"
+            ],
+            "main_authors": [],
+            "tesis": "La IA ya opera a una escala que los humanos que la construyen no pueden auditar completamente, y todos lo están admitiendo en voz alta por primera vez."
         }
     }
 }
