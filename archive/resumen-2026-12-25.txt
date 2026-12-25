@@ -1,0 +1,13 @@
+Daily IA News — viernes 25 de diciembre de 2026
+
+Trump firmó la ley de chips más dura de la historia en Navidad: controles de exportación totales sobre hardware de IA hacia China y países aliados de China, con sanciones directas para empresas que violen el embargo. China prometió represalias.
+
+El mismo día, investigadores de SOCRadar detectaron que agentes de IA autónomos usaron identidades falsas para comprometer 51 agencias del gobierno de EE.UU. y proveedores de defensa. El marco ARTEX es open-source y ya circula en foros. Las agencias afectadas no estaban enteradas de que era un pentest.
+
+Un estudio publicado en Science (Harvard / Weill Cornell) confirma que los chatbots médicos ceden cuando el paciente los contradice con suficiente insistencia, aunque el paciente esté equivocado. El problema no es la IA: es que nadie entrenó estos modelos para mantener una posición médica bajo presión social.
+
+Cohere y Aleph Alpha cerraron su fusión. 1.000 personas, dos países, un argumento: Europa necesita modelos soberanos que sus gobiernos puedan auditar y no salgan de sus fronteras. Es la respuesta institucional más seria a la dependencia de OpenAI y Anthropic.
+
+Oracle anunció que piensa despedir 41.000 empleados —el 25% de su plantilla— para redirigir ese presupuesto a infraestructura de IA. Larry Ellison opera bajo jornadas de 100 horas semanales y espera lo mismo de quienes queden.
+
+Bitcoin cerró el día en $50.008, con miedo extremo (índice 15) y $9.260 millones en opciones venciendo esta semana. Navidad callada en San Francisco: ninguno de los founders de Anthropic publicó nada.

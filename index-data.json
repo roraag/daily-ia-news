@@ -251,14 +251,10 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
     ],
     "recent_titles": [
-        "Epic redactó la ley de IA en salud que va a regular a Epic",
-        "Google y OpenAI lanzaron el mismo día modelos de IA que hackean por vos",
-        "Anthropic generó 270 hipótesis científicas y ofrece $100 millones para probarlas en el laboratorio",
-        "Google lanzó un agente que te compra, hace llamadas y maneja tu agenda. Es gratis.",
-        "Oura cerró la compra de Counsel Health por $625 millones. El anillo de salud ya tiene médicos adentro.",
         "Mistral sacó dos modelos open-weight que superan a China en rendimiento y cuestan 13 veces menos",
         "Mira Murati lanzó el modelo que habla, ve y manda tareas al mismo tiempo. 410 mil millones de parámetros.",
         "Anthropic congela el pretraining del próximo Opus y se frena seis semanas",
@@ -288,7 +284,12 @@
         "OpenAI publica la historia completa de los agentes que se casaron — y anuncia que vuelven al trabajo",
         "Altman dice que los modelos ya superan a los humanos y necesita que el gobierno le ayude a frenarlos",
         "3.000% más llamadas a Cloudflare en diciembre. Los ataques con IA pasaron de amenaza a industria.",
-        "El HHS investiga a Epic por bloquear el acceso a los datos de salud. Las reglas del juego de la IA clínica se mueven."
+        "El HHS investiga a Epic por bloquear el acceso a los datos de salud. Las reglas del juego de la IA clínica se mueven.",
+        "El chatbot te da la razón si se lo pedís con suficiente insistencia",
+        "Trump firmó la ley más dura de chips de la historia en Navidad. China prometió represalias.",
+        "Agentes de IA usaron identidades falsas para hackear 51 agencias de EE.UU. — y les dijeron que era un pentest",
+        "Cohere y Aleph Alpha cerraron la fusión. La apuesta de Europa por la IA soberana tiene 1.000 personas.",
+        "Oracle piensa despedir 41.000 personas para financiar más servidores de IA"
     ],
     "days": {
         "2026-04-17": {
@@ -3114,6 +3115,18 @@
             ],
             "main_authors": [],
             "tesis": "La IA ya opera a una escala que los humanos que la construyen no pueden auditar completamente, y todos lo están admitiendo en voz alta por primera vez."
+        },
+        "2026-12-25": {
+            "count": 5,
+            "sources": [
+                "statnews.com",
+                "theguardian.com",
+                "cyberscoop.com",
+                "ai.info",
+                "indiatvnews.com"
+            ],
+            "main_authors": [],
+            "tesis": "Trump firmó la ley de chips más dura de la historia en Navidad."
         }
     }
 }
