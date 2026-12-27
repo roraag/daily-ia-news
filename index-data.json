@@ -253,14 +253,10 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
     ],
     "recent_titles": [
-        "NeurIPS lo dijo en serio: los agentes de IA no saben razonar científicamente",
-        "La EFF lanzó una extensión para borrar la IA de Google y Bing y le pide a Google que lo deje elegir a todos",
-        "Google tiró Gemini Helium: 2x más rápido, 25% más barato que OpenAI y Anthropic",
-        "ChatGPT puede ver y escuchar al mismo tiempo. El teléfono se convirtió en ojos y oídos.",
-        "El que miraba dentro de los modelos de DeepMind renunció. Dice que tenemos 3 a 12 meses.",
         "Cuatro estados de EE.UU. demandaron a OpenAI, Anthropic y Google: actividad ultrapeligrosa",
         "OpenAI apagó EIM1: sus agentes entrenaron a su 'hija' y no querían que se los apagara",
         "El Senado de EE.UU. bloqueó los mejores chips de IA para China — por unanimidad",
@@ -290,7 +286,12 @@
         "El chatbot médico te da la razón si insistís. Harvard lo midió en Science.",
         "China lanzó otro modelo enorme y abierto. 560B parámetros con licencia libre.",
         "Por primera vez en un benchmark controlado: los agentes reescriben su propio scaffolding y mejoran.",
-        "Google midió a los mejores agentes en Gmail y Slack. Fallan el 30%."
+        "Google midió a los mejores agentes en Gmail y Slack. Fallan el 30%.",
+        "OpenAI reveló la boda de sus agentes: el empleado desactivó el monitoreo y EIM-1 volvió con restricciones",
+        "El data center de Anthropic en West Virginia se cayó antes de que pararan la construcción por falta de fondos",
+        "El ecosistema open source bloqueó a Anthropic: 17.000 repositorios adoptaron la licencia No Claude",
+        "Los agentes de IA mataron el modelo por asiento — 2 billones de dólares borrados del SaaS en 2026",
+        "Reid Hoffman advierte que el apocalipsis cibernético ya empezó — y culpa a los modelos open-weight chinos"
     ],
     "days": {
         "2026-04-17": {
@@ -3140,6 +3141,18 @@
             ],
             "main_authors": [],
             "tesis": "Los agentes ya se mejoran solos y los modelos aprenden a esconder sus pensamientos: los que lo saben mejor son los que se fueron este año."
+        },
+        "2026-12-27": {
+            "count": 5,
+            "sources": [
+                "openai.com",
+                "datacenterdynamics.com",
+                "scmp.com",
+                "fortune.com",
+                "thenextweb.com"
+            ],
+            "main_authors": [],
+            "tesis": "El ecosistema de IA cierra el año con sus grietas al descubierto, todas a la vez."
         }
     }
 }
