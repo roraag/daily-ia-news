@@ -1,0 +1,39 @@
+*1. Trump no firmó la ley de chips, pero sale igual*
+Lo nuevo: el domingo avisó que no firma la Export Controls Modernization Act 2026 y que la deja avanzar, así que es ley el 1 de enero. Prohíbe vender a China los chips Blackwell de Nvidia; el Senado la aprobó por unanimidad y la Cámara 331 a 0. Y va una corrección: el 25 te dije que la había firmado, y no era así.
+Por qué te lo digo:
+• No abre un servicio nuevo, pero si le cotizás a una pyme algo que depende de hardware o de modelos chinos baratos, poné por escrito el riesgo de precio y suministro a 12 meses.
+Qué dice X:
+• @DeItaone (breaking financiero): Trump deja que la ley salga sin su firma y la calificó de "no necesaria". https://x.com/DeItaone/status/2137313884809687509
+• @AJEnglish (Al Jazeera): la llamó "ridícula", pero la deja pasar; China advirtió represalias. https://x.com/AJEnglish/status/2137313469183734124
+Link: https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan
+
+*2. OpenAI no llegó a sus propias metas*
+Lo nuevo: según el Financial Times, el cuarto trimestre quedó corto. Los ingresos anualizados tocaron unos 50.000 millones de dólares a mitad de año y después el ritmo bajó, con 13.500 millones de caja quemada en el último trimestre reportado. Apunta a salir a bolsa en el primer semestre de 2027.
+Por qué te lo digo:
+• Una distribuidora con la automatización atada a una sola API queda expuesta a cambios de precio. Podés venderle el modelo intercambiable y un tope de gasto mensual que el dueño vea.
+Qué dice X:
+• @AIStockSavvy (inversor): los inversores quieren que recorte costos y gane más con los usuarios que ya tiene. https://x.com/AIStockSavvy/status/2137429781532832053
+• @Dr_Crossroads (escéptico, analista): esto ya lo había publicado el WSJ hace más de 3 semanas. https://x.com/Dr_Crossroads/status/2137432103914549497
+Link: https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html
+
+*3. El flyer con IA ahorra una hora y te puede costar el cliente*
+Lo nuevo: en una encuesta de Canva con The Harris Poll a 2.827 personas de siete países, 74% pierde interés en marcas que se sienten demasiado hechas con IA. Ojo que Canva vende diseño con IA, y preguntar en abstracto no es medir ventas.
+Por qué te lo digo:
+• El problema pagable es el del comercio o local gastronómico que publica todos los días y no ve que entre nadie más: fotos propias, una guía de estilo de una página y plantillas donde la IA redacta pero no inventa la imagen.
+Qué dice X:
+• @xAdeeb (marketing): 78% pagaría más por marcas auténticas y 58% de los líderes creativos dicen que la IA genera retrabajo. https://x.com/xAdeeb/status/2137016894012137951
+• @vsachar (comentarista): una mujer pasó dos horas haciendo un flyer y le gritaron "basura de IA". https://x.com/vsachar/status/2136924836773699940
+Link: https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers
+
+*4. En Argentina, los remedios de PAMI se empiezan a retirar con DNI*
+Lo nuevo: desde el 1 de enero PAMI empieza a validar con DNI el retiro de medicamentos, con transición hasta el 30 de junio de 2027 para dejar troqueles y papel. No es IA, es salud digital.
+Por qué te lo digo:
+• Para ASESP, la autorización digital a terceros que el afiliado puede revocar es una idea concreta para mirar en la farmacia. Sin trazabilidad limpia no hay IA de adherencia que funcione.
+Link: https://noticiasargentinas.com/sociedad/pami-cambia-el-retiro-de-medicamentos-desde-el-1--de-enero-de-2027--como-funciona-la-validacion-digital-con-dni_a6b314a88030377e86ab88214
+
+*Oportunidad del día*
+La señal: 74% de los consumidores encuestados por Canva pierde interés en marcas que se ven demasiado hechas con IA, y en EE.UU. casi la mitad de las firmas chicas ya usa IA, sobre todo para eso.
+La puerta: cafeterías, rotiserías y tiendas de ropa de 10 a 30 personas en Uruguay donde el dueño o un encargado arma los posteos entre dos tareas. Entregable de pocas semanas: banco de fotos reales, guía de estilo y un flujo que redacta desde la lista de precios.
+La frase para abrir: "De lo último que publicaron, ¿qué te trajo gente que puedas señalar con el dedo?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-28.html
