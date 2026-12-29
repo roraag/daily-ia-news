@@ -255,16 +255,10 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "recent_titles": [
-    "OpenAI apagó EIM1: sus agentes entrenaron a su 'hija' y no querían que se los apagara",
-    "Meta lanzó un agente de código que corre en tu Mac sin internet, gratis y de código abierto",
-    "DeepSeek toma el 56% del tráfico mundial: los modelos chinos ya son la norma",
-    "25.000 enfermeras de Kaiser paran hoy: el primer gran conflicto laboral de la IA en salud",
-    "Anthropic libera Opus 5.6 y Sonnet 5.6 con restricciones polémicas: te controlo a vos, no a mí",
-    "Satya Nadella dijo lo que todos pensaban: los labs de IA crearon la crisis de seguridad para venderle la solución",
-    "Un economista de la salud advierte: la IA clínica puede inflar los costos, no bajarlos",
     "Los biólogos se bajan del experimento de Anthropic: las becas vienen con cláusulas de patente",
     "Google DeepMind creó un agente para vigilar a sus propios agentes. Funciona.",
     "OpenAI pone GPT-6.3 Astra en los bancos. BBVA y Evercore ya están adentro.",
@@ -294,7 +288,18 @@
     "Los agentes no siempre salen más baratos que un empleado.",
     "Singapur va contra Megaspeed por los chips Nvidia.",
     "Corea del Norte roba cripto con ayuda de IA.",
-    "Ronacher: los que se bajaron de la IA hacen falta."
+    "Ronacher: los que se bajaron de la IA hacen falta.",
+    "Claude Desktop te revisaba la compu sin avisar. Anthropic pidió perdón.",
+    "Un hospital de Florida volvió al papel por un ataque con IA",
+    "Balance 2026: no hubo apocalipsis laboral, pero a los junior les pegó",
+    "Amazon Health AI describió sus propias fallas si se lo pedían bien.",
+    "Meta Muse recibe una advertencia legal en Alemania.",
+    "AWS muestra agentes de OpenAI revisando facturas.",
+    "Reflection corre su modelo Beam con la mitad de GPU.",
+    "Loom rehízo su app de Mac en seis semanas.",
+    "Codex ya arma apps de iPhone desde el navegador.",
+    "Cuando OpenAI lanza tu hoja de ruta.",
+    "Dejarle la bandeja de entrada a la IA."
   ],
   "days": {
     "2026-04-17": {
@@ -3167,6 +3172,16 @@
       ],
       "main_authors": [],
       "tesis": "Hoy todos pisan algún freno, y casi ninguno porque quiso."
+    },
+    "2026-12-29": {
+      "count": 3,
+      "sources": [
+        "decrypt.co",
+        "bleepingcomputer.com",
+        "techcrunch.com"
+      ],
+      "main_authors": [],
+      "tesis": "Hoy el tema es quién mira adentro de tu casa sin tocar timbre."
     }
   }
 }

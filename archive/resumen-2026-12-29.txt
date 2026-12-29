@@ -1,0 +1,41 @@
+*1. Claude Desktop te revisaba la compu sin avisar, y Anthropic pidió perdón*
+Lo nuevo: un módulo cifrado, Umber Finch, inspeccionaba equipos para detectar reventa de cuentas; en una prueba sin conexión hizo 153 consultas al sistema y armó un informe de 136 campos. Lo destapó un desarrollador, Anthropic lo apagó y dice que no leía chats.
+Por qué te lo digo:
+• En una pyme casi nadie sabe qué apps de IA instaló cada empleado ni qué permisos les dio: podés vender en dos semanas inventario, permisos, datos expuestos y una regla de una carilla.
+Qué dice X:
+• @addyosmani (Anthropic): pidió disculpas, dijo que tendrían que haber sido mucho más transparentes y que el código era más amplio de lo necesario. https://x.com/addyosmani/status/2137782466043654191
+• @maxifirtman (desarrollador, escéptico): verificó que tiene el módulo instalado en su Mac y no puede saber si se activó. https://x.com/maxifirtman/status/2137721247517610271
+• @Hesamation (desarrollador, escéptico): "this is literally the definition of spyware". https://x.com/Hesamation/status/2137334301083447591
+Link: https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic
+
+*2. Un hospital de Florida volvió al papel por un ataque con IA*
+Lo nuevo: Orlando Health apagó sistemas el 20 de diciembre por un ataque con Artex, una herramienta de hackeo con agentes; el 26 informó que cree tenerlo contenido. Siguió atendiendo con recetas y órdenes en papel, y no está confirmado si salieron datos de pacientes.
+Por qué te lo digo:
+• Para ASESP: antes de comprar nada, proponé un simulacro de medio día en un servicio sin historia clínica, para saber quién firma las recetas en papel y cómo se cargan después.
+Qué dice X:
+• @pbsIdentity (escéptico sobre la contingencia): atender una semana sin historia clínica electrónica es un logro, pero querría saber cada cuánto lo ensayaban. https://x.com/pbsIdentity/status/2137764076738732285
+• @cbalarezol (mirada regional, escéptico): Artex aparece también en Interbank de Perú y bancos de Corea, pero eso no dice quién atacó ni que sea el mismo grupo. https://x.com/cbalarezol/status/2137689352348065844
+Link: https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+
+*3. Balance 2026: no hubo apocalipsis laboral, pero a los junior les pegó*
+Lo nuevo: según investigación de MIT y Microsoft, las firmas que usan herramientas de IA contrataron bastante menos junior. Además, Epoch AI cuenta casi 19.000 fallas de seguridad divulgadas en lo que va de diciembre, contra unas 5.400 un año antes.
+Por qué te lo digo:
+• Un comercio o distribuidora con servidor viejo, e-commerce y plugins no tiene quién decida qué parche va primero: da para un abono mensual chico con lista priorizada, barrido con IA y una persona que decide.
+Qué dice X:
+• @KalshiAI (mercado de predicciones): 19.081 vulnerabilidades en el mes según Epoch AI, 3,5 veces las 5.431 de diciembre de 2025. https://x.com/KalshiAI/status/2137788890119364995
+Link: https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
+
+*4. La historia clínica nacional ya probó FHIR*
+Lo nuevo: Agesic hizo talleres el 14 y 17 de diciembre sobre FHIR, el estándar de intercambio clínico, con 38 personas de 13 prestadores y 6 empresas. La prueba mostró que convive con el formato actual, así que nadie está obligado a migrar el mismo día.
+Por qué te lo digo:
+• Con alergias y medicamentos consultables como datos se puede construir IA útil arriba de la historia clínica: averiguá si ASESP estuvo entre los 13 y quién quedó con la guía.
+Qué dice X:
+• @agesic (fuente oficial): "Se realizaron dos talleres para avanzar en la incorporación de un nuevo estándar internacional a la Historia Clínica Electrónica Nacional (HCEN)". https://x.com/agesic/status/2137570203529564660
+Link: https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/hcen-avanza-hacia-nuevo-modelo-intercambio-informacion-clinica
+
+*Oportunidad del día*
+La señal: Anthropic reconoció que su app de escritorio relevaba datos del equipo sin avisar bien. Si pasa con un proveedor que hace de la seguridad su bandera, pasa con cualquiera.
+La puerta: estudios contables, escritorios rurales y distribuidoras de 10 a 40 personas donde cada uno instaló su asistente de IA. Lo siente la gerencia administrativa. Entregable: inventario, permisos, datos expuestos y regla de una carilla.
+La frase para abrir: "Si mañana una de las apps de IA que usa tu gente resulta que miraba más de lo que decía, ¿sabés en qué computadoras está?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-29.html
