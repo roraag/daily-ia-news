@@ -256,9 +256,21 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "recent_titles": [
+    "Opus 5.6 guarda tus prompts 30 días, aunque pagaras por que no",
+    "A Google le robaron código de dos modelos Gemini en Navidad",
+    "Se usa 89% más IA y se gasta lo mismo",
+    "El jefe de IA de Microsoft quiere prohibir agentes que se autofinancien",
+    "Los jefes de IA van al Congreso de EE.UU.",
+    "El jefe de IA de Meta llamó estúpidos a los humanos.",
+    "PlayStation puede entrenar IA con tus datos desde setiembre.",
+    "Corea del Sur publica guía para robots humanoides sin vallas.",
+    "Un prestamista cripto cierra por miedo a ataques con IA.",
+    "Ethereum suspende un castigo automático por precaución ante la IA.",
+    "STAT junta los papers clínicos de IA que marcaron 2026.",
     "Los biólogos se bajan del experimento de Anthropic: las becas vienen con cláusulas de patente",
     "Google DeepMind creó un agente para vigilar a sus propios agentes. Funciona.",
     "OpenAI pone GPT-6.3 Astra en los bancos. BBVA y Evercore ya están adentro.",
@@ -3182,6 +3194,17 @@
       ],
       "main_authors": [],
       "tesis": "Hoy el tema es quién mira adentro de tu casa sin tocar timbre."
+    },
+    "2026-12-30": {
+      "count": 4,
+      "sources": [
+        "support.claude.com",
+        "blog.google",
+        "techcrunch.com",
+        "cointelegraph.com"
+      ],
+      "main_authors": [],
+      "tesis": "Hoy la pregunta es quién se queda con la copia."
     }
   }
 }

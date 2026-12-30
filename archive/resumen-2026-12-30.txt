@@ -1,0 +1,38 @@
+*1. Opus 5.6 guarda tus prompts 30 días, aunque pagaras por que no*
+Lo nuevo: desde el 21 de diciembre Opus 5.6 es "Covered Model" y no hereda el acuerdo de cero retención. Guarda al menos 30 días, y lo marcado como sospechoso puede quedar hasta 2 años. Los modelos hasta Opus 5.5 mantienen sus condiciones.
+Por qué te lo digo:
+• En ASESP, antes de que alguien pase historia clínica por Opus 5.6, pedí por escrito qué modelo se usa, por qué canal y cuánto se retiene. La alternativa nueva de Anthropic (beta) excluye información médica.
+Qué dice X:
+• @vorpal_0 (escéptico, resume la letra chica): las empresas que pagan para que Anthropic no guarde sus datos en general tienen que dejar que se quede con sus prompts si quieren usar Opus 5.6. https://x.com/vorpal_0/status/2138189551466172719
+• @choblin29 (escéptico, efecto en la API): las empresas con acuerdo sin almacenamiento reciben errores 400 en Opus 5.6, salvo que consigan una excepción. https://x.com/choblin29/status/2138186642624331930
+Link: https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models
+
+*2. A Google le robaron código de dos Gemini en Navidad*
+Lo nuevo: el 24 y 25 entraron con una credencial de empleado a un entorno de pruebas y copiaron código de Gemini 4 Hydrogen y Carbon. Google lo declaró ante la SEC como incidente material y no aclaró si se llevaron los pesos.
+Por qué te lo digo:
+• El problema pagable en una pyme es el ERP de prueba con clientes y precios reales y la clave compartida: una semana de trabajo para listar copias, borrar datos reales y activar doble factor.
+Qué dice X:
+• @Pirat_Nation (noticias tech): los atacantes aprovecharon una vulnerabilidad ligada al login de un empleado para entrar al entorno de pruebas. https://x.com/Pirat_Nation/status/2137947696702881920
+• @hsu_steve (investigador, cita un resumen de Claude): un incidente "material" es uno que un inversor razonable probablemente consideraría importante. https://x.com/hsu_steve/status/2138009826231779713
+Link: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+
+*3. Se usa 89% más IA y se gasta lo mismo*
+Lo nuevo: según TechCrunch, desde el verano boreal el consumo de tokens subió 89% y el gasto total quedó plano. En un informe de HFS y Rackspace, 58% de los decisores reportó más productividad y solo 21% más ingresos.
+Por qué te lo digo:
+• No vendas acceso a modelos ni horas de chatbot: vendé un resultado con número (cotizaciones respondidas en el día, facturas cargadas sin tipeo) y dejá el costo del modelo adentro del precio.
+Qué dice X:
+• @w15038510619 (resume la nota): la apuesta de que la inferencia más barata genera más ingresos empieza a trancarse. https://x.com/w15038510619/status/2138147602755359160
+Link: https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+
+*4. Uruguay: el gobierno piensa en formar en IA a la población*
+Lo nuevo: Cosse se reunió el lunes 28 con Cristina Zubillaga, de Agesic, para evaluar ampliar la formación en IA que hoy tiene el Parlamento. Todavía no hay plan ni fechas.
+Por qué te lo digo:
+• Si sale un curso masivo va a cubrir lo básico; el hueco pagable es la capacitación por puesto dentro de la empresa: cómo cotiza, factura o atiende cada uno con IA.
+Link: https://www.duraznodigital.uy/2026/12/gobierno-evalua-un-plan-de-formacion-en.html
+
+*Oportunidad del día*
+La señal: Coinbase confirmó que perdió 87,5 millones de dólares por acreditar depósitos que nunca llegaron. No hay indicio de IA en el caso, pero es el mismo error que dar por pago un comprobante que hoy se falsifica en un minuto.
+La puerta: mayoristas y distribuidoras de 10 a 50 personas que liberan pedidos con la foto de la transferencia por WhatsApp. Lo sufre la jefatura administrativa. Entregable: cruce automático del extracto bancario contra pedidos, con alerta de lo no acreditado.
+La frase para abrir: "Cuando te mandan el comprobante, ¿quién mira que la plata esté, y cuándo?"
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-30.html
