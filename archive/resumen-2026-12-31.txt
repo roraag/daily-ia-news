@@ -1,0 +1,51 @@
+*1. Musk usó Claude para entrenar a Grok y Anthropic se dio cuenta*
+Lo nuevo: según The New York Times, SpaceX usó Claude durante más de un año para mejorar Grok, y sus ingenieros perdieron el acceso tras la queja de Anthropic el mes pasado. Buscaban 1.000.000 de ejemplos de código y frenaron en 100.000. Musk dice que cortó él, que los ejemplos son “microscópicos” y que Tesla acaba de firmar un acuerdo largo con Anthropic.
+Por qué te lo digo:
+• A un estudio contable o una software de 10 a 40 personas le podés vender un plan B escrito: qué flujos se cortan si mañana se cae la cuenta, con qué modelo se reemplazan y una prueba hecha.
+Qué dice X:
+• @firesidealpha (cuenta financiera): ingenieros de SpaceX usaron a escondidas Claude para entrenar Grok y juntaron 100.000 ejemplos antes de que les cortaran el acceso. https://x.com/firesidealpha/status/2138298414156878079
+• @neil_xbt (crítico de la dependencia): si SpaceX y Tesla pueden perder el acceso por una sola disputa, nadie que construya sobre un único proveedor es dueño de su flujo de trabajo. https://x.com/neil_xbt/status/2138472964676841682
+Link: https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation
+
+*2. Dario pone la seguridad primero, aunque los modelos salgan más tarde*
+Lo nuevo: hackers intentaron entrar a Anthropic y los frenaron, sin señales de robo de código, pesos ni datos de clientes. Amodei dice que la seguridad es la prioridad número uno, aunque demore el desarrollo, y apoya en términos generales una ley que ate el cómputo a hitos verificables de seguridad.
+Por qué te lo digo:
+• Una distribuidora con un servidor viejo y la misma clave para todos te abre un trabajo de dos semanas: inventario de accesos, segundo factor, bajas de ex empleados y un respaldo restaurado de verdad.
+Qué dice X:
+• @wallstengine (noticias de mercado): Amodei apoya limitar el cómputo hasta que los laboratorios demuestren que pueden dejar afuera a los hackers, y dice que la suerte puede pesar mucho. https://x.com/wallstengine/status/2138441789954814431
+• @firstpost (medio): Anthropic detectó y frenó los intentos, sin evidencia de que se comprometieran sus modelos o su código fuente. https://x.com/firstpost/status/2138441956862861408
+Link: https://www.unite.ai/anthropics-expanded-security-push-may-slow-model-development/
+
+*3. La NSA le puso nombre a los cifrados que la IA dejó tocados*
+Lo nuevo: la NSA y otras cuatro agencias piden migrar más rápido, primero DSA, Diffie-Hellman viejo y criptografía de emparejamientos, después P-256 y Ed25519. NIST deja de aprobar estos dos para uso nuevo después del 31 de diciembre de 2027. No se mostró ningún ataque práctico.
+Por qué te lo digo:
+• Para ASESP: historia clínica, VPN, firma digital e integraciones con laboratorios usan estas curvas, así que conviene pedirle a Sistemas un inventario de dónde hay P-256 o DSA, con el vencimiento de cada contrato.
+Qué dice X:
+• @elindinga (research cripto): por fin hay detalle de qué está en riesgo en internet, banca y cripto, en vez de advertencias vagas. https://x.com/elindinga/status/2138408849170174450
+• @natebjones (divulgador, baja la alarma): prestá atención, pero la amenaza no cambió desde el 2 de diciembre. https://x.com/natebjones/status/2138423434216604154
+Link: https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes
+
+*4. El que regatea el auto ya no es una persona*
+Lo nuevo: según el WSJ, un agente con nombre inventado negoció con cinco concesionarios Kia de Detroit y consiguió un leasing unos 1.000 dólares más barato. CarEdge ya cobra 49,99 dólares (precio beta) por un agente que pide el precio final y esconde los datos del comprador. El mejor precio no está garantizado.
+Por qué te lo digo:
+• Barracas, mueblerías, concesionarias y distribuidoras que cotizan por WhatsApp van a necesitar precio total puesto en mano, reglas claras de descuento y una respuesta que cotice en minutos y derive a una persona cuando importa.
+Qué dice X:
+• @Polymarket (cuenta de mercados): cada vez más estadounidenses usan agentes para negociar autos, regateando sin parar y sin caer en las tácticas de venta. https://x.com/Polymarket/status/2138299568181899555
+• @realdocspeaks (médico): los agentes escriben a varios concesionarios con un nombre ficticio para conseguir el mejor precio. https://x.com/realdocspeaks/status/2138323221669675376
+Link: https://startupfortune.com/ai-agents-are-now-haggling-with-car-dealers-for-buyers-under-made-up-names/
+
+*5. MiDinero dejó de ser un problema de una sola empresa*
+Lo nuevo: la app cayó el 20, en plena cobranza de aguinaldos, y según una fuente de El Observador hubo accesos de administrador por vulnerabilidades conocidas sin corregir. Tolosa, del BCU, habló de un aumento de ataques “aparentemente potenciado” por IA.
+Por qué te lo digo:
+• Toda pyme que cobra o paga por una sola billetera necesita definir qué hace el día que no anda, y ese plan se puede vender.
+Qué dice X:
+• @elpaisuy (medio): el BCU e instituciones firman un compromiso para proteger a los usuarios tras el hackeo a MiDinero. https://x.com/elpaisuy/status/2138416104342954133
+• @pemevar (reclama información a usuarios): plantea el derecho de los usuarios a saber sobre el ciberataque. https://x.com/pemevar/status/2138001430401389019
+Link: https://www.elobservador.com.uy/ciencia-y-tecnologia/como-fue-el-ciberataque-que-golpeo-midinero-n6068113
+
+*Oportunidad del día*
+La señal: en EE.UU. ya hay agentes de compra que piden precio final por escrito a varios vendedores a la vez, por 49,99 dólares.
+La puerta: barracas, casas de repuestos y concesionarias de 10 a 50 personas donde cada vendedor cotiza a su manera. Lo sufre el jefe comercial. Entregable: cotizador con precio total, tope de descuento y seguimiento de lo que quedó sin responder.
+La frase para abrir: “Si dos clientes piden lo mismo a dos vendedores distintos, ¿les llega el mismo precio?”
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2026-12-31.html

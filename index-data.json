@@ -257,9 +257,23 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "recent_titles": [
+    "Musk usó Claude para entrenar a Grok. Anthropic se dio cuenta.",
+    "Dario pone la seguridad primero, aunque los modelos salgan más tarde",
+    "La NSA le puso nombre a los cifrados que la IA dejó tocados",
+    "El que regatea el auto ya no es una persona",
+    "Big Tech y la caja no alcanza.",
+    "China prepara una respuesta chica a la ley de chips.",
+    "España: un detenido por el hackeo a Tránsito.",
+    "California te da derecho a hablar con una persona.",
+    "OpenAI: la IA puede reemplazar al que prospecta.",
+    "Verizon imagina planes de datos para agentes.",
+    "Carolina del Sur quiere frenar rechazos médicos por IA.",
+    "Langlands, en 18 millones de líneas.",
+    "El jefe de IA de Meta pidió perdón.",
     "Opus 5.6 guarda tus prompts 30 días, aunque pagaras por que no",
     "A Google le robaron código de dos modelos Gemini en Navidad",
     "Se usa 89% más IA y se gasta lo mismo",
@@ -305,13 +319,7 @@
     "Un hospital de Florida volvió al papel por un ataque con IA",
     "Balance 2026: no hubo apocalipsis laboral, pero a los junior les pegó",
     "Amazon Health AI describió sus propias fallas si se lo pedían bien.",
-    "Meta Muse recibe una advertencia legal en Alemania.",
-    "AWS muestra agentes de OpenAI revisando facturas.",
-    "Reflection corre su modelo Beam con la mitad de GPU.",
-    "Loom rehízo su app de Mac en seis semanas.",
-    "Codex ya arma apps de iPhone desde el navegador.",
-    "Cuando OpenAI lanza tu hoja de ruta.",
-    "Dejarle la bandeja de entrada a la IA."
+    "Meta Muse recibe una advertencia legal en Alemania."
   ],
   "days": {
     "2026-04-17": {
@@ -3205,6 +3213,17 @@
       ],
       "main_authors": [],
       "tesis": "Hoy la pregunta es quién se queda con la copia."
+    },
+    "2026-12-31": {
+      "count": 4,
+      "sources": [
+        "thenextweb.com",
+        "unite.ai",
+        "xataka.com",
+        "startupfortune.com"
+      ],
+      "main_authors": [],
+      "tesis": "Último día del año y la pregunta es quién está del otro lado."
     }
   }
 }
