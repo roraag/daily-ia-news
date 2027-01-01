@@ -1,0 +1,41 @@
+*1. Anthropic mandó títulos de tus chats a un tercero durante dos años y medio*
+Lo nuevo: entre junio de 2024 y diciembre de 2026, la empresa antifraude Sift recibió títulos de chats, proyectos y artefactos desde la web y Claude Desktop, y direcciones que podían incluir el prompt. Quedan afuera la API, Claude Code en terminal y Claude vía Bedrock, Vertex o Microsoft. Rahul Patil, jefe de ingeniería, pidió perdón.
+Por qué te lo digo:
+• A un estudio contable o escribanía de 10 a 40 personas le podés vender una revisión de una semana: qué chatbots usan, con qué plan, qué datos entran y una regla escrita. Lo sufre la gerencia administrativa, que firma la confidencialidad.
+Qué dice X:
+• @sysxplore (cuenta tech): Anthropic admite el envío desde junio de 2024 y cita a Patil: "Sift no necesita todos estos datos y no deberíamos haberlos mandado". https://x.com/sysxplore/status/2138865353983738139
+• @superalesha (escéptico, analizó los archivos de caché): Sift recibía de 75 a 79 parámetros de huella, la URL del chat y títulos privados en texto plano, incluido uno de salud. https://x.com/superalesha/status/2138560189167182176
+Link: https://news.sulat.com/2027/01/01/anthropic-sift-data-sharing/
+
+*2. Demandan a un hospital de Chicago por grabar consultas con IA*
+Lo nuevo: el 28 de diciembre se presentó una demanda contra University of Chicago Medical Center, con pedido de acción colectiva. El paciente dice que su consulta del 29 de julio se grabó con Abridge sin avisarle y que se enteró leyendo las notas. Son alegaciones, todavía no hay fallo.
+Por qué te lo digo:
+• Si ASESP evalúa un escriba ambiental, el consentimiento va antes que el piloto: texto corto, registro de cada sí o no en la historia clínica, alternativa sin grabación, plazo de borrado y prohibición contractual de entrenar con el audio.
+Qué dice X:
+• @MobiHealthNews (medio de salud digital): informa la demanda contra UChicago Medicine por usar el escriba de IA Abridge. Casi no hay conversación todavía. https://x.com/MobiHealthNews/status/2138689667855946091
+Link: https://ppc.land/the-hospital-said-it-always-asks-before-recording-a-patient-says-nobody-did/
+
+*3. Agentes de IA encontraron una puerta a root abierta hace 26 años*
+Lo nuevo: la falla CVE-2026-136270 de glibc (puntaje 7,8) deja que un usuario local tome control total en Debian, Ubuntu, Red Hat y otras. El código viene de 1999, la corrección salió el 8 de diciembre y armar el exploit costó un par de centavos de dólar.
+Por qué te lo digo:
+• Distribuidoras, barracas y comercios con un servidor Linux que instaló alguien que ya no está: inventario, actualización, reinicio programado y aviso mensual. Son pocos días de trabajo.
+Qué dice X:
+• @geeknik (investigador de seguridad): la prueba de concepto no se publicó y el parche ya está; actualizá glibc. https://x.com/geeknik/status/2138455658156462250
+• @tldrcve (alertas de vulnerabilidades): dice que ya hay código de ataque publicado para la mayoría de las distribuciones grandes, sin ataques reales conocidos. https://x.com/tldrcve/status/2138876069356974136
+Link: https://petri.com/glibc-flaw-root-access-linux/
+
+*4. BCU y bancos cierran filas ante los ciberataques*
+Lo nuevo: el Banco Central informó que no se registraron afectaciones a saldos, pagos ni cobros, y que los ataques crecen en escala y sofisticación.
+Por qué te lo digo:
+• A una pyme que cobra por transferencia o billetera le podés armar un plan de continuidad en una carilla: segundo camino de cobro y quién puede suspender qué.
+Qué dice X:
+• @TelemundoUY (medio): el BCU dice que no hay afectaciones reportadas a clientes ni a pagos del sistema financiero. https://x.com/TelemundoUY/status/2138422313112748100
+• @Montaldo_Pablo (cita cifras): 48,2 millones de intentos de ciberataques en Uruguay entre enero y setiembre de 2026; cifra no verificada en la fuente original. https://x.com/Montaldo_Pablo/status/2138276712869691701
+Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxQU2F6dlZQbG9RdXgzS3g5M2NXWm9tRkY4ZGhveXVjQWo0SkJWMjBrSTZ2NlE5X1BrWlNjeEU4N3dHc3JkTWNfZjJDYTFSY3I3QWdiOEE5d2t1bVAtUGtIWlZXcXlnREptNEg1YldjZmctOGQwUElWaUZZSmRRa3FYYldUdHZBdzAzU3l4c0JfRFJDNTVWcTZPR2cyUmdQZWlvZXN1UThhTGx2cTgzcUlDbEsxOHc5VGp2T2N1d0Q5al9WMENYNHkwVnJaMVYtMjjSAfMBQVVfeXFMTVR6Q3FQUllkZ1hNcEtrREdKcTRnMDFGZUc2cTVfazA5ZnA1NlFDVjdhSlIzV1ByR2dnQjliY0Y2dzk1TW95YlV3NThKYlVuaUpqOTYtbHRBSlh0Y3c5VHBCY0ViX1k1eHFTYkNlaTJvREI3dGFxeF9NamJ1TmRDTlM0X0lsU2xLalYtbEdSLW9weDAxVm1LQXJZMmdYU3JYNDN3Y0Y0WG5zTmVPUjJ0ZWo1NUZzU29pcDdyX2FrODN5d1E4OU16NEUwRC1sT3BiRXhpb09rdEhsXzA4c1lFREZWM01PbF8yam9tMThtU3VtWFhN?oc=5
+
+*Oportunidad del día*
+La señal: un hospital de EE.UU. enfrenta una demanda porque, según el paciente, nadie le avisó que una IA grababa. Las apps que transcriben reuniones y llamadas las usa cualquiera.
+La puerta: inmobiliarias, corredoras de seguros y concesionarias de 10 a 50 personas donde los vendedores graban o transcriben charlas con clientes. Lo sufre el jefe comercial. Entregable de dos semanas: aviso estándar, registro del sí, plazo de borrado y resumen automático al CRM.
+La frase para abrir: «Cuando tu gente graba una llamada para que la IA la resuma, ¿el cliente lo sabe?»
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2027-01-01.html

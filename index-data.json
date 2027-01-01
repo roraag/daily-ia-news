@@ -258,13 +258,10 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "recent_titles": [
-    "Musk usó Claude para entrenar a Grok. Anthropic se dio cuenta.",
-    "Dario pone la seguridad primero, aunque los modelos salgan más tarde",
-    "La NSA le puso nombre a los cifrados que la IA dejó tocados",
-    "El que regatea el auto ya no es una persona",
     "Big Tech y la caja no alcanza.",
     "China prepara una respuesta chica a la ley de chips.",
     "España: un detenido por el hackeo a Tránsito.",
@@ -319,7 +316,18 @@
     "Un hospital de Florida volvió al papel por un ataque con IA",
     "Balance 2026: no hubo apocalipsis laboral, pero a los junior les pegó",
     "Amazon Health AI describió sus propias fallas si se lo pedían bien.",
-    "Meta Muse recibe una advertencia legal en Alemania."
+    "Meta Muse recibe una advertencia legal en Alemania.",
+    "Anthropic mandó títulos de tus chats a un tercero. Dos años y medio.",
+    "Demandan a un hospital de Chicago por grabar consultas con IA",
+    "Agentes de IA encontraron una puerta a root abierta hace 26 años",
+    "Desde hoy Nueva York exige avisar incidentes de IA en 72 horas",
+    "Cierre de año con dos modelos gigantes, uno hecho por cuatro personas",
+    "Riemann: dos labs dicen haberlo resuelto con IA.",
+    "GitHub interrumpió Actions para tapar una falla.",
+    "Suleyman espera una pelea con agentes descontrolados.",
+    "Certificación de software de salud pierde las fichas de modelo.",
+    "Delaware endurece reglas de IA y perfiles en el empleo.",
+    "Antes de darle plata a tu agente, leé esto."
   ],
   "days": {
     "2026-04-17": {
@@ -3224,6 +3232,20 @@
       ],
       "main_authors": [],
       "tesis": "Último día del año y la pregunta es quién está del otro lado."
+    },
+    "2027-01-01": {
+      "count": 5,
+      "sources": [
+        "news.sulat.com",
+        "ppc.land",
+        "petri.com",
+        "dfs.ny.gov",
+        "simonwillison.net"
+      ],
+      "main_authors": [
+        "Simon Willison"
+      ],
+      "tesis": "Arranca 2027 y la pregunta es quién te avisa, y cuándo."
     }
   }
 }
