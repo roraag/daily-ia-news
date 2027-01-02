@@ -259,7 +259,8 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "recent_titles": [
     "Big Tech y la caja no alcanza.",
@@ -327,7 +328,15 @@
     "Suleyman espera una pelea con agentes descontrolados.",
     "Certificación de software de salud pierde las fichas de modelo.",
     "Delaware endurece reglas de IA y perfiles en el empleo.",
-    "Antes de darle plata a tu agente, leé esto."
+    "Antes de darle plata a tu agente, leé esto.",
+    "El MSP va a medir tu tiempo de espera, prestador por prestador",
+    "La app de ChatGPT para Mac subía tu código sin commitear. Incluidos los .env.",
+    "Hackearon a Plaud: el grabador de IA de abogados y médicos",
+    "El sistema de tickets de tu proveedor de informática es la puerta",
+    "Desde ayer hay reglas nuevas de IA en varios estados de EE.UU.",
+    "Récord de inversión en IA, con menos fondos repartiendo.",
+    "Simon Willison resume 2026: el año de las herramientas en bucle.",
+    "Target: a los agentes la autonomía se les gana y se pierde."
   ],
   "days": {
     "2026-04-17": {
@@ -3246,6 +3255,18 @@
         "Simon Willison"
       ],
       "tesis": "Arranca 2027 y la pregunta es quién te avisa, y cuándo."
+    },
+    "2027-01-02": {
+      "count": 5,
+      "sources": [
+        "gub.uy",
+        "thehackernews.com",
+        "thenextweb.com",
+        "thenextweb.com",
+        "theverge.com"
+      ],
+      "main_authors": [],
+      "tesis": "Hoy el tema es lo que sale de tu empresa sin que nadie lo haya decidido."
     }
   }
 }

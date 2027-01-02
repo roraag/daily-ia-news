@@ -1,0 +1,46 @@
+*1. El MSP va a medir cuánto esperás, prestador por prestador*
+Lo nuevo: la agenda 2027-2028 trae un Sistema Nacional de Información de Tiempos de Espera, con monitoreo por prestador, especialidad y prestación. También prevé nuevos contratos de gestión con los prestadores del SNIS en setiembre de 2027, además de receta electrónica, HCEN y telemedicina.
+Por qué te lo digo:
+• Para ASESP: armá ya el tiempo real de espera por especialidad (mediana y el peor 10%). Es un tablero de pocas semanas, con fecha externa, y es la base para después predecir ausencias y reasignar cupos.
+Link: https://www.gub.uy/ministerio-salud-publica/comunicacion/noticias/pais-sistema-salud-prioridades-del-msp-para-2027-2028
+
+*2. ChatGPT para Mac subía tu código sin commitear, .env incluidos*
+Lo nuevo: mandaba hasta 1 MiB de cambios locales por turno, en texto plano, aun con entrenamiento y analítica apagados. OpenAI lo atribuye a un error de junio de 2026 en Codex, desactivó la función y dice que está borrando los datos.
+Por qué te lo digo:
+• En una pyme, si alguien tiene la app abierta sobre una carpeta con claves, el dueño carga el riesgo sin saberlo. Se puede vender en una semana: inventario de apps de IA, carpetas que leen, rotación de claves y una regla escrita.
+Qué dice X:
+• @Binkg_ (desarrollador): sube cambios sin commitear y archivos sin seguimiento que no estén en .gitignore, incluidos los .env. https://x.com/Binkg_/status/2138660845479411827
+• @superalesha (escéptico, crítico): dice que OpenAI admitió que la app estuvo subiendo código local en silencio durante 6 meses. https://x.com/superalesha/status/2138716443462308277
+• @chetaslua (usuario técnico): revisó la misma versión en su Mac y dice que el código de subida está ahí. https://x.com/chetaslua/status/2138712695851700550
+Link: https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
+
+*3. Hackearon Plaud, el grabador de IA de abogados y médicos*
+Lo nuevo: accedieron a grabaciones, transcripciones y resúmenes en la nube. Lo detectaron el 15 de diciembre y avisaron el 31. Tiene más de 3 millones de usuarios y no dice cuántos fueron afectados.
+Por qué te lo digo:
+• Estudios, escribanías y corredoras necesitan saber qué graba reuniones, dónde queda el audio y quién tiene doble factor. Y si algún médico de ASESP usa uno por su cuenta, conviene saberlo antes que el MSP.
+Qué dice X:
+• @sho_ya (usuario en Japón): comparte el aviso oficial sobre la filtración de datos de grabaciones. https://x.com/sho_ya/status/2138830423782477981
+• @jakubwiech (escéptico, periodista y analista polaco): lo compara con el robo de documentos secretos, por el material de negociaciones y el secreto médico o de abogado. https://x.com/jakubwiech/status/2138966206950305894
+Link: https://thenextweb.com/news/plaud-breach-recordings-transcripts-ai-summaries-accessed
+
+*4. El sistema de tickets de tu informático también es una puerta*
+Lo nuevo: hay una falla de HaloPSA ya explotada, y CISA dio plazo a los organismos de EE.UU. hasta mañana, 3 de enero. Semanas antes, unos agentes de IA habían mandado 1.506 pedidos sin iniciar sesión a un cliente y creado tickets sin cuenta, aunque sin usar esta falla ni tomar control.
+Por qué te lo digo:
+• La pyme con informática tercerizada no sabe qué accesos remotos dejó abiertos. Entregable: lista de accesos de terceros, doble factor, baja de conexiones viejas y plan de corte.
+Qué dice X:
+• @The_Cyber_News (medio de seguridad): el exploit "Halo2Shell" permite controlar el servidor sin usuario ni contraseña. https://x.com/The_Cyber_News/status/2137754797621285146
+• @bigrkg (auditor de seguridad): HaloPSA bajó de noche a todos sus clientes alojados tras el exploit público. https://x.com/bigrkg/status/2137350490887274814
+Link: https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa
+
+*5. Sol Maneiro: que las máquinas también aporten a la seguridad social*
+Lo nuevo: en una entrevista publicada hoy, la diputada plantea que un sistema que vive sobre todo de aportes al salario no se sostiene igual si la ganancia viene de la automatización. Es una opinión, sin proyecto a la vista.
+Por qué te lo digo:
+• El Fonasa se financia con aportes sobre ingresos y el PIT-CNT ya dijo que quiere discutir IA en los Consejos de Salarios. Si vendés automatización a una pyme, vas a tener que contestar qué pasa con la gente.
+Link: https://ladiaria.com.uy/futuro/articulo/2027/1/la-productividad-de-las-maquinas-tiene-que-contribuir-a-sostener-la-seguridad-social-planteo-sol-maneiro/
+
+*Oportunidad del día*
+La señal: la falla de HaloPSA muestra que el software del proveedor de informática es una entrada a todos sus clientes, y que hay agentes probando esas entradas en serie.
+La puerta: distribuidoras, estudios contables y cadenas de comercios de 15 a 60 personas con informática tercerizada. Lo sufre el gerente administrativo. Entregable de dos semanas: mapa de accesos externos, doble factor, bajas y plan de corte.
+La frase para abrir: «Si mañana hackean al que te arregla las computadoras, ¿a qué de tu empresa puede entrar?»
+
+Informe completo: https://roraag.github.io/daily-ia-news/archive/2027-01-02.html
